@@ -1425,6 +1425,256 @@
           }
         }
       ]
+    },
+    {
+      "numero": 6,
+      "titulo": "Tribunal de Justiça, controle de constitucionalidade, Justiça Militar e transição de governo (arts. 161, 162, 168 e 341)",
+      "artigos": "Arts. 161, 162, 168 e 341",
+      "resumo": [
+        {
+          "tipo": "texto",
+          "conteudo": "O **Tribunal de Justiça** julga originariamente **Deputados Estaduais** por crimes **comuns e militares**, mandados de segurança contra atos da **Mesa** e do **Presidente da Assembleia** e ações diretas de inconstitucionalidade (**ADI**) contra normas estaduais e municipais, com possibilidade de **cautelar**."
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Tema",
+            "Regra"
+          ],
+          "linhas": [
+            [
+              "Partido",
+              "Representação na **Assembleia Legislativa**."
+            ],
+            [
+              "Municipal",
+              "**Prefeito**, **Mesa da Câmara**, **1/4 dos Vereadores** e outros legitimados."
+            ],
+            [
+              "Oitiva",
+              "**PGJ** ouvido previamente, salvo se for autor."
+            ],
+            [
+              "Defesa",
+              "Ato estadual: **PGE** e **PG da Assembleia**, em **prazo comum**; municipal: **Prefeito**."
+            ],
+            [
+              "Quórum",
+              "**Maioria absoluta** dos membros do TJ."
+            ],
+            [
+              "Omissão",
+              "Ciência ao Poder competente; órgão administrativo: **30 dias**."
+            ]
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Declarada a inconstitucionalidade, comunica-se à **Assembleia** ou à **Câmara Municipal** para suspensão da execução da norma. Na **Justiça Militar**, atuam **Juízes de Direito** e **Conselhos de Justiça** no primeiro grau; **Tribunal de Justiça** no segundo."
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "A comissão de **transição governamental** deve ser instituída pelos chefes do Executivo estadual e municipal em até **15 dias úteis** após a proclamação eleitoral. Seus trabalhos têm **publicidade e transparência**; audiência pública é facultativa. Gestores sucedidos conservam acesso **a qualquer tempo** aos documentos de sua gestão."
+        },
+        {
+          "tipo": "atencao",
+          "conteudo": "Três pegadinhas: **partido político** precisa de representação na **Assembleia Legislativa**; na ADI municipal, a fração é **1/4 dos Vereadores**; **30 dias** para omissão de órgão administrativo não são os **15 dias úteis** para instituição da comissão de transição."
+        }
+      ],
+      "questoes": [
+        {
+          "enunciado": "De acordo com a Constituição do Estado do Pará, sobre a competência originária do Tribunal de Justiça relativamente aos Deputados Estaduais, assinale a alternativa correta.",
+          "alternativas": {
+            "A": "Compete ao Tribunal de Justiça processar e julgar originariamente os Deputados Estaduais apenas nos crimes comuns.",
+            "B": "Compete ao Tribunal de Justiça processar e julgar originariamente os Deputados Estaduais nos crimes comuns e militares.",
+            "C": "Compete ao Tribunal de Justiça processar e julgar originariamente os Deputados Estaduais nos crimes comuns e de responsabilidade.",
+            "D": "Compete ao Tribunal de Justiça processar e julgar, em grau de recurso, os Deputados Estaduais nos crimes comuns e militares.",
+            "E": "Compete ao Tribunal de Justiça processar e julgar originariamente os Deputados Estaduais apenas nos crimes militares."
+          },
+          "gabarito": "B",
+          "comentario": "A) INCORRETA. A competência originária também abrange os crimes militares (art. 161, I, b).\nB) CORRETA. Os crimes comuns e militares dos Deputados Estaduais são de competência originária do Tribunal de Justiça (art. 161, I, b).\nC) INCORRETA. Para os Deputados Estaduais, a alínea b menciona crimes comuns e militares, não crimes de responsabilidade (art. 161, I, b).\nD) INCORRETA. A competência para processar e julgar Deputados Estaduais é originária, não recursal (art. 161, I, b).\nE) INCORRETA. A competência originária também abrange os crimes comuns (art. 161, I, b).",
+          "base_legal": {
+            "dispositivo": "Art. 161, I, b",
+            "texto": "Art. 161. Além das outras atribuições previstas nesta Constituição, compete ao Tribunal de Justiça:\nI - processar e julgar, originariamente:\nb) os Deputados Estaduais, nos crimes comuns e militares;"
+          }
+        },
+        {
+          "enunciado": "De acordo com a Constituição do Estado do Pará, sobre as competências originárias do Tribunal de Justiça, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "Cabe ao Tribunal de Justiça a reclamação para preservar sua competência e garantir a autoridade de suas decisões.",
+            "B": "Cabe ao Tribunal de Justiça o mandado de injunção quando a norma regulamentadora for atribuição da Assembleia Legislativa.",
+            "C": "Cabe ao Tribunal de Justiça executar sentenças de causas originárias, podendo delegar a prática de atos processuais.",
+            "D": "Cabe ao Tribunal de Justiça, originariamente, julgar mandado de segurança contra atos do Presidente da Câmara Municipal.",
+            "E": "Cabem ao Tribunal de Justiça os conflitos de competência entre juízes de Direito do Estado, em matéria de sua competência recursal."
+          },
+          "gabarito": "D",
+          "comentario": "A) CORRETA (opção verdadeira). A reclamação preserva a competência e a autoridade das decisões do Tribunal (art. 161, I, h).\nB) CORRETA (opção verdadeira). O mandado de injunção nessa hipótese integra a competência originária do Tribunal (art. 161, I, f).\nC) CORRETA (opção verdadeira). A execução de sentenças originárias permite delegação de atribuições para atos processuais (art. 161, I, i).\nD) INCORRETA (gabarito). A alínea c prevê o Presidente da Assembleia Legislativa, não o Presidente da Câmara Municipal (art. 161, I, c).\nE) CORRETA (opção verdadeira). Esses conflitos de competência estão previstos entre as competências originárias do Tribunal (art. 161, I, j).",
+          "base_legal": {
+            "dispositivo": "Art. 161, I, c, f, h, i e j",
+            "texto": "Art. 161. Além das outras atribuições previstas nesta Constituição, compete ao Tribunal de Justiça:\nI - processar e julgar, originariamente:\nc) os mandados de segurança contra atos do Governador do Estado, da Mesa e do Presidente da Assembleia Legislativa, do próprio Tribunal ou de seus órgãos diretivos e colegiados, dos Secretários de Estado, do Tribunal de Contas do Estado e do Tribunal de Contas dos Municípios, inclusive de seus Presidentes, do Procurador-Geral de Justiça, do Defensor Público Geral do Estado, dos Juízes de Direito, do Procurador Geral do Estado;\nf) o mandado de injunção, quando a elaboração da norma regulamentadora for atribuição do Governador, da Assembléia Legislativa, do Tribunal de Contas do Estado, do Tribunal de Contas dos Municípios ou do próprio Tribunal de Justiça;\nh) a reclamação para a preservação de sua competência e garantia da autoridade de suas decisões;\ni) a execução de sentenças nas causas de sua competência originária, facultada a delegação de atribuições para a prática de atos processuais;\nj) os conflitos de competência entre juízes de Direito do Estado, em matéria de sua competência recursal"
+          }
+        },
+        {
+          "enunciado": "De acordo com a Constituição do Estado do Pará, quanto à ação direta de inconstitucionalidade e à medida cautelar, assinale a alternativa correta.",
+          "alternativas": {
+            "A": "O Tribunal de Justiça julga originariamente ação direta contra normas estaduais ou municipais em face desta Constituição, inclusive pedido cautelar nessa ação.",
+            "B": "O Tribunal de Justiça julga originariamente ação direta contra leis estaduais, excluída a impugnação de atos normativos municipais.",
+            "C": "O Tribunal de Justiça julga originariamente ação direta contra normas municipais somente em face de legislação federal.",
+            "D": "O Tribunal de Justiça julga, em grau de recurso, ação direta contra normas estaduais ou municipais em face desta Constituição.",
+            "E": "A Assembleia Legislativa aprecia o pedido de medida cautelar apresentado em ação direta contra normas estaduais ou municipais."
+          },
+          "gabarito": "A",
+          "comentario": "A) CORRETA. A alínea l prevê o controle de leis e atos normativos estaduais ou municipais em face desta Constituição e o pedido de medida cautelar nessa ação (art. 161, I, l).\nB) INCORRETA. A alínea l também alcança atos normativos municipais (art. 161, I, l).\nC) INCORRETA. O parâmetro de controle indicado é esta Constituição estadual (art. 161, I, l).\nD) INCORRETA. O processo e julgamento da ação direta são originários (art. 161, I, l).\nE) INCORRETA. O pedido de medida cautelar nessa ação compete ao Tribunal de Justiça (art. 161, I, l).",
+          "base_legal": {
+            "dispositivo": "Art. 161, I, l",
+            "texto": "Art. 161. Além das outras atribuições previstas nesta Constituição, compete ao Tribunal de Justiça:\nI - processar e julgar, originariamente:\nl) a ação direta de inconstitucionalidade de leis ou atos normativos estaduais ou municipais em face desta Constituição, e o pedido de medida cautelar nessa ação;"
+          }
+        },
+        {
+          "enunciado": "De acordo com a Constituição do Estado do Pará, a respeito dos legitimados para propor a ação direta de inconstitucionalidade, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "O Governador do Estado integra o rol de legitimados para propor a ação direta de inconstitucionalidade.",
+            "B": "O Conselho Seccional da Ordem dos Advogados do Brasil integra o rol de legitimados para propor a ação.",
+            "C": "O Defensor Público Geral integra o rol de legitimados para propor a ação direta de inconstitucionalidade.",
+            "D": "Confederação sindical, federação sindical e entidade de classe de âmbito estadual integram o rol de legitimados.",
+            "E": "Partido político sem representação na Assembleia Legislativa pode propor a ação direta por possuir representação na Câmara Municipal."
+          },
+          "gabarito": "E",
+          "comentario": "A) CORRETA (opção verdadeira). O Governador está previsto no art. 162, I.\nB) CORRETA (opção verdadeira). O Conselho Seccional da Ordem dos Advogados do Brasil está previsto no art. 162, V.\nC) CORRETA (opção verdadeira). O Defensor Público Geral está previsto no art. 162, IV.\nD) CORRETA (opção verdadeira). As três categorias constam do art. 162, VII.\nE) INCORRETA (gabarito). O art. 162, VI, exige representação do partido político na Assembleia Legislativa.",
+          "base_legal": {
+            "dispositivo": "Art. 162, I, IV, V, VI e VII",
+            "texto": "Art.162 . Podem propor a ação direta de inconstitucionalidade de que trata o art.161, I, l:\nI – o Governador do Estado;\nIV - o Defensor Público Geral;\nV – o Conselho Seccional da Ordem dos Advogados do Brasil;\nVI – partido político com representação na Assembleia Legislativa;\nVII – confederação sindical, federação sindical ou entidade de classe de âmbito estadual;"
+          }
+        },
+        {
+          "enunciado": "De acordo com a Constituição do Estado do Pará, sobre os legitimados indicados especificamente para impugnar lei ou ato normativo municipal por ação direta, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "O Prefeito pode propor a ação direta quando se tratar de lei ou ato normativo municipal.",
+            "B": "A Mesa da Câmara pode propor a ação direta quando se tratar de lei ou ato normativo municipal.",
+            "C": "O Tribunal de Contas dos Municípios pode propor a ação direta quando se tratar de lei ou ato normativo municipal.",
+            "D": "Um quarto dos Vereadores pode propor a ação direta quando se tratar de lei ou ato normativo municipal.",
+            "E": "A Subseção da Ordem dos Advogados do Brasil pode propor a ação quando se tratar de norma municipal."
+          },
+          "gabarito": "C",
+          "comentario": "A) CORRETA (opção verdadeira). O Prefeito está expressamente previsto no art. 162, VIII.\nB) CORRETA (opção verdadeira). A Mesa da Câmara está expressamente prevista no art. 162, VIII.\nC) INCORRETA (gabarito). O Tribunal de Contas dos Municípios não consta do rol de legitimados do art. 162.\nD) CORRETA (opção verdadeira). O art. 162, VIII, prevê um quarto dos Vereadores.\nE) CORRETA (opção verdadeira). A Subseção da Ordem dos Advogados do Brasil está expressamente prevista no art. 162, VIII.",
+          "base_legal": {
+            "dispositivo": "Art. 162, caput e incisos I a VIII",
+            "texto": "Art.162 . Podem propor a ação direta de inconstitucionalidade de que trata o art.161, I, l:\nI – o Governador do Estado;\nII – a Mesa da Assembleia Legislativa;\nIII – o Procurador-Geral de Justiça;\nIV - o Defensor Público Geral;\nV – o Conselho Seccional da Ordem dos Advogados do Brasil;\nVI – partido político com representação na Assembleia Legislativa;\nVII – confederação sindical, federação sindical ou entidade de classe de âmbito estadual;\nVIII – o Prefeito, a Mesa da Câmara ou um quarto dos Vereadores, o Promotor Público, a Subseção da Ordem dos Advogados do Brasil e as associações representativas de classe ou da comunidade, quando se tratar de lei ou ato normativo municipal."
+          }
+        },
+        {
+          "enunciado": "De acordo com a Constituição do Estado do Pará, quanto à manifestação do Procurador-Geral de Justiça na ação de inconstitucionalidade, assinale a alternativa correta.",
+          "alternativas": {
+            "A": "O Procurador-Geral de Justiça deve ser ouvido após o julgamento da ação, exceto quando for o autor.",
+            "B": "O Procurador-Geral de Justiça deve ser previamente ouvido na ação, exceto quando for o autor.",
+            "C": "O Procurador-Geral do Estado deve ser previamente ouvido na ação, exceto quando for o autor.",
+            "D": "O Procurador-Geral da Assembleia Legislativa deve ser previamente ouvido na ação, exceto quando for o autor.",
+            "E": "O Procurador-Geral de Justiça deve ser previamente ouvido na ação, inclusive quando for o autor."
+          },
+          "gabarito": "B",
+          "comentario": "A) INCORRETA. O art. 162, § 1º, exige manifestação prévia, não posterior ao julgamento.\nB) CORRETA. O art. 162, § 1º, exige oitiva prévia do Procurador-Geral de Justiça, salvo quando for o autor.\nC) INCORRETA. A autoridade indicada para essa oitiva é o Procurador-Geral de Justiça (art. 162, § 1º).\nD) INCORRETA. A autoridade indicada para essa oitiva é o Procurador-Geral de Justiça (art. 162, § 1º).\nE) INCORRETA. O art. 162, § 1º, ressalva expressamente a hipótese em que o Procurador-Geral de Justiça seja o autor.",
+          "base_legal": {
+            "dispositivo": "Art. 162, § 1º",
+            "texto": "Art.162 . Podem propor a ação direta de inconstitucionalidade de que trata o art.161, I, l:\n§ 1°. Exceto quando for o autor, o Procurador-Geral de Justiça deverá ser previamente ouvido na ação de inconstitucionalidade tratada neste artigo."
+          }
+        },
+        {
+          "enunciado": "De acordo com a Constituição do Estado do Pará, o Tribunal de Justiça reconheceu, em um caso concreto, a inconstitucionalidade por omissão de medida atribuída a órgão administrativo que impediria tornar efetiva uma norma constitucional. Qual providência corresponde ao texto?",
+          "alternativas": {
+            "A": "Dar ciência ao Poder competente para as providências necessárias, fixando quinze dias para o órgão administrativo agir.",
+            "B": "Dar ciência ao Tribunal de Contas competente para as providências necessárias, fixando trinta dias para o órgão administrativo agir.",
+            "C": "Comunicar a decisão à Assembleia Legislativa para suspensão da execução da lei ou do ato impugnado.",
+            "D": "Dar ciência ao Poder competente para as providências necessárias, cabendo ao órgão administrativo adotá-las em trinta dias.",
+            "E": "Dar ciência ao Poder competente para as providências necessárias, fixando trinta dias para qualquer Poder agir."
+          },
+          "gabarito": "D",
+          "comentario": "A) INCORRETA. O prazo estabelecido para o órgão administrativo é de trinta dias, não quinze (art. 162, § 3º).\nB) INCORRETA. A ciência é dirigida ao Poder competente, não necessariamente ao Tribunal de Contas (art. 162, § 3º).\nC) INCORRETA. A providência indicada para o reconhecimento da omissão é a ciência ao Poder competente, com prazo de trinta dias para órgão administrativo (art. 162, § 3º).\nD) CORRETA. Na omissão, dá-se ciência ao Poder competente; órgão administrativo dispõe de trinta dias (art. 162, § 3º).\nE) INCORRETA. O prazo de trinta dias é indicado para órgão administrativo, não indistintamente para qualquer Poder (art. 162, § 3º).",
+          "base_legal": {
+            "dispositivo": "Art. 162, §§ 2º e 3º",
+            "texto": "Art.162 . Podem propor a ação direta de inconstitucionalidade de que trata o art.161, I, l:\n§ 2°. Declarada a inconstitucionalidade, a decisão será comunicada à Assembléia Legislativa ou à Câmara Municipal para suspensão da execução da lei ou do ato impugnado.\n§ 3°. Sendo reconhecida a inconstitucionalidade por omissão de medida para tornar efetiva norma constitucional, será dada ciência ao Poder competente para a adoção das providências necessárias e, em se tratando de órgão administrativo, para fazê-lo em trinta dias."
+          }
+        },
+        {
+          "enunciado": "De acordo com a Constituição do Estado do Pará, sobre as citações para defesa de normas examinadas em tese pelo Tribunal de Justiça, assinale a alternativa correta.",
+          "alternativas": {
+            "A": "Ao apreciar ato normativo estadual em tese, o Tribunal citará previamente o Procurador-Geral do Estado e o Procurador-Geral da Assembleia, que defenderão o ato em prazo comum.",
+            "B": "Ao apreciar ato normativo estadual em tese, o Tribunal citará previamente o Procurador-Geral do Estado e o Procurador-Geral de Justiça, que defenderão o ato em prazo comum.",
+            "C": "Ao apreciar ato normativo municipal em tese, o Tribunal citará previamente o Presidente da Câmara Municipal para defender o ato ou texto impugnado.",
+            "D": "Ao apreciar ato normativo estadual em tese, o Tribunal citará previamente o Procurador-Geral do Estado e o Procurador-Geral da Assembleia, que terão prazos sucessivos.",
+            "E": "Ao apreciar ato normativo estadual em tese, o Tribunal citará o Procurador-Geral do Estado e o Procurador-Geral da Assembleia somente após o julgamento."
+          },
+          "gabarito": "A",
+          "comentario": "A) CORRETA. Para ato estadual, a citação é prévia e envolve os dois procuradores, com prazo comum (art. 162, § 4º).\nB) INCORRETA. O segundo citado é o Procurador-Geral da Assembleia Legislativa (art. 162, § 4º).\nC) INCORRETA. Para ato municipal, cita-se o Prefeito Municipal (art. 162, § 4º).\nD) INCORRETA. A defesa é apresentada em prazo comum, não em prazos sucessivos (art. 162, § 4º).\nE) INCORRETA. A citação ocorre previamente à apreciação, não somente após o julgamento (art. 162, § 4º).",
+          "base_legal": {
+            "dispositivo": "Art. 162, § 4º",
+            "texto": "Art.162 . Podem propor a ação direta de inconstitucionalidade de que trata o art.161, I, l:\n§ 4°. Quando o Tribunal de Justiça apreciar a inconstitucionalidade, em tese, de norma legal ou ato normativo estadual, citará, previamente, o Procurador-Geral do Estado e o Procurador-Geral da Assembléia Legislativa, que, num prazo comum, defenderão o ato ou texto impugnado, ou, em se tratando de norma legal ou ato normativo Municipal, o Prefeito Municipal, para a mesma finalidade."
+          }
+        },
+        {
+          "enunciado": "De acordo com a Constituição do Estado do Pará, qual quórum autoriza o Tribunal de Justiça a declarar a inconstitucionalidade de lei ou ato normativo do Poder Público?",
+          "alternativas": {
+            "A": "O voto da maioria dos membros presentes à sessão do Tribunal de Justiça.",
+            "B": "O voto de um terço dos membros do Tribunal de Justiça.",
+            "C": "O voto de três quintos dos membros do Tribunal de Justiça.",
+            "D": "O voto de dois terços dos membros do Tribunal de Justiça.",
+            "E": "O voto da maioria absoluta dos membros do Tribunal de Justiça."
+          },
+          "gabarito": "E",
+          "comentario": "A) INCORRETA. O quórum exigido considera a maioria absoluta dos membros do Tribunal, não apenas a maioria dos presentes (art. 162, § 5º).\nB) INCORRETA. O art. 162, § 5º, exige maioria absoluta, não um terço.\nC) INCORRETA. O art. 162, § 5º, exige maioria absoluta, não três quintos.\nD) INCORRETA. O art. 162, § 5º, exige maioria absoluta, não dois terços.\nE) CORRETA. A declaração exige o voto da maioria absoluta dos membros do Tribunal (art. 162, § 5º).",
+          "base_legal": {
+            "dispositivo": "Art. 162, § 5º",
+            "texto": "Art.162 . Podem propor a ação direta de inconstitucionalidade de que trata o art.161, I, l:\n§ 5°. Somente pelo voto da maioria absoluta de seus membros poderá o Tribunal de Justiça declarar a inconstitucionalidade de lei ou ato normativo do Poder Público."
+          }
+        },
+        {
+          "enunciado": "De acordo com a Constituição do Estado do Pará, quanto à composição da Justiça Militar Estadual em primeiro e segundo graus, assinale a alternativa correta.",
+          "alternativas": {
+            "A": "Primeiro grau: Juízes de Direito e Conselhos de Justiça; segundo grau: Tribunal de Justiça e Conselhos de Justiça.",
+            "B": "Primeiro grau: Juízes de Direito; segundo grau: Tribunal de Justiça do Estado.",
+            "C": "Primeiro grau: Juízes de Direito e Conselhos de Justiça; segundo grau: Tribunal de Justiça do Estado.",
+            "D": "Primeiro grau: Conselhos de Justiça; segundo grau: Tribunal de Justiça do Estado.",
+            "E": "Primeiro grau: Juízes de Direito e Conselhos de Justiça; segundo grau: Tribunal de Contas do Estado."
+          },
+          "gabarito": "C",
+          "comentario": "A) INCORRETA. Os Conselhos de Justiça integram o primeiro grau, enquanto o segundo grau é constituído pelo Tribunal de Justiça (art. 168).\nB) INCORRETA. O primeiro grau também é integrado pelos Conselhos de Justiça (art. 168).\nC) CORRETA. O primeiro grau reúne Juízes de Direito e Conselhos de Justiça; o segundo grau é constituído pelo Tribunal de Justiça (art. 168).\nD) INCORRETA. O primeiro grau também é integrado pelos Juízes de Direito (art. 168).\nE) INCORRETA. O segundo grau é constituído pelo Tribunal de Justiça do Estado, não pelo Tribunal de Contas (art. 168).",
+          "base_legal": {
+            "dispositivo": "Art. 168",
+            "texto": "Art. 168. A Justiça Militar Estadual é constituída, em primeiro grau, pelos Juízes(as) de Direito e pelos Conselhos de Justiça e, em segundo grau, pelo Tribunal de Justiça do Estado."
+          }
+        },
+        {
+          "enunciado": "De acordo com a Constituição do Estado do Pará, a respeito da instituição e da organização das comissões de transição governamental, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "O Chefe do Poder Executivo do Estado deve instituir comissão de transição governamental.",
+            "B": "A comissão deve ser instituída em até vinte dias úteis após a proclamação do resultado das eleições estaduais e municipais.",
+            "C": "O Chefe do Poder Executivo do respectivo Município também deve instituir comissão de transição governamental.",
+            "D": "A composição e as atribuições da comissão serão definidas em lei estadual e municipal, em cada caso.",
+            "E": "Os Tribunais de Contas disporão sobre informações, documentos e procedimentos da comissão em suas áreas de atuação."
+          },
+          "gabarito": "B",
+          "comentario": "A) CORRETA (opção verdadeira). O dever de instituir a comissão alcança o Chefe do Poder Executivo do Estado (art. 341, caput).\nB) INCORRETA (gabarito). O prazo constitucional é de até quinze dias úteis após a proclamação do resultado (art. 341, caput).\nC) CORRETA (opção verdadeira). O dever de instituir a comissão alcança o Chefe do Poder Executivo do respectivo Município (art. 341, caput).\nD) CORRETA (opção verdadeira). Composição e atribuições serão definidas em lei estadual e municipal, em cada caso (art. 341, § 1º).\nE) CORRETA (opção verdadeira). Os Tribunais de Contas disciplinarão informações, documentos e procedimentos da comissão em suas áreas de atuação (art. 341, § 4º).",
+          "base_legal": {
+            "dispositivo": "Art. 341, caput e §§ 1º e 4º",
+            "texto": "Art. 341. No prazo de até quinze dias úteis após a proclamação do resultado das eleições estaduais e municipais, o Chefe do Poder Executivo do Estado e o Chefe do Poder Executivo do respectivo Município deverão instituir comissão de transição governamental.\n§ 1º A comissão de que trata este artigo terá sua composição e atribuições definidas em lei estadual e municipal em cada caso.\n§ 4º Os Tribunais de Contas, em suas áreas de atuação, disporão sobre as informações e os documentos que deverão ser disponibilizados à comissão de que trata este artigo, assim como sobre os procedimentos a serem por ela adotados."
+          }
+        },
+        {
+          "enunciado": "De acordo com a Constituição do Estado do Pará, sobre a publicidade dos trabalhos da transição e o acesso dos gestores sucedidos aos documentos de sua gestão, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "Os trabalhos realizados pela comissão de transição governamental deverão observar ampla publicidade e transparência.",
+            "B": "Os gestores e chefes do Executivo sucedidos têm, a qualquer tempo, acesso às informações e aos documentos relativos a atos praticados em sua gestão.",
+            "C": "O atendimento às solicitações de acesso pode incluir cópias, certidões ou outros documentos solicitados.",
+            "D": "A comissão de transição deverá obrigatoriamente realizar audiência pública para apresentar os resultados de seus trabalhos.",
+            "E": "O sucessor deverá manter arquivados e organizados os documentos relativos aos atos praticados na gestão anterior."
+          },
+          "gabarito": "D",
+          "comentario": "A) CORRETA (opção verdadeira). O art. 341, § 2º, impõe ampla publicidade e transparência aos trabalhos.\nB) CORRETA (opção verdadeira). O art. 341, § 3º, assegura aos gestores e chefes do Executivo sucedidos acesso a qualquer tempo.\nC) CORRETA (opção verdadeira). O art. 341, § 3º, contempla o fornecimento de cópias, certidões e outros documentos solicitados.\nD) INCORRETA (gabarito). A audiência pública é uma possibilidade, não uma obrigação (art. 341, § 2º).\nE) CORRETA (opção verdadeira). O sucessor deve manter os documentos arquivados e organizados (art. 341, § 3º).",
+          "base_legal": {
+            "dispositivo": "Art. 341, caput e §§ 2º e 3º",
+            "texto": "Art. 341. No prazo de até quinze dias úteis após a proclamação do resultado das eleições estaduais e municipais, o Chefe do Poder Executivo do Estado e o Chefe do Poder Executivo do respectivo Município deverão instituir comissão de transição governamental.\n§ 2º Os trabalhos da comissão terão ampla publicidade e transparência, podendo ser realizada audiência pública para apresentação de seus resultados.\n§ 3º Fica assegurado aos gestores e chefes do Poder Executivo sucedidos, a qualquer tempo, o acesso a todas as informações e documentos que representem os atos praticados em sua gestão contemplando-se o fornecimento de cópias, certidões ou outros documentos solicitados, devendo o sucessor mantê-los arquivados e organizados."
+          }
+        }
+      ]
     }
   ]
 }
