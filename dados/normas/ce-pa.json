@@ -1183,6 +1183,248 @@
           }
         }
       ]
+    },
+    {
+      "numero": 5,
+      "titulo": "Fiscalização, controle externo e controle interno (arts. 115, 116 e 121)",
+      "artigos": "Arts. 115, 116 e 121",
+      "resumo": [
+        {
+          "tipo": "texto",
+          "conteudo": "A **Assembleia Legislativa** exerce o **controle externo**, com auxílio do **Tribunal de Contas do Estado**. O sistema de **controle interno** de cada Poder também fiscaliza a administração estadual. **Qualquer pessoa**, inclusive privada, que gerencie recursos públicos ou assuma obrigações pecuniárias em nome do Estado deve prestar contas."
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Tema",
+            "Regra"
+          ],
+          "linhas": [
+            [
+              "Governador",
+              "**Parecer prévio** em **60 dias**"
+            ],
+            [
+              "Gestores",
+              "**TCE julga** as contas"
+            ],
+            [
+              "Contratos",
+              "**Assembleia** susta; após **90 dias**, **TCE** decide"
+            ],
+            [
+              "Decisões",
+              "Débito ou multa: **título executivo**"
+            ],
+            [
+              "Relatórios",
+              "**Trimestrais** e **anuais**"
+            ]
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Os **três Poderes** mantêm **controle interno integrado**, que avalia metas, gestão, operações de crédito e direitos do Estado e apoia o controle externo. Conhecida uma irregularidade ou ilegalidade, os responsáveis devem informar ao **TCE**, sob pena de **responsabilidade solidária**. **Cidadão**, **partido político**, **associação** e **sindicato** podem denunciar ao Tribunal, na forma da lei."
+        },
+        {
+          "tipo": "atencao",
+          "conteudo": "**Três pegadinhas:** **1.** O TCE **aprecia** as contas do Governador, mas **julga** as dos administradores. **2.** A sustação direta de **contrato** cabe à **Assembleia**, não ao TCE. **3.** Nomeações para **cargo em comissão** são excetuadas do registro; deputados acessam processos **mesmo não julgados**."
+        }
+      ],
+      "questoes": [
+        {
+          "enunciado": "De acordo com a Constituição do Estado do Pará, como se distribui a fiscalização contábil, financeira, orçamentária, operacional e patrimonial estadual?",
+          "alternativas": {
+            "A": "A Assembleia Legislativa exerce o controle externo, e o sistema de controle interno de cada Poder também realiza a fiscalização.",
+            "B": "A Assembleia Legislativa exerce o controle interno, e o sistema de controle externo de cada Poder realiza a fiscalização.",
+            "C": "O Tribunal de Contas do Estado exerce diretamente o controle externo em substituição à Assembleia Legislativa.",
+            "D": "A Assembleia Legislativa exerce o controle externo, e apenas o Poder Executivo mantém sistema de controle interno.",
+            "E": "A Assembleia Legislativa exerce o controle externo, e a fiscalização limita-se à legalidade e à legitimidade."
+          },
+          "gabarito": "A",
+          "comentario": "A) CORRETA. O art. 115, caput, atribui o controle externo à Assembleia e o interno ao sistema de cada Poder.\nB) INCORRETA. O art. 115, caput, não inverte as modalidades de controle atribuídas à Assembleia e a cada Poder.\nC) INCORRETA. O art. 116, caput, prevê o Tribunal como auxiliar do controle externo a cargo da Assembleia.\nD) INCORRETA. O art. 115, caput, refere-se ao sistema de controle interno de cada Poder, não apenas do Executivo.\nE) INCORRETA. O art. 115, caput, também alcança a economicidade, as subvenções e a renúncia de receitas.",
+          "base_legal": {
+            "dispositivo": "Art. 115, caput, e art. 116, caput",
+            "texto": "Art. 115. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Estado e das entidades da administração direta e indireta, quanto à legalidade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas, será exercida pela Assembléia Legislativa, mediante controle externo, e pelo sistema de controle interno de cada Poder.\nArt. 116. O controle externo, a cargo da Assembléia Legislativa, será exercido com o auxílio do Tribunal de Contas do Estado, ao qual compete:"
+          }
+        },
+        {
+          "enunciado": "Segundo a Constituição do Estado do Pará, assinale a alternativa INCORRETA sobre prestação de contas e fiscalização mútua entre Estado e Municípios.",
+          "alternativas": {
+            "A": "A pessoa jurídica privada que gerencie dinheiros públicos está sujeita à obrigação de prestar contas.",
+            "B": "A prestação de contas alcança quem assuma obrigações de natureza pecuniária em nome do Estado.",
+            "C": "A fiscalização mútua entre Estado e Municípios ocorre mediante gestões administrativas entre seus órgãos de controle externo.",
+            "D": "A cessão de recursos entre Estado e Municípios pode ocorrer por doações, repasses, ajustes e antecipação de receitas.",
+            "E": "O sistema de fiscalização mútua também abrange investimentos para a realização de obras específicas."
+          },
+          "gabarito": "C",
+          "comentario": "A) CORRETA (opção verdadeira). O art. 115, § 1°, inclui pessoas jurídicas privadas que gerenciem dinheiros públicos.\nB) CORRETA (opção verdadeira). O art. 115, § 1°, inclui quem assuma obrigações pecuniárias em nome do Estado.\nC) INCORRETA (gabarito). O art. 115, § 2°, prevê gestões administrativas entre os órgãos internos, e não entre órgãos de controle externo.\nD) CORRETA (opção verdadeira). O art. 115, § 2°, enumera expressamente essas formas de cessão de recursos.\nE) CORRETA (opção verdadeira). O art. 115, § 2°, inclui investimentos destinados a obras específicas.",
+          "base_legal": {
+            "dispositivo": "Art. 115, caput e §§ 1° e 2°",
+            "texto": "Art. 115. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Estado e das entidades da administração direta e indireta, quanto à legalidade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas, será exercida pela Assembléia Legislativa, mediante controle externo, e pelo sistema de controle interno de cada Poder.\n§ 1°. Prestará contas qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais o Estado responda, ou que, em nome deste, assuma obrigações de natureza pecuniária.\n§ 2°. Estado e Municípios, na forma da lei, manterão sistema de fiscalização mútua, mediante gestões administrativas entre os seus órgãos internos, nos assuntos em que sejam partes interessadas, em decorrência de convênio e disposições legais que admitem a cessão de recursos um ao outro, seja sob forma de doação, repasses, ajustes, antecipação de receitas, seja sob forma de investimentos para realização de obras específicas."
+          }
+        },
+        {
+          "enunciado": "Conforme a Constituição do Estado do Pará, qual alternativa distingue corretamente a apreciação das contas do Governador do julgamento das contas de outros responsáveis?",
+          "alternativas": {
+            "A": "O Tribunal de Contas julga as contas anuais do Governador no prazo de sessenta dias após recebê-las.",
+            "B": "O Tribunal de Contas aprecia as contas anuais do Governador por parecer prévio elaborado em sessenta dias do recebimento.",
+            "C": "O Tribunal de Contas emite parecer prévio sobre as contas dos administradores e demais responsáveis pelos valores públicos.",
+            "D": "O Tribunal de Contas aprecia as contas anuais do Governador mediante parecer prévio elaborado em noventa dias do recebimento.",
+            "E": "O Tribunal de Contas julga contas de administradores da administração indireta somente em casos de perda ou extravio de bens."
+          },
+          "gabarito": "B",
+          "comentario": "A) INCORRETA. O art. 116, I, prevê apreciação por parecer prévio, não julgamento das contas anuais do Governador.\nB) CORRETA. O art. 116, I, fixa parecer prévio elaborado em sessenta dias contados do recebimento.\nC) INCORRETA. O art. 116, II, atribui ao Tribunal o julgamento das contas dos administradores e demais responsáveis.\nD) INCORRETA. O prazo do parecer prévio é de sessenta dias, conforme o art. 116, I.\nE) INCORRETA. O art. 116, II, não restringe o julgamento de administradores da administração indireta a perdas ou extravios.",
+          "base_legal": {
+            "dispositivo": "Art. 116, caput e incisos I e II",
+            "texto": "Art. 116. O controle externo, a cargo da Assembléia Legislativa, será exercido com o auxílio do Tribunal de Contas do Estado, ao qual compete:\nI - apreciar as contas prestadas anualmente pelo Governador, mediante parecer prévio, que deverá ser elaborado em sessenta dias a contar de seu recebimento;\nII - julgar as contas dos administradores e demais responsáveis por dinheiros, bens e valores públicos da administração direta e indireta, incluídas as fundações e sociedades instituídas e mantidas pelo Poder Público estadual e as contas daqueles que derem causa à perda, extravio ou outra irregularidade de que resulte prejuízo ao erário público;"
+          }
+        },
+        {
+          "enunciado": "De acordo com a Constituição do Estado do Pará, assinale a alternativa INCORRETA sobre as competências do Tribunal de Contas do Estado.",
+          "alternativas": {
+            "A": "O Tribunal pode realizar inspeções e auditorias por iniciativa de Comissão técnica ou de inquérito.",
+            "B": "O Tribunal fiscaliza recursos repassados pelo Estado mediante convênio, acordo ou ajuste.",
+            "C": "O Tribunal aprecia, para fins de registro, a legalidade das concessões de aposentadorias, reformas e pensões.",
+            "D": "O Tribunal presta informações solicitadas por Comissões da Assembleia sobre resultados de auditorias e inspeções.",
+            "E": "O Tribunal aprecia, para fins de registro, as nomeações destinadas a cargos de provimento em comissão."
+          },
+          "gabarito": "E",
+          "comentario": "A) CORRETA (opção verdadeira). O art. 116, IV, admite iniciativas de Comissão técnica ou de inquérito.\nB) CORRETA (opção verdadeira). O art. 116, V, prevê a fiscalização de recursos repassados por esses instrumentos.\nC) CORRETA (opção verdadeira). O art. 116, III, abrange as concessões de aposentadorias, reformas e pensões, com a ressalva prevista no próprio inciso.\nD) CORRETA (opção verdadeira). O art. 116, VII, inclui pedidos de qualquer Comissão da Assembleia.\nE) INCORRETA (gabarito). O art. 116, III, excetua expressamente as nomeações para cargo de provimento em comissão.",
+          "base_legal": {
+            "dispositivo": "Art. 116, caput e incisos III, IV, V e VII",
+            "texto": "Art. 116. O controle externo, a cargo da Assembléia Legislativa, será exercido com o auxílio do Tribunal de Contas do Estado, ao qual compete:\nIII - apreciar, para fins de registro, a legalidade dos atos de admissão de pessoal, a qualquer título, na administração direta e indireta, incluídas as fundações instituídas e mantidas pelo Poder Público, excetuadas as nomeações para cargo de provimento em comissão, bem como a das concessões de aposentadorias, reformas e pensões, ressalvadas as melhorias posteriores que não alterem o fundamento legal do ato concessório;\nIV - realizar, por iniciativa própria, da Assembléia Legislativa, de Comissão técnica ou de inquérito, inspeções e auditorias de natureza contábil, financeira, orçamentária, operacional e patrimonial, nas unidades administrativas dos Poderes Legislativo, Executivo e Judiciário, e demais entidades referidas no inciso II;\nV - fiscalizar a aplicação de quaisquer recursos repassados pelo Estado, mediante convênio, acordo, ajuste ou outros instrumentos congêneres;\nVII - prestar as informações solicitadas pela Assembléia Legislativa, ou por qualquer de suas Comissões, sobre a fiscalização contábil, financeira, orçamentária, operacional e patrimonial e sobre resultados de auditorias e inspeções realizadas;"
+          }
+        },
+        {
+          "enunciado": "Na hipótese de ilegalidade de despesa ou irregularidade de contas, que providência sancionatória a Constituição do Estado do Pará atribui ao Tribunal de Contas do Estado?",
+          "alternativas": {
+            "A": "Aplicar multa de valor necessariamente igual ao dano causado ao erário público.",
+            "B": "Aplicar sanções estabelecidas em regulamento do Tribunal, independentemente de previsão legal.",
+            "C": "Limitar-se a representar ao Poder competente, sem aplicar sanções aos responsáveis.",
+            "D": "Aplicar sanções previstas em lei, incluindo multa proporcional ao dano causado ao erário.",
+            "E": "Aplicar sanções somente por irregularidade de contas, afastada a ilegalidade de despesa."
+          },
+          "gabarito": "D",
+          "comentario": "A) INCORRETA. O art. 116, VIII, prevê multa proporcional ao dano, não necessariamente igual a ele.\nB) INCORRETA. O art. 116, VIII, exige sanções previstas em lei, não bastando previsão em regulamento do Tribunal.\nC) INCORRETA. O art. 116, VIII, também permite aplicar sanções; a representação aparece no inciso XI.\nD) CORRETA. O art. 116, VIII, prevê expressamente sanções legais e multa proporcional ao dano.\nE) INCORRETA. O art. 116, VIII, abrange tanto ilegalidade de despesa quanto irregularidade de contas.",
+          "base_legal": {
+            "dispositivo": "Art. 116, caput e incisos VIII e XI",
+            "texto": "Art. 116. O controle externo, a cargo da Assembléia Legislativa, será exercido com o auxílio do Tribunal de Contas do Estado, ao qual compete:\nVIII - aplicar aos responsáveis, em caso de ilegalidade de despesa ou irregularidade de contas, as sanções previstas em lei, que estabelecerá, entre outras cominações, multa proporcional ao dano causado ao erário;\nXI - representar ao Poder competente sobre irregularidades ou abusos apurados."
+          }
+        },
+        {
+          "enunciado": "Segundo a Constituição do Estado do Pará, assinale a alternativa INCORRETA quanto à atuação fiscalizatória do Tribunal de Contas do Estado.",
+          "alternativas": {
+            "A": "Se for verificada ilegalidade, compete ao Poder Executivo assinar prazo para a correção pelo órgão ou entidade responsável.",
+            "B": "O Tribunal fiscaliza a aplicação das quotas entregues pela União ao Estado referentes ao Fundo de Participação.",
+            "C": "O Tribunal pode representar ao Poder competente sobre irregularidades ou abusos apurados.",
+            "D": "Se não for atendido o prazo assinado, o Tribunal pode sustar a execução do ato impugnado, comunicando a decisão à Assembleia Legislativa.",
+            "E": "O Tribunal pode realizar auditorias operacionais nas unidades administrativas dos Poderes Legislativo, Executivo e Judiciário."
+          },
+          "gabarito": "A",
+          "comentario": "A) INCORRETA (gabarito). O art. 116, IX, atribui ao Tribunal, e não ao Poder Executivo, a assinatura do prazo.\nB) CORRETA (opção verdadeira). O art. 116, VI, prevê essa fiscalização das quotas do Fundo de Participação.\nC) CORRETA (opção verdadeira). O art. 116, XI, estabelece a representação ao Poder competente.\nD) CORRETA (opção verdadeira). O art. 116, IX e X, prevê a assinatura de prazo e, se não atendido, a sustação do ato com comunicação à Assembleia.\nE) CORRETA (opção verdadeira). O art. 116, IV, admite auditorias operacionais nesses três Poderes.",
+          "base_legal": {
+            "dispositivo": "Art. 116, caput e incisos IV, VI, IX, X e XI",
+            "texto": "Art. 116. O controle externo, a cargo da Assembléia Legislativa, será exercido com o auxílio do Tribunal de Contas do Estado, ao qual compete:\nIV - realizar, por iniciativa própria, da Assembléia Legislativa, de Comissão técnica ou de inquérito, inspeções e auditorias de natureza contábil, financeira, orçamentária, operacional e patrimonial, nas unidades administrativas dos Poderes Legislativo, Executivo e Judiciário, e demais entidades referidas no inciso II;\nVI - fiscalizar a aplicação das quotas entregues pela União ao Estado, referentes ao Fundo de Participação estabelecido no art. 159 da Constituição Federal;\nIX - assinar prazo para que o órgão ou entidade adote as providências necessárias ao exato cumprimento da lei, se verificada ilegalidade;\nX - sustar, se não atendido, a execução do ato impugnado, comunicando a decisão à Assembléia Legislativa;\nXI - representar ao Poder competente sobre irregularidades ou abusos apurados."
+          }
+        },
+        {
+          "enunciado": "Em uma fiscalização estadual, detectou-se irregularidade em contrato administrativo. A Assembleia Legislativa e o Poder Executivo não efetivaram as medidas cabíveis em noventa dias. Segundo a Constituição do Estado do Pará, qual é o procedimento aplicável?",
+          "alternativas": {
+            "A": "O Tribunal susta diretamente o contrato, solicita medidas à Assembleia e decide após noventa dias de inércia.",
+            "B": "A Assembleia susta o contrato, solicita medidas ao Executivo e a Mesa Diretora decide após noventa dias.",
+            "C": "A Assembleia susta diretamente o contrato, pede medidas imediatas ao Executivo e, sem providências em noventa dias, o Tribunal decide.",
+            "D": "A Assembleia susta diretamente o contrato, solicita medidas ao Executivo e o Tribunal decide após cento e vinte dias.",
+            "E": "O Executivo susta diretamente o contrato e a Assembleia decide após noventa dias sem providências."
+          },
+          "gabarito": "C",
+          "comentario": "A) INCORRETA. O art. 116, § 1°, confere à Assembleia a sustação direta do contrato, e não ao Tribunal.\nB) INCORRETA. O art. 116, § 2°, confere ao Tribunal, não à Mesa Diretora, a decisão após noventa dias sem medidas.\nC) CORRETA. Os §§ 1° e 2° do art. 116 preveem sustação direta pela Assembleia, solicitação imediata ao Executivo e decisão do Tribunal após noventa dias sem medidas.\nD) INCORRETA. O art. 116, § 2°, fixa noventa dias, e não cento e vinte.\nE) INCORRETA. O art. 116, § 1°, atribui a sustação à Assembleia; o § 2° atribui a decisão posterior ao Tribunal.",
+          "base_legal": {
+            "dispositivo": "Art. 116, caput e §§ 1° e 2°",
+            "texto": "Art. 116. O controle externo, a cargo da Assembléia Legislativa, será exercido com o auxílio do Tribunal de Contas do Estado, ao qual compete:\n§ 1°. No caso de contrato, o ato de sustação será adotado diretamente pela Assembléia Legislativa, que solicitará, de imediato, ao Poder Executivo as medidas cabíveis;\n§ 2°. Se a Assembléia Legislativa ou o Poder Executivo, no prazo de noventa dias, não efetivar as medidas previstas no parágrafo anterior, o Tribunal decidirá a respeito."
+          }
+        },
+        {
+          "enunciado": "De acordo com a Constituição do Estado do Pará, assinale a alternativa INCORRETA sobre decisões, relatórios e acesso a processos do Tribunal de Contas do Estado.",
+          "alternativas": {
+            "A": "Decisões do Tribunal das quais resulte imputação de débito ou multa têm eficácia de título executivo.",
+            "B": "O Tribunal encaminha à Assembleia Legislativa relatórios de suas atividades trimestral e anualmente.",
+            "C": "O deputado estadual tem acesso a processos de diligências dos Poderes Legislativo, Executivo e Judiciário no Tribunal.",
+            "D": "O deputado estadual só pode acessar processos de contas depois do respectivo julgamento pelo Tribunal.",
+            "E": "O Tribunal representa ao Poder competente sobre irregularidades ou abusos apurados."
+          },
+          "gabarito": "D",
+          "comentario": "A) CORRETA (opção verdadeira). O art. 116, § 3°, atribui eficácia de título executivo a essas decisões.\nB) CORRETA (opção verdadeira). O art. 116, § 4°, determina relatórios trimestrais e anuais à Assembleia.\nC) CORRETA (opção verdadeira). O art. 116, § 5°, assegura acesso a processos de diligências dos três Poderes.\nD) INCORRETA (gabarito). O art. 116, § 5°, assegura acesso independentemente de julgamento prévio.\nE) CORRETA (opção verdadeira). O art. 116, XI, prevê representação ao Poder competente.",
+          "base_legal": {
+            "dispositivo": "Art. 116, caput, inciso XI e §§ 3°, 4° e 5°",
+            "texto": "Art. 116. O controle externo, a cargo da Assembléia Legislativa, será exercido com o auxílio do Tribunal de Contas do Estado, ao qual compete:\nXI - representar ao Poder competente sobre irregularidades ou abusos apurados.\n§ 3°. As decisões do Tribunal de que resulte imputação de débito ou multa terão eficácia de título executivo.\n§ 4°. O Tribunal encaminhará à Assembléia Legislativa, trimestral e anualmente, relatório de suas atividades.\n§ 5°. É assegurado ao Deputado Estadual, no Tribunal de Contas do Estado, acesso a processos de diligências, inspeções, auditorias e de contas, dos Poderes Legislativo, Executivo e Judiciário, independentemente de já terem sido julgados pelo Tribunal."
+          }
+        },
+        {
+          "enunciado": "Conforme a Constituição do Estado do Pará, qual das situações abaixo é expressamente ressalvada da apreciação de legalidade para fins de registro pelo Tribunal de Contas do Estado?",
+          "alternativas": {
+            "A": "A concessão inicial de aposentadoria na administração estadual.",
+            "B": "A melhoria posterior que não altera o fundamento legal do ato concessório.",
+            "C": "A concessão inicial de pensão vinculada à administração estadual.",
+            "D": "A concessão inicial de reforma no âmbito da administração estadual.",
+            "E": "A melhoria posterior que altera o fundamento legal do ato concessório."
+          },
+          "gabarito": "B",
+          "comentario": "A) INCORRETA. O art. 116, III, prevê apreciação das concessões de aposentadorias.\nB) CORRETA. O art. 116, III, ressalva melhorias posteriores que não alterem o fundamento legal do ato concessório.\nC) INCORRETA. O art. 116, III, inclui concessões de pensões na apreciação para registro.\nD) INCORRETA. O art. 116, III, inclui concessões de reformas na apreciação para registro.\nE) INCORRETA. A ressalva do art. 116, III, exige que a melhoria posterior não altere o fundamento legal do ato.",
+          "base_legal": {
+            "dispositivo": "Art. 116, caput e inciso III",
+            "texto": "Art. 116. O controle externo, a cargo da Assembléia Legislativa, será exercido com o auxílio do Tribunal de Contas do Estado, ao qual compete:\nIII - apreciar, para fins de registro, a legalidade dos atos de admissão de pessoal, a qualquer título, na administração direta e indireta, incluídas as fundações instituídas e mantidas pelo Poder Público, excetuadas as nomeações para cargo de provimento em comissão, bem como a das concessões de aposentadorias, reformas e pensões, ressalvadas as melhorias posteriores que não alterem o fundamento legal do ato concessório;"
+          }
+        },
+        {
+          "enunciado": "De acordo com a Constituição do Estado do Pará, assinale a alternativa INCORRETA acerca das finalidades do sistema de controle interno.",
+          "alternativas": {
+            "A": "Os Poderes Legislativo, Executivo e Judiciário mantêm, de forma integrada, o sistema de controle interno.",
+            "B": "O sistema avalia o cumprimento das metas do plano plurianual e a execução dos programas de governo.",
+            "C": "O sistema comprova a legalidade e avalia eficácia e eficiência da gestão financeira nos órgãos estaduais.",
+            "D": "O sistema apoia o controle externo no exercício de sua missão institucional.",
+            "E": "O controle de direitos e haveres atribuído ao sistema de controle interno refere-se aos Municípios."
+          },
+          "gabarito": "E",
+          "comentario": "A) CORRETA (opção verdadeira). O art. 121, caput, determina a manutenção integrada pelos três Poderes.\nB) CORRETA (opção verdadeira). O art. 121, I, prevê a avaliação das metas e programas de governo.\nC) CORRETA (opção verdadeira). O art. 121, II, prevê comprovação de legalidade e avaliação da eficácia e eficiência.\nD) CORRETA (opção verdadeira). O art. 121, IV, determina apoio ao controle externo.\nE) INCORRETA (gabarito). O art. 121, III, refere-se aos direitos e haveres do Estado, não dos Municípios.",
+          "base_legal": {
+            "dispositivo": "Art. 121, caput e incisos I a IV",
+            "texto": "Art. 121. Os Poderes Legislativo, Executivo e Judiciário manterão, de forma integrada, com auxílio dos respectivos órgãos de auditoria, sistema de controle interno com a finalidade de:\nI - avaliar o cumprimento das metas previstas no plano plurianual, a execução dos programas de governo e dos orçamentos do Estado;\nII - comprovar a legalidade e avaliar os resultados, quanto à eficácia e eficiência, da gestão orçamentária, financeira e patrimonial nos órgãos e entidades da administração estadual, bem como da aplicação de recursos públicos por entidades de direito privado;\nIII - exercer o controle das operações de crédito, avais e garantias, bem como dos direitos e haveres do Estado;\nIV - apoiar o controle externo no exercício de sua missão institucional."
+          }
+        },
+        {
+          "enunciado": "Conforme a Constituição do Estado do Pará, o que devem fazer os responsáveis pelo controle interno ao tomarem conhecimento de irregularidade ou ilegalidade?",
+          "alternativas": {
+            "A": "Dar ciência à Assembleia Legislativa, sob pena de responsabilidade solidária.",
+            "B": "Dar ciência ao Tribunal de Contas do Estado apenas em caso de ilegalidade, sob pena de responsabilidade solidária.",
+            "C": "Dar ciência ao Tribunal de Contas do Estado, sob pena de responsabilidade subsidiária.",
+            "D": "Dar ciência ao Tribunal de Contas do Estado, sob pena de responsabilidade solidária.",
+            "E": "Dar ciência ao Tribunal de Contas do Estado somente após a conclusão da auditoria, sob pena de responsabilidade solidária."
+          },
+          "gabarito": "D",
+          "comentario": "A) INCORRETA. O art. 121, § 1°, estabelece comunicação ao Tribunal de Contas do Estado, não à Assembleia Legislativa.\nB) INCORRETA. O art. 121, § 1°, exige comunicação tanto de irregularidade quanto de ilegalidade.\nC) INCORRETA. O art. 121, § 1°, prevê responsabilidade solidária, não subsidiária.\nD) CORRETA. O art. 121, § 1°, exige ciência ao Tribunal sob pena de responsabilidade solidária.\nE) INCORRETA. O art. 121, § 1°, vincula o dever de comunicação ao conhecimento da irregularidade ou ilegalidade, não à conclusão da auditoria.",
+          "base_legal": {
+            "dispositivo": "Art. 121, caput e § 1°",
+            "texto": "Art. 121. Os Poderes Legislativo, Executivo e Judiciário manterão, de forma integrada, com auxílio dos respectivos órgãos de auditoria, sistema de controle interno com a finalidade de:\n§ 1°. Os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, dela darão ciência ao Tribunal de Contas do Estado, sob pena de responsabilidade solidária."
+          }
+        },
+        {
+          "enunciado": "Segundo a Constituição do Estado do Pará, assinale a alternativa INCORRETA sobre a legitimidade para denunciar irregularidades e ilegalidades ao Tribunal de Contas do Estado.",
+          "alternativas": {
+            "A": "Qualquer cidadão é parte legítima para apresentar denúncia perante o Tribunal de Contas do Estado, na forma da lei.",
+            "B": "Uma associação é parte legítima para denunciar irregularidades perante o Tribunal de Contas do Estado, na forma da lei.",
+            "C": "Um partido político deve apresentar essas denúncias à Assembleia Legislativa, e não ao Tribunal de Contas do Estado.",
+            "D": "Um sindicato é parte legítima para denunciar ilegalidades perante o Tribunal de Contas do Estado, na forma da lei.",
+            "E": "As denúncias previstas podem ter por objeto tanto irregularidades quanto ilegalidades, na forma da lei."
+          },
+          "gabarito": "C",
+          "comentario": "A) CORRETA (opção verdadeira). O art. 121, § 2°, legitima qualquer cidadão a denunciar ao Tribunal.\nB) CORRETA (opção verdadeira). O art. 121, § 2°, inclui expressamente associações entre os legitimados.\nC) INCORRETA (gabarito). O art. 121, § 2°, indica o Tribunal de Contas do Estado como destinatário das denúncias, inclusive as de partidos políticos.\nD) CORRETA (opção verdadeira). O art. 121, § 2°, inclui expressamente sindicatos entre os legitimados.\nE) CORRETA (opção verdadeira). O art. 121, § 2°, contempla denúncias de irregularidades ou ilegalidades.",
+          "base_legal": {
+            "dispositivo": "Art. 121, caput e § 2°",
+            "texto": "Art. 121. Os Poderes Legislativo, Executivo e Judiciário manterão, de forma integrada, com auxílio dos respectivos órgãos de auditoria, sistema de controle interno com a finalidade de:\n§ 2°. Qualquer cidadão, partido político, associação ou sindicato é parte legítima para, na forma da lei, denunciar irregularidades ou ilegalidades perante o Tribunal de Contas do Estado."
+          }
+        }
+      ]
     }
   ]
 }
