@@ -97,7 +97,7 @@
           "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei06_1997_74529.pdf"
         }
       ],
-      "material": null
+      "material": "dados/normas/res-14-1992.json"
     },
     {
       "id": "dl-14-1997",
@@ -615,7 +615,7 @@
           "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei14_1992_66175.pdf"
         }
       ],
-      "material": null
+      "material": "dados/normas/res-14-1992.json"
     },
     {
       "id": "res-02-1993",
@@ -693,7 +693,7 @@
           "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei29_1993_71415.pdf"
         }
       ],
-      "material": null
+      "material": "dados/normas/res-14-1992.json"
     },
     {
       "id": "res-04-1995",
