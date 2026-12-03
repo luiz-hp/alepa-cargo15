@@ -44,7 +44,7 @@ PONTOS QUE EXIGEM EXATIDÃO (confira cada um no texto antes de usar)
 {pontos}
 
 TIPOS DE QUESTÃO
-- Pelo menos {neg} questões no formato "assinale a alternativa INCORRETA".
+- Pelo menos {neg} questões no formato "assinale a alternativa INCORRETA".{caso_linha}
 - Estilo de banca: troca de órgãos, de números e prazos, de marcos (publicação x efeitos), de critérios, de qualificativos (somente x preferencialmente; poderá x deverá) e de itens de listas fechadas.
 
 REGRAS DAS QUESTÕES
@@ -58,7 +58,7 @@ REGRAS DAS QUESTÕES
 8. base_legal: dispositivo e trecho LITERAL completo, copiado do texto sem alterar nenhuma palavra, nenhum sinal e nenhuma pontuação (inclusive erros de grafia, acentuação e maiúsculas do original), sem reticências e sem rótulos colados antes do texto (escreva "Parágrafo único. Texto...", e não "Art. 1º, parágrafo único. Texto..."; o artigo vai no campo "dispositivo"). Cada dispositivo fica numa única linha: não reproduza as quebras de linha do texto colado. Ao citar inciso ou parágrafo, inclua também a linha do caput do artigo. A base_legal deve sustentar TODAS as alternativas.
 9. Ementa, preâmbulo, assinaturas, dados de publicação e linhas iniciadas por asterisco não são texto normativo: não os use como base_legal nem faça questões sobre eles.
 10. Quando o texto remeter a outra norma, não faça perguntas sobre o conteúdo dessa outra norma.
-11. Os enunciados citam "a {norma}". Gabaritos distribuídos entre A e E, sem passar de 30% na mesma letra.
+11. Os enunciados citam "{citacao}". Gabaritos distribuídos entre A e E, sem passar de 30% na mesma letra.
 12. Escreva tudo em português, sem notas internas e sem marcadores de citação como [1]. Não numere os enunciados.
 
 RESUMO
@@ -81,7 +81,7 @@ Responda SOMENTE com um bloco de código JSON válido. Aspas duplas dentro de te
   ],
   "questoes": [
     {{
-      "enunciado": "De acordo com a {norma}, ...",
+      "enunciado": "De acordo com {citacao}, ...",
       "alternativas": {{ "A": "texto", "B": "texto", "C": "texto", "D": "texto", "E": "texto" }},
       "gabarito": "C",
       "comentario": "A) INCORRETA. Motivo.\\nB) INCORRETA. Motivo.\\nC) CORRETA. Motivo.\\nD) INCORRETA. Motivo.\\nE) INCORRETA. Motivo.",
@@ -90,7 +90,7 @@ Responda SOMENTE com um bloco de código JSON válido. Aspas duplas dentro de te
   ]
 }}
 
-Antes de responder, confira: são {n} questões; a distribuição segue a lista acima; há pelo menos {neg} questões INCORRETA e 1 caso prático; os gabaritos estão espalhados; cada gabarito confere com a base_legal; não há reticências; o JSON é válido.
+Antes de responder, confira: são {n} questões; a distribuição segue a lista acima; há pelo menos {neg} questões INCORRETA{caso}; os gabaritos estão espalhados; cada gabarito confere com a base_legal; não há reticências; o JSON é válido.
 
 TEXTO DA NORMA:
 
@@ -118,10 +118,43 @@ def nome_norma(meta):
     return f"{meta['tipo']} nº {meta['numero']}/{meta['ano']}"
 
 
+def sem_redacao_anterior(linhas):
+    """Tira os blocos "* A redação anterior continha o seguinte teor:" e o texto revogado que vem logo abaixo."""
+    saida, pulando = [], False
+    for l in linhas:
+        if re.match(r"^\*.*reda[çc][ãa]o (anterior|original)", l, re.I):
+            pulando = True
+            continue
+        if pulando:
+            if l.strip():
+                continue
+            pulando = False
+        saida.append(l)
+    return saida
+
+
+def aplica_registro(rec):
+    """Ajusta campos do registro (ementa, observação) indicados na receita, se ainda estiverem diferentes."""
+    ajustes = rec.get("registro") or {}
+    if not ajustes:
+        return []
+    reg = json.loads(REGISTRO.read_text(encoding="utf-8"))
+    feitos = []
+    for n in reg["normas"]:
+        for campo, valor in ajustes.get(n["id"], {}).items():
+            if n.get(campo) != valor:
+                n[campo] = valor
+                feitos.append(f"{n['id']}.{campo}")
+    if feitos:
+        REGISTRO.write_text(json.dumps(reg, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return feitos
+
+
 def le_texto(fonte, trecho=None):
     caminho = TEXTOS / f"{fonte}.txt"
     linhas = [re.sub(r"[ \t]{2,}", " ", l.strip()) for l in caminho.read_text(encoding="utf-8").splitlines()]
     linhas = [l for l in linhas if not re.fullmatch(r"_{5,}", l.strip())]
+    linhas = sem_redacao_anterior(linhas)
     if trecho:
         a, b = trecho
         inicios = {}
@@ -168,11 +201,19 @@ def main():
     for f in parte.get("fontes", fontes):
         cabeca = f"[{nome_norma(reg[f])}]\n" if len(parte.get("fontes", fontes)) > 1 and f in reg else ""
         blocos.append(cabeca + le_texto(f, parte.get("trecho")))
+    for feito in aplica_registro(rec):
+        print(f"Registro ajustado: {feito}")
+    reg = {n["id"]: n for n in json.loads(REGISTRO.read_text(encoding="utf-8"))["normas"]}
+    norma = parte.get("norma", norma)
+    citacao = parte.get("citacao", f"a {norma}")
+    caso = parte.get("caso_pratico", True)
     n = parte["questoes"]
     artigos = parte["artigos"]
     msg = GERACAO.format(
-        norma=norma, titulo=parte["titulo"], artigos=artigos, artigos_min=artigos[0].lower() + artigos[1:], n=n,
+        norma=norma, citacao=citacao, titulo=parte["titulo"], artigos=artigos, artigos_min=artigos[0].lower() + artigos[1:], n=n,
         neg=math.ceil(0.35 * n), palavras=parte.get("palavras_resumo", 250),
+        caso=" e 1 caso prático" if caso else "",
+        caso_linha="\n- Inclua 1 caso prático (uma situação concreta resolvida pelo texto)." if caso else "",
         obs=(parte["observacoes"] + "\n") if parte.get("observacoes") else "",
         distribuicao="\n".join(f"- {d}" for d in parte["distribuicao"]),
         pontos="\n".join(f"- {p}" for p in parte["pontos"]),

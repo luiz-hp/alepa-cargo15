@@ -1,0 +1,112 @@
+{
+  "id": "res-04-1993",
+  "titulo_pagina": "Consultoria Técnica (Res. 04/1993 e Res. 18/1993)",
+  "fontes": [
+    "res-04-1993",
+    "res-18-1993"
+  ],
+  "ids": [
+    "res-18-1993"
+  ],
+  "registro": {
+    "res-04-1993": {
+      "ementa": "Aprova o Regimento Interno da Consultoria Técnica da Assembléia Legislativa do Estado do Pará.",
+      "observacao": "Há outra Resolução nº 04/1993, de 13/10/1993 (Sala Celino Rodrigues da Silva), tratada na parte 3 desta página."
+    }
+  },
+  "notas": [
+    "**Consolidação**: o texto do Regimento já incorpora a **Resolução nº 18/1993**, que acrescentou a alínea \"n\" ao art. 3º (Projeto de Interiorização do Poder Legislativo) e deu nova redação aos arts. 5º e 10; seus efeitos financeiros retroagiram a 1º de janeiro de 1993 (art. 4º da Res. 18/1993).",
+    "**Vigência**: não há, no Banco de Leis da ALEPA, ato que revogue o Regimento Interno da Consultoria Técnica (consulta em dezembro de 2026). A Consultoria Técnica continua entre os órgãos de assessoramento da Assembleia na Constituição Estadual (art. 90, parágrafo único) e no Regimento Interno de 2022 (art. 339).",
+    "**Duas Resoluções nº 04/1993**: o edital cita apenas \"Resoluções 02, 04, 05, 18 e 29/1993\". Como a Res. 18/1993 altera o Regimento da Consultoria Técnica, as partes 1 e 2 tratam desse Regimento; a parte 3 cobre, por precaução, a outra Resolução nº 04/1993, de 13 de outubro de 1993 (Sala Celino Rodrigues da Silva).",
+    "Grafias do original mantidas nas bases legais: \"permanece\" (art. 5º, \"a\"; leia-se \"permanente\"), \"dou férias\" (art. 13) e \"discursão\" (arts. 21 e 27)."
+  ],
+  "partes": [
+    {
+      "titulo": "Consultoria Técnica: composição, competências, Coordenador e Consultores (arts. 1º a 10)",
+      "artigos": "Arts. 1º a 10 e Res. 18/1993",
+      "questoes": 12,
+      "norma": "Regimento Interno da Consultoria Técnica da Assembleia Legislativa (Resolução nº 04/1993, alterada pela Resolução nº 18/1993)",
+      "citacao": "o Regimento Interno da Consultoria Técnica da Assembleia Legislativa (Resolução nº 04/1993)",
+      "trecho": [
+        1,
+        10
+      ],
+      "observacoes": "NÃO faça questões sobre o art. 9º, alínea \"k\" (o original omite o número do artigo do DL 70/90), nem sobre o conteúdo da Resolução nº 003/93, da Resolução nº 37/91 ou do art. 90 da Constituição Estadual. Nas alternativas, escreva \"assessoramento permanente\" (o original traz \"permanece\", erro de digitação), mas mantenha \"permanece\" na base_legal. No campo \"dispositivo\", escreva \"Regimento, art. X\" para os artigos do Regimento, \"Res. 04/1993, art. X\" para os dois artigos iniciais da Resolução que o aprova e \"Res. 18/1993, art. X\" para os artigos da Resolução nº 18/1993.",
+      "distribuicao": [
+        "Regimento, arts. 1º, 2º e 4º (subordinação à Presidência, composição, pessoal de apoio, assessoria individual e/ou colegiada): 1",
+        "Regimento, art. 3º, alíneas \"a\" a \"n\" (competências; a alínea \"n\" foi acrescentada pela Res. 18/1993): 3",
+        "Regimento, art. 5º (competência exclusiva: Prefeituras e Câmaras Municipais; Congressos Municipalistas): 2",
+        "Regimento, arts. 6º a 8º (nomeação, competências e substituição do Coordenador): 2",
+        "Regimento, art. 9º (requisitos e competências do Consultor, exceto a alínea \"k\"): 2",
+        "Regimento, art. 10, e Res. 18/1993, art. 4º (gratificação de representação em dobro; vigência e efeitos financeiros retroativos): 1",
+        "1 caso prático envolvendo o Coordenador e os Consultores: 1"
+      ],
+      "pontos": [
+        "Art. 1º: subordinada administrativamente à Presidência do Poder Legislativo; composta pelo Coordenador e Consultores efetivos e comissionados. Art. 2º: o pessoal de apoio integra administrativamente a Consultoria.",
+        "Art. 3º, \"a\": assessoramento técnico e jurídico à Mesa Diretora e parecer escrito \"quando solicitado pela Presidência\"; \"b\": Deputados e Comissões Permanentes e Temporárias; \"d\": elaborar Projetos de Lei, Decretos Legislativos e de Resoluções; \"h\": propor e coordenar a execução da política de modernização administrativa; \"l\": pareceres em processos administrativos, ressalvados os de natureza individual ou coletiva da Consultoria Técnica; \"n\": coordenar o Projeto de Interiorização do Poder Legislativo, assessorando as Comissões.",
+        "Art. 4º: atividades em regime de assessoria individual e/ou colegiado.",
+        "Art. 5º (Capítulo III, competência EXCLUSIVA): \"a\" assessoramento às Prefeituras e Câmaras Municipais do Estado do Pará; \"b\" organização dos Congressos Municipalistas do Estado do Pará, estabelecida pela Resolução nº 003/93.",
+        "Art. 6º: Coordenador nomeado pelo Presidente da Assembleia, escolhido dentre os Consultores EFETIVOS. Art. 8º: substituto em férias, licença ou impedimento é o Consultor que a Presidência designar.",
+        "Art. 7º: o Coordenador examina pareceres e, em caso de discordância, os remete ao Colegiado; avoca processos; convoca e preside o Colegiado; designa, quando solicitado, Consultores para sindicância ou comissões de inquérito; apresenta ANUALMENTE à Mesa Diretora o relatório dos trabalhos.",
+        "Art. 9º: Consultor é titular de cargo efetivo e comissionado, com nível superior e inscrição regular no órgão de classe; alínea \"l\": preside sindicância quando designado pela MESA DIRETORA.",
+        "Art. 10: gratificação de representação EM DOBRO, em decorrência da competência exclusiva do Capítulo III. Res. 18/1993, art. 4º: vigência na data da publicação; efeitos financeiros retroagem a 1º de janeiro de 1993."
+      ]
+    },
+    {
+      "titulo": "Consultoria Técnica: distribuição, pareceres, projetos e Colegiado (arts. 11 a 31)",
+      "artigos": "Arts. 11 a 31",
+      "questoes": 12,
+      "norma": "Regimento Interno da Consultoria Técnica da Assembleia Legislativa (Resolução nº 04/1993, alterada pela Resolução nº 18/1993)",
+      "citacao": "o Regimento Interno da Consultoria Técnica da Assembleia Legislativa (Resolução nº 04/1993)",
+      "fontes": [
+        "res-04-1993"
+      ],
+      "trecho": [
+        11,
+        31
+      ],
+      "observacoes": "O original tem erros de digitação (\"dou férias\", \"discursão\", \"C.P.I a Mesa Diretora\"): mantenha-os na base_legal, mas não faça questões sobre eles. No campo \"dispositivo\", escreva \"Regimento, art. X\".",
+      "distribuicao": [
+        "Arts. 11 a 13 (distribuição por rodízio, urgência, licença ou férias): 2",
+        "Arts. 14 a 16 (conteúdo obrigatório do parecer, prazo, contagem, suspensão, encaminhamento e caráter normativo após a homologação): 3",
+        "Arts. 17 e 18 (projetos: mais de um Consultor, prazo e prorrogação, exceção do parágrafo único): 1",
+        "Arts. 19 a 28 (Colegiado: composição e exclusões, reuniões obrigatórias, voto de qualidade, quórum, convocação, secretário, atas, vista, questões de ordem): 4",
+        "Arts. 29 a 31 (pessoal de apoio, lotação de servidores, vigência): 1",
+        "1 caso prático sobre prazo de parecer ou pedido de vista no Colegiado: 1"
+      ],
+      "pontos": [
+        "Art. 11: distribuição mediante rodízio presidido pelo Coordenador, com igual número de atividades. Art. 12: por urgência, o Coordenador pode distribuir a determinados Consultores pela formação profissional, bem como avocar.",
+        "Art. 14: o parecer contém obrigatoriamente o número do processo, a análise técnica e jurídica e a conclusão; § 1º: 03 (três) dias ÚTEIS na manifestação individual; § 2º: conta-se do dia seguinte ao do recebimento e fica SUSPENSO em caso de diligência.",
+        "Art. 15: pareceres vão ao Presidente (administrativos) e aos Deputados (legislativos), diretamente pelo Coordenador. Art. 16: após a homologação, o parecer em processos administrativos tem caráter normativo.",
+        "Art. 18: prazo pré-determinado pela Coordenação, prorrogável UMA vez, por igual período; não se aplica a projetos com prazo já determinado pela Presidência, C.P.I ou Mesa Diretora.",
+        "Art. 19: integram o Colegiado os Consultores lotados na Consultoria e os que estejam no exercício de cargo comissionado na Assembleia; parágrafo único: excluídos os Consultores à disposição de outros órgãos e entidades.",
+        "Art. 20, \"b\": o Colegiado propõe à MESA DIRETORA a reforma parcial ou total do regimento. Art. 21: o parecer do Colegiado é incorporado obrigatoriamente ao parecer individual.",
+        "Art. 22: Coordenador convoca e preside, com voto de qualidade no empate. Art. 23: primeira convocação, MAIORIA ABSOLUTA. Art. 24: convocação por escrito com QUARENTA E OITO horas, reduzível em urgência. Art. 25: secretário é um Consultor designado pelo Coordenador antes do início da reunião.",
+        "Art. 27: em divergência após vista, parecer em 02 (dois) dias IMPRORROGÁVEIS, com decisão final do Colegiado; parágrafo único: se a maioria presente julgar a matéria urgente, nova reunião em 24 (vinte e quatro) horas. Art. 28: questões de ordem decididas pelo Coordenador, com recurso ao Colegiado.",
+        "Art. 30: o Coordenador, após solicitação da Presidência, determina a lotação de servidores. Art. 31: vigência na data da publicação."
+      ]
+    },
+    {
+      "titulo": "A outra Resolução nº 04/1993: Sala Celino Rodrigues da Silva (arts. 1º a 4º)",
+      "artigos": "Arts. 1º a 4º",
+      "questoes": 3,
+      "caso_pratico": false,
+      "palavras_resumo": 80,
+      "norma": "Resolução nº 04, de 13 de outubro de 1993",
+      "fontes": [
+        "res-04-1993__2"
+      ],
+      "observacoes": "Esta parte trata SOMENTE da Resolução nº 04, de 13 de outubro de 1993, que tem o mesmo número do Regimento da Consultoria Técnica, mas outro assunto. No campo \"dispositivo\", escreva \"Res. 04, de 13/10/1993, art. X\".",
+      "distribuicao": [
+        "Art. 1º (sala denominada e homenagem): 1",
+        "Art. 2º (Mesa Diretora, placa e inauguração, prazo): 1",
+        "Arts. 3º e 4º (vigência na data da promulgação; revogação das disposições em contrário): 1"
+      ],
+      "pontos": [
+        "Art. 1º: a sala destinada à Seção de Operação de Som do Plenário passa a denominar-se \"CELINO RODRIGUES DA SILVA\", em homenagem ao funcionário aposentado que, por cerca de quarenta anos, dedicou-se ao Serviço de Som do \"Palácio Cabanagem\".",
+        "Art. 2º: a MESA DIRETORA providenciará a placa indicativa e a inauguração no prazo de SESSENTA (60) dias a contar da PROMULGAÇÃO.",
+        "Art. 3º: entra em vigor na data de sua PROMULGAÇÃO (e não da publicação). Art. 4º: revogam-se as disposições em contrário."
+      ]
+    }
+  ]
+}

@@ -640,7 +640,7 @@
       "tipo": "Resolução",
       "numero": "04",
       "ano": 1993,
-      "ementa": "Há dois atos com este número no Banco de Leis da ALEPA. Confira qual é o cobrado.",
+      "ementa": "Aprova o Regimento Interno da Consultoria Técnica da Assembléia Legislativa do Estado do Pará.",
       "pdfs": [
         {
           "rotulo": "APROVA O REGIMENTO INTERNO DA CONSULTORIA TÉCNICA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO PARÁ.",
@@ -651,7 +651,8 @@
           "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei04%20-%202_1993_58239.pdf"
         }
       ],
-      "material": null
+      "material": "dados/normas/res-04-1993.json",
+      "observacao": "Há outra Resolução nº 04/1993, de 13/10/1993 (Sala Celino Rodrigues da Silva), tratada na parte 3 desta página."
     },
     {
       "id": "res-05-1993",
@@ -679,7 +680,7 @@
           "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei18_1993_77338.pdf"
         }
       ],
-      "material": null
+      "material": "dados/normas/res-04-1993.json"
     },
     {
       "id": "res-29-1993",
