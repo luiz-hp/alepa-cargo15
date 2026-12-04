@@ -1,0 +1,552 @@
+{
+  "id": "res-04-1995",
+  "titulo": "Assessoria Técnica (Res. 04/1995)",
+  "ementa": "Aprova e Institui o Regimento Interno da Assessoria Técnica da Assembléia Legislativa do Estado do Pará.",
+  "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei04%20-%201_1995_76865.pdf",
+  "alteracoes": [
+    "**Atualização**: o inciso III do art. 19 (atualização e manutenção do Banco de Leis) foi acrescentado pelo **Ato da Mesa nº 38/2006**; o texto da página já o inclui.",
+    "**Vigência**: não há, no Banco de Leis da ALEPA, ato que revogue o Regimento Interno da Assessoria Técnica (consulta em dezembro de 2026). A Assessoria Técnica continua entre os órgãos de assessoramento da Assembleia na Constituição Estadual (art. 90, parágrafo único) e no Regimento Interno de 2022 (art. 339).",
+    "**Duas Resoluções nº 04/1995**: a outra, de 23 de agosto de 1995, alterava o antigo Regimento Interno da Assembleia (Resolução nº 02/1994). O Regimento de 2022 revogou a Resolução nº 02/1994 \"com suas respectivas alterações\" (art. 4º da Res. 02/2022); por isso, ela não é cobrada nesta página.",
+    "**Não confunda com a Consultoria Técnica** (Res. 04/1993): lá o parecer sai em 03 dias úteis, o Colegiado delibera por maioria absoluta e é convocado com 48 horas; aqui, o parecer sai em até 3 dias (prazo dobrado se o colegiado precisar se manifestar), as decisões são por maioria simples e a convocação tem 24 horas de antecedência.",
+    "Grafias e numeração do original mantidas nas bases legais: dois \"TÍTULO I\" e dois \"TÍTULO III\"; no art. 17, os incisos saltam do III para o VI."
+  ],
+  "partes": [
+    {
+      "numero": 1,
+      "titulo": "Assessoria Técnica: composição, assessores, coordenador e colegiado (arts. 1º a 15)",
+      "artigos": "Arts. 1º a 15",
+      "resumo": [
+        {
+          "tipo": "texto",
+          "conteudo": "A **Assessoria Técnica** é órgão **colegiado** da Assembleia Legislativa, composto por assessores técnicos do quadro de provimento **efetivo** e por um coordenador. Integra-a também o pessoal de apoio."
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "**Assessores:** exaram pareceres, minutam proposições e pronunciamentos, participam do colegiado com voto, provocam reuniões mediante justificativa sucinta e assessoram comissões.",
+            "**Coordenador:** escolhido dentre os assessores efetivos. Chefia a Assessoria, edita normas, distribui, redistribui e avoca processos, convoca e preside reuniões.",
+            "**Colegiado:** reúne assessores em atividade na Assembleia, inclusive em outros setores e gabinetes. Exclui os cedidos a outros poderes ou órgãos durante a cessão.",
+            "**Decisões:** constituem norma orientadora para os assessores. O colegiado interpreta legislação, ratifica ou modifica pareceres e propõe reformas regimentais."
+          ]
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Tema",
+            "Regra"
+          ],
+          "linhas": [
+            [
+              "Relatório",
+              "**Anual**, à Mesa Diretora"
+            ],
+            [
+              "Votação",
+              "**Maioria simples**"
+            ],
+            [
+              "Voto",
+              "**Voto de qualidade do coordenador**"
+            ],
+            [
+              "Convocação",
+              "**24 horas** de antecedência mínima"
+            ],
+            [
+              "Aviso",
+              "Afixado na sala da Assessoria"
+            ],
+            [
+              "Faltas",
+              "**3 seguidas ou 6 alternadas**"
+            ],
+            [
+              "Período",
+              "**1 ano**"
+            ],
+            [
+              "Punição",
+              "**Repreensão** por faltas injustificadas"
+            ],
+            [
+              "Registro",
+              "**Departamento Administrativo**"
+            ],
+            [
+              "Secretário",
+              "Assessor presente escolhido pelo coordenador"
+            ],
+            [
+              "Vista",
+              "Voto em separado em **24 horas**"
+            ],
+            [
+              "Reunião",
+              "Automaticamente convocada após vista"
+            ],
+            [
+              "Ordem",
+              "Decisão do coordenador"
+            ],
+            [
+              "Recurso",
+              "Imediato ao colegiado"
+            ]
+          ]
+        },
+        {
+          "tipo": "atencao",
+          "conteudo": "**Três pegadinhas:** 1. O coordenador pode avocar processos **mesmo depois de distribuídos**. 2. A reforma regimental é proposta pelo colegiado à Mesa Diretora **através do coordenador**. 3. A repreensão exige **três faltas seguidas ou seis alternadas**, sem justificativa, em um ano."
+        }
+      ],
+      "questoes": [
+        {
+          "enunciado": "De acordo com o Regimento Interno da Assessoria Técnica da Assembleia Legislativa (Resolução nº 04/1995), assinale a alternativa correta quanto à natureza e à composição da Assessoria Técnica.",
+          "alternativas": {
+            "A": "É órgão colegiado composto por assessores técnicos exclusivamente comissionados, um coordenador e pessoal de apoio.",
+            "B": "É órgão colegiado composto por assessores técnicos do quadro de provimento efetivo e um coordenador, integrando-o também o pessoal de apoio.",
+            "C": "É órgão singular composto por assessores técnicos do quadro de provimento efetivo, um coordenador e pessoal de apoio.",
+            "D": "É órgão colegiado composto por assessores técnicos efetivos e um coordenador, não sendo integrado pelo pessoal de apoio.",
+            "E": "É órgão colegiado composto por assessores técnicos efetivos e pessoal de apoio, sem coordenador em sua composição."
+          },
+          "gabarito": "B",
+          "comentario": "A) INCORRETA. Os assessores técnicos pertencem ao quadro de provimento efetivo, conforme o art. 2º.\nB) CORRETA. A natureza colegiada está prevista no art. 1º, e a composição indicada corresponde ao art. 2º e ao seu parágrafo único.\nC) INCORRETA. A Assessoria Técnica é definida como órgão colegiado, conforme o art. 1º.\nD) INCORRETA. O pessoal de apoio integra a Assessoria Técnica, nos termos do art. 2º, parágrafo único.\nE) INCORRETA. O art. 2º inclui expressamente um coordenador na composição da Assessoria Técnica.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 1º e art. 2º, caput e parágrafo único",
+            "texto": "Art. 1º - Este Regimento Interno define a composição, estruturação e forma da atuar da Assessoria Técnica, órgão colegiado da Assembléia Legislativa do Estado do Pará.\nArt. 2º - A Assessoria Técnica da Assembléia Legislativa é composta por assessores técnicos do quadro de provimento efetivo da Assembléia Legislativa e por um coordenador.\nParágrafo único - A Assessoria Técnica tem a integrá-la o pessoal de apoio."
+          }
+        },
+        {
+          "enunciado": "Considerando as competências dos assessores técnicos estabelecidas pelo Regimento Interno da Assessoria Técnica da Assembleia Legislativa (Resolução nº 04/1995), assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "Exarar parecer técnico tanto em processos administrativos quanto em processos legislativos.",
+            "B": "Minutar as proposições que integram, nos termos constitucionais, o processo legislativo.",
+            "C": "Minutar pronunciamentos destinados aos membros do Poder Legislativo.",
+            "D": "Provocar reunião do colegiado mediante justificativa sucinta apresentada à Mesa Diretora.",
+            "E": "Participar do colegiado de assessores técnicos com direito a voto."
+          },
+          "gabarito": "D",
+          "comentario": "A) CORRETA (opção verdadeira). A emissão de parecer técnico em ambas as espécies de processos está prevista no art. 3º, inciso I.\nB) CORRETA (opção verdadeira). A elaboração de minutas de proposições legislativas constitui competência prevista no art. 3º, inciso II.\nC) CORRETA (opção verdadeira). A elaboração de minutas de pronunciamentos está prevista no art. 3º, inciso III.\nD) INCORRETA (gabarito). A justificativa sucinta deve ser apresentada ao coordenador, e não à Mesa Diretora, conforme o art. 3º, inciso V.\nE) CORRETA (opção verdadeira). O assessor participa do colegiado com direito a voto, conforme o art. 3º, inciso IV.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 3º, incisos I a V",
+            "texto": "Art. 3º - Compete aos assessores técnicos:\nI – Exarar parecer técnico em processos administrativos e legislativos;\nII – Minutar as proposições que integram, nos termos constitucionais, o processo legislativo;\nIII – Minutar pronunciamento para os membros do Poder Legislativo;\nIV – Participar do Colegiado de assessores técnicos, com direito a voto;\nV – Provocar, por justificativa sucinta ao coordenador, reunião do colegiado;"
+          }
+        },
+        {
+          "enunciado": "Nos termos do Regimento Interno da Assessoria Técnica da Assembleia Legislativa (Resolução nº 04/1995), acerca das atribuições funcionais dos assessores técnicos, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "Acatar as ordens do coordenador, sendo facultativo o cumprimento das instruções normativas por ele baixadas.",
+            "B": "Propor ao coordenador medidas internas que contribuam para o melhor desenvolvimento das atribuições dos assessores.",
+            "C": "Participar das comissões administrativas de inquérito ou de sindicância.",
+            "D": "Assessorar os trabalhos das comissões permanentes ou temporárias da Assembleia Legislativa.",
+            "E": "Prestar assessoramento às comissões da Assembleia Legislativa que atuam externamente."
+          },
+          "gabarito": "A",
+          "comentario": "A) INCORRETA (gabarito). Compete aos assessores acatar e cumprir tanto as ordens quanto as instruções normativas baixadas pelo coordenador, conforme o art. 3º, inciso VI.\nB) CORRETA (opção verdadeira). A proposição de medidas internas ao coordenador está prevista no art. 3º, inciso VII.\nC) CORRETA (opção verdadeira). A participação nessas comissões administrativas está prevista no art. 3º, inciso VIII.\nD) CORRETA (opção verdadeira). O art. 3º, inciso IX, prevê o assessoramento das comissões permanentes ou temporárias.\nE) CORRETA (opção verdadeira). O art. 3º, inciso IX, inclui expressamente as comissões que atuam externamente.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 3º, incisos VI a IX",
+            "texto": "Art. 3º - Compete aos assessores técnicos:\nVI – Acatar e cumprir ordens e instruções normativas baixadas pelo coordenador;\nVII – Propor ao coordenador medidas internas que possam contribuir para o melhor desenvolvimento das atribuições dos assessores;\nVIII – Participar das comissões administrativas de inquérito ou de sindicância;\nIX – Assessorar os trabalhos de comissões permanentes ou temporárias da Assembléia Legislativa, inclusive as que atuam externamente."
+          }
+        },
+        {
+          "enunciado": "Segundo o Regimento Interno da Assessoria Técnica da Assembleia Legislativa (Resolução nº 04/1995), assinale a alternativa correta quanto ao critério de escolha do coordenador da Assessoria.",
+          "alternativas": {
+            "A": "A escolha deverá recair sobre servidor efetivo integrante do pessoal de apoio da Assessoria Técnica.",
+            "B": "A escolha poderá recair sobre qualquer servidor efetivo da Assembleia Legislativa, independentemente do cargo ocupado.",
+            "C": "A escolha deverá recair sobre assessor técnico pertencente ao quadro de provimento efetivo.",
+            "D": "A escolha deverá recair sobre assessor técnico integrante do quadro de provimento em comissão.",
+            "E": "A escolha deverá recair sobre membro do Poder Legislativo em exercício de mandato parlamentar."
+          },
+          "gabarito": "C",
+          "comentario": "A) INCORRETA. O art. 4º estabelece a escolha dentre os assessores técnicos efetivos, e não dentre o pessoal de apoio.\nB) INCORRETA. A condição de servidor efetivo, isoladamente, não atende ao critério específico de escolha estabelecido pelo art. 4º, que exige a condição de assessor técnico.\nC) CORRETA. O art. 4º determina que o coordenador seja escolhido dentre os assessores técnicos do quadro de provimento efetivo.\nD) INCORRETA. O art. 4º exige que o escolhido pertença ao quadro de provimento efetivo.\nE) INCORRETA. O art. 4º estabelece a condição de assessor técnico do quadro de provimento efetivo como critério de escolha, e não o exercício de mandato parlamentar.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 4º",
+            "texto": "Art. 4º - O Coordenador da Assessoria será escolhido dentre os assessores técnicos do quadro de provimento efetivo."
+          }
+        },
+        {
+          "enunciado": "Com fundamento no Regimento Interno da Assessoria Técnica da Assembleia Legislativa (Resolução nº 04/1995), quanto às competências do coordenador relacionadas à chefia da Assessoria, à distribuição de tarefas e à atuação do colegiado, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "Distribuir e redistribuir processos administrativos, proposições legislativas e demais tarefas aos assessores técnicos.",
+            "B": "Remeter processos à deliberação do colegiado quando discordar do parecer exarado por assessor técnico.",
+            "C": "Chefiar a Assessoria Técnica e responsabilizar-se pelas atividades do órgão perante a Assembleia Legislativa.",
+            "D": "Designar assessores técnicos para participarem de comissões da Assembleia Legislativa.",
+            "E": "Avocar processos e expedientes somente enquanto ainda não tiverem sido distribuídos aos assessores técnicos."
+          },
+          "gabarito": "E",
+          "comentario": "A) CORRETA (opção verdadeira). A distribuição e a redistribuição dessas atividades constituem competências previstas no art. 5º, inciso III.\nB) CORRETA (opção verdadeira). A discordância do parecer fundamenta a remessa do processo ao colegiado, conforme o art. 5º, inciso IV.\nC) CORRETA (opção verdadeira). A chefia da Assessoria Técnica e a responsabilidade pelas atividades do órgão estão previstas no art. 5º, inciso I.\nD) CORRETA (opção verdadeira). A designação de assessores para comissões está prevista no art. 5º, inciso VII.\nE) INCORRETA (gabarito). O coordenador pode avocar processos e expedientes mesmo depois de distribuídos, conforme o art. 5º, inciso V.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 5º, incisos I, III, IV, V e VII",
+            "texto": "Art. 5º - Compete ao coordenador:\nI – Chefiar a Assessoria Técnica e se responsabilizar pelas atividades do órgão perante a Assembléia Legislativa;\nIII – Distribuir e redistribuir processos administrativos, proposições legislativas e demais tarefas aos assessores técnicos;\nIV – Remeter processos à deliberação do colegiado, caso discorde do parecer exarado por assessor técnico;\nV – Avocar processos e expedientes, mesmo depois de distribuídos;\nVII – Designar assessores técnicos para participarem de comissões da Assembléia Legislativa;"
+          }
+        },
+        {
+          "enunciado": "À luz do Regimento Interno da Assessoria Técnica da Assembleia Legislativa (Resolução nº 04/1995), relativamente às competências administrativas e deliberativas do coordenador, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "Editar normas e instruções normativas inerentes às atividades desenvolvidas pela Assessoria Técnica.",
+            "B": "Elaborar e encaminhar à Mesa Diretora, com periodicidade semestral, relatório pormenorizado das atividades da Assessoria Técnica.",
+            "C": "Coordenar o planejamento de pesquisas institucionais voltadas ao desenvolvimento estrutural e sistemático do Poder Legislativo.",
+            "D": "Encaminhar à Mesa Diretora e aos departamentos da Assembleia Legislativa reivindicações e sugestões dos assessores técnicos.",
+            "E": "Exercer voto de qualidade nas reuniões do colegiado da Assessoria Técnica."
+          },
+          "gabarito": "B",
+          "comentario": "A) CORRETA (opção verdadeira). A edição de normas e instruções normativas constitui competência prevista no art. 5º, inciso II.\nB) INCORRETA (gabarito). A periodicidade estabelecida para a elaboração e o encaminhamento do relatório pormenorizado à Mesa Diretora é anual, conforme o art. 5º, inciso X.\nC) CORRETA (opção verdadeira). A coordenação do planejamento de pesquisas institucionais com essa finalidade está prevista no art. 5º, inciso VIII.\nD) CORRETA (opção verdadeira). O encaminhamento de reivindicações e sugestões a esses destinatários está previsto no art. 5º, inciso IX.\nE) CORRETA (opção verdadeira). O exercício do voto de qualidade constitui competência expressamente prevista no art. 5º, inciso XI.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 5º, incisos II e VIII a XI",
+            "texto": "Art. 5º - Compete ao coordenador:\nII – Editar normas e instruções normativas inerentes as atividades do órgão;\nVIII – Coordenar o planejamento de pesquisas institucionais necessário a garantir o desenvolvimento estrutural e sistemático do Poder Legislativo;\nIX – Encaminhar à Mesa Diretora e a Departamentos da Assembléia Legislativa reivindicações e sugestões de assessores técnicos;\nX – Elaborar e encaminhar à Mesa Diretora, anualmente, relatório pormenorizado das atividades da Assessoria Técnica em cada com exercício;\nXI – Exercer voto de qualidade nas reuniões do colegiado."
+          }
+        },
+        {
+          "enunciado": "De acordo com o Regimento Interno da Assessoria Técnica da Assembleia Legislativa (Resolução nº 04/1995), assinale a alternativa correta acerca da composição do colegiado e da convocação de suas reuniões.",
+          "alternativas": {
+            "A": "Os assessores técnicos em exercício nos gabinetes de deputados ficam excluídos do colegiado enquanto permanecerem nessa condição.",
+            "B": "Os assessores técnicos cedidos a outros poderes permanecem integrantes do colegiado durante todo o período da cessão.",
+            "C": "A participação dos assessores técnicos que trabalham em outros setores da Assembleia depende de sua transferência para a Assessoria Técnica.",
+            "D": "Integram o colegiado os assessores técnicos que atuam na Assembleia, podendo suas reuniões ser convocadas por iniciativa própria do coordenador.",
+            "E": "A convocação das reuniões depende necessariamente de provocação de assessor técnico, vedada a iniciativa própria do coordenador."
+          },
+          "gabarito": "D",
+          "comentario": "A) INCORRETA. O art. 6º inclui expressamente os assessores técnicos que atuam em gabinetes de deputados.\nB) INCORRETA. Os assessores cedidos a outros poderes ou órgãos ficam excluídos durante a cessão, conforme o art. 6º, parágrafo único.\nC) INCORRETA. O art. 6º inclui os assessores que desenvolvem atividades em outros setores da Assembleia, independentemente de transferência para a Assessoria Técnica.\nD) CORRETA. A composição corresponde ao art. 6º, e a convocação por decisão própria do coordenador está prevista no art. 7º.\nE) INCORRETA. O art. 7º admite expressamente a convocação por decisão própria do coordenador.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 6º, caput e parágrafo único, e art. 7º",
+            "texto": "Art. 6º - O colegiado da Assessoria Técnica é composto por todos os assessores técnicos que desenvolvam atividades na Assembléia Legislativa, mesmo que em outros setores ou Gabinetes de Deputados.\nParágrafo Único – Ficam excluídos do colegiado os assessores cedidos a outros poderes ou órgãos, durante o tempo em que perdurara cessão.\nArt. 7º - As reuniões do colegiado serão convocadas pelo coordenador da Assessoria Técnica, por decisão própria ou provocado por assessor técnico."
+          }
+        },
+        {
+          "enunciado": "Considerando as competências do colegiado previstas no Regimento Interno da Assessoria Técnica da Assembleia Legislativa (Resolução nº 04/1995), assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "Interpretar legislação e matérias de interesse da Assembleia Legislativa.",
+            "B": "Ratificar ou modificar parecer de assessor técnico submetido à sua deliberação.",
+            "C": "Propor diretamente à Mesa Diretora a reforma total ou parcial do Regimento Interno, dispensada a intermediação do coordenador.",
+            "D": "Dirimir conflitos internos relativos ao entendimento e à aplicação de leis, respeitadas a doutrina e a jurisprudência.",
+            "E": "Apreciar e decidir sobre todos os assuntos submetidos à sua deliberação."
+          },
+          "gabarito": "C",
+          "comentario": "A) CORRETA (opção verdadeira). A interpretação da legislação e das matérias de interesse da Assembleia constitui competência prevista no art. 9º, inciso I.\nB) CORRETA (opção verdadeira). A ratificação ou modificação de pareceres está prevista no art. 9º, inciso III.\nC) INCORRETA (gabarito). A proposta de reforma regimental deve ser encaminhada à Mesa Diretora através do coordenador, conforme o art. 9º, inciso II.\nD) CORRETA (opção verdadeira). A resolução desses conflitos no âmbito interno está prevista no art. 9º, inciso IV.\nE) CORRETA (opção verdadeira). A apreciação e a decisão sobre os assuntos submetidos ao colegiado estão previstas no art. 9º, inciso V.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 9º, incisos I a V",
+            "texto": "Art. 9º - Compete ao colegiado:\nI – Interpretar legislação e matérias de interesse da Assembléia Legislativa;\nII – Propor à Mesa Diretora da Assembléia Legislativa, através do coordenador, a reforma total ou parcial deste Regimento Interno;\nIII – Ratificar ou modificar parecer de assessor técnico levado a sua deliberação;\nIV – Dirimir conflitos nos entendimentos e aplicações de leis no seu âmbito interno, respeitadas as respectivas doutrina e jurisprudência;\nV – Apreciar e decidir sobre todos os assuntos levados à sua deliberação."
+          }
+        },
+        {
+          "enunciado": "Nos termos do Regimento Interno da Assessoria Técnica da Assembleia Legislativa (Resolução nº 04/1995), assinale a alternativa correta acerca do critério de votação e dos efeitos das decisões do colegiado.",
+          "alternativas": {
+            "A": "As decisões são tomadas por maioria absoluta e estabelecem norma orientadora para as decisões dos assessores técnicos nas matérias que lhes forem repassadas.",
+            "B": "As decisões são tomadas por maioria simples, mas não estabelecem norma orientadora para as decisões dos assessores técnicos nas matérias que lhes forem repassadas.",
+            "C": "As decisões são tomadas por maioria de dois terços e estabelecem norma orientadora para as decisões dos assessores técnicos nas matérias que lhes forem repassadas.",
+            "D": "As decisões dependem de unanimidade e estabelecem norma orientadora para as decisões dos assessores técnicos nas matérias que lhes forem repassadas.",
+            "E": "As decisões são tomadas por maioria simples e estabelecem norma orientadora para as decisões dos assessores técnicos nas matérias que lhes forem repassadas."
+          },
+          "gabarito": "E",
+          "comentario": "A) INCORRETA. O art. 10 estabelece a maioria simples como critério de decisão, e não a maioria absoluta.\nB) INCORRETA. O art. 8º determina que as decisões do colegiado estabelecem norma orientadora das decisões dos assessores técnicos nas matérias que lhes forem repassadas para relatar.\nC) INCORRETA. A exigência de maioria de dois terços contraria o critério estabelecido no art. 10.\nD) INCORRETA. O art. 10 estabelece a maioria simples, não exigindo unanimidade.\nE) CORRETA. A alternativa reúne corretamente o efeito orientador previsto no art. 8º e o critério de votação estabelecido no art. 10.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 8º e art. 10",
+            "texto": "Art. 8º - As decisões do colegiado estabelecem norma orientadora de decisões dos assessores técnicos nas matérias que lhe forem repassadas para relatarem.\nArt. 10 – As decisões do colegiado serão tomadas por maioria simples."
+          }
+        },
+        {
+          "enunciado": "Com base no Regimento Interno da Assessoria Técnica da Assembleia Legislativa (Resolução nº 04/1995), relativamente à convocação das reuniões do colegiado e às consequências das ausências injustificadas, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "O assessor que faltar a três reuniões seguidas ou cinco alternadas, no período de um ano, sem justificativa, será punido.",
+            "B": "As reuniões do colegiado deverão ser convocadas com antecedência mínima de vinte e quatro horas.",
+            "C": "A convocação será realizada mediante aviso afixado na sala onde funciona a Assessoria Técnica.",
+            "D": "A penalidade prevista para o assessor que preencher os requisitos relativos às faltas injustificadas é a repreensão.",
+            "E": "A punição será encaminhada ao Departamento Administrativo para registro na ficha de assentamentos funcionais."
+          },
+          "gabarito": "A",
+          "comentario": "A) INCORRETA (gabarito). O art. 12 estabelece três reuniões seguidas ou seis alternadas, em período de um ano, sem justificativa.\nB) CORRETA (opção verdadeira). A antecedência mínima de vinte e quatro horas está prevista no art. 11, caput.\nC) CORRETA (opção verdadeira). A forma e o local da convocação estão previstos no art. 11, parágrafo único.\nD) CORRETA (opção verdadeira). A repreensão é a penalidade expressamente estabelecida pelo art. 12.\nE) CORRETA (opção verdadeira). O encaminhamento ao Departamento Administrativo para registro funcional está previsto no art. 12, parágrafo único.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 11 e art. 12, respectivos caputs e parágrafos únicos",
+            "texto": "Art. 11 – As reuniões do colegiado serão convocadas com pelo menos 24 (VINTE E QUATRO) horas de antecedência.\nParágrafo Único – A convocação se fará por “Aviso de Convocação” afixado na sala onde funciona a Assessoria Técnica.\nArt. 12 – Será punido com repreensão o assessor técnico que deixar de comparecer a três reuniões seguidas ou seis alternadas, em período de um ano, sem justificativa.\nParágrafo Único - A punição será encaminhada ao Departamento Administrativo, para constar da ficha de assentamentos funcionais."
+          }
+        },
+        {
+          "enunciado": "Segundo o Regimento Interno da Assessoria Técnica da Assembleia Legislativa (Resolução nº 04/1995), sobre as atas das reuniões e a apreciação das questões de ordem, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "As atas das reuniões deverão conter a relação dos presentes, os quais deverão assiná-las.",
+            "B": "As decisões adotadas nos processos e nas demais matérias em análise deverão constar das atas.",
+            "C": "Os votos em separado emitidos nas reuniões deverão constar das respectivas atas, quando houver.",
+            "D": "O secretário responsável pela redação das atas será eleito pelo colegiado dentre os assessores técnicos presentes.",
+            "E": "As questões de ordem serão decididas pelo coordenador, cabendo recurso imediato ao colegiado por qualquer assessor técnico."
+          },
+          "gabarito": "D",
+          "comentario": "A) CORRETA (opção verdadeira). A relação dos presentes e a respectiva assinatura estão previstas no art. 13, inciso I.\nB) CORRETA (opção verdadeira). O registro dessas decisões constitui exigência do art. 13, inciso II.\nC) CORRETA (opção verdadeira). O registro dos votos em separado, quando existentes, está previsto no art. 13, inciso III.\nD) INCORRETA (gabarito). O secretário é escolhido pelo coordenador dentre os assessores técnicos presentes, conforme o art. 13, parágrafo único.\nE) CORRETA (opção verdadeira). A competência para decidir questões de ordem e a possibilidade de recurso imediato estão previstas no art. 15.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 13, incisos I a III e parágrafo único, e art. 15",
+            "texto": "Art. 13 – Das reuniões do colegiado serão lavradas atas onde constarão:\nI – Relação dos presentes que assinarão:\nII – As decisões adotadas nos processos e demais matérias em análise;\nIII – Os votos em separados emitidos, quando houver.\nParágrafo Único – As Atas serão redigidas por um secretário, escolhido pelo coordenador, dentre os assessores técnicos presentes.\nArt. 15 – As questões de ordem apresentadas serão decididas pelo coordenador, cabendo recurso imediato, por qualquer assessor técnico, para colegiado."
+          }
+        },
+        {
+          "enunciado": "Durante uma reunião do colegiado da Assessoria Técnica, um assessor técnico que não é o relator da matéria em debate solicita vista para apresentar voto em separado. Considerando o Regimento Interno da Assessoria Técnica da Assembleia Legislativa (Resolução nº 04/1995), assinale a alternativa correta quanto ao procedimento aplicável.",
+          "alternativas": {
+            "A": "A vista deverá ser negada, pois sua concessão é reservada ao assessor responsável pela relatoria da matéria.",
+            "B": "A vista deverá ser concedida, com apresentação do voto em separado em vinte e quatro horas e convocação automática de reunião.",
+            "C": "A vista deverá ser concedida, com apresentação do voto em separado em quarenta e oito horas e convocação automática de reunião.",
+            "D": "A vista deverá ser concedida, com apresentação do voto em separado em vinte e quatro horas, dependendo a nova reunião de convocação posterior.",
+            "E": "A vista deverá ser concedida, com apresentação facultativa do voto em separado e convocação automática de reunião."
+          },
+          "gabarito": "B",
+          "comentario": "A) INCORRETA. O art. 14 assegura a concessão de vista a qualquer assessor técnico, sem restringi-la ao relator.\nB) CORRETA. O art. 14 determina a concessão de vista, a apresentação do voto em separado em vinte e quatro horas e a convocação automática de reunião.\nC) INCORRETA. O prazo previsto no art. 14 é de vinte e quatro horas, e não de quarenta e oito horas.\nD) INCORRETA. O art. 14 estabelece que a reunião fica automaticamente convocada para a apresentação do voto em separado.\nE) INCORRETA. O art. 14 estabelece que o voto em separado deve ser apresentado em vinte e quatro horas, não sendo facultativa sua apresentação.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 14",
+            "texto": "Art. 14 – Serão concedidas vistas das matérias em debate a qualquer assessor técnico devendo o voto em separado ser apresentado em 24 horas, para o que fica automaticamente convocada reunião."
+          }
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "titulo": "Assessoria Técnica: pessoal de apoio, competências, distribuição e pareceres (arts. 16 a 29)",
+      "artigos": "Arts. 16 a 29",
+      "resumo": [
+        {
+          "tipo": "texto",
+          "conteudo": "O **pessoal de apoio** é composto por servidores de outros setores da Assembleia Legislativa, lotados na Assessoria Técnica por **requisição do coordenador**. Recebe documentos por protocolo, organiza arquivos, datilografa documentos e elabora correspondências oficiais."
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Esfera",
+            "Competências"
+          ],
+          "linhas": [
+            [
+              "Legislativa",
+              "Assessorar Mesa, comissões e parlamentares; coordenar estatísticas legislativas; apresentar pareceres técnicos sobre proposições."
+            ],
+            [
+              "Administrativa",
+              "Treinamento; pareceres em processos; certidões e autenticações por **delegação expressa da Presidência**."
+            ],
+            [
+              "Exclusiva",
+              "Recursos administrativos; juntada de dispositivos legais e constitucionais; atualização e manutenção do Banco de Leis."
+            ]
+          ]
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "**Distribuição:** permanente rodízio, admitidos vários assessores quando necessária manifestação específica sobre a formação profissional de cada um, além do exame jurídico.",
+            "**Afastamento:** redistribuição pelas mesmas regras.",
+            "**Avocação:** pelo coordenador, mesmo após distribuição ou redistribuição.",
+            "**Parecer:** numeração anual, relatório, análise técnica e jurídica, voto e assinatura do relator.",
+            "**Prazo:** até **3 dias**, contados do dia posterior ao recebimento; **6 dias** quando necessária manifestação do colegiado."
+          ]
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Origem",
+            "Destino do parecer"
+          ],
+          "linhas": [
+            [
+              "Mesa",
+              "**Presidente**"
+            ],
+            [
+              "Deputados",
+              "Diretamente aos **Deputados**"
+            ]
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Pareceres homologados pela **Presidência** têm caráter normativo."
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Responsável",
+            "Atribuição"
+          ],
+          "linhas": [
+            [
+              "Assessores",
+              "Acessar terminais com legislação e jurisprudência em qualquer setor."
+            ],
+            [
+              "Mesa",
+              "Disponibilizar material e equipamento."
+            ],
+            [
+              "Coordenador",
+              "Indicar obras técnicas, didáticas e programas."
+            ],
+            [
+              "Assessoria",
+              "Sugerir profissionais para eventos."
+            ]
+          ]
+        },
+        {
+          "tipo": "atencao",
+          "conteudo": "**Três pegadinhas:** 1. A juntada de dispositivos legais e constitucionais ocorre **antes** da análise das Comissões Técnicas. 2. O prazo começa no dia **posterior** ao recebimento. 3. A homologação que confere caráter normativo compete à **Presidência**, não à Mesa Diretora."
+        }
+      ],
+      "questoes": [
+        {
+          "enunciado": "De acordo com o Regimento Interno da Assessoria Técnica da Assembleia Legislativa (Resolução nº 04/1995), acerca da composição e das atribuições do pessoal de apoio, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "O pessoal de apoio é constituído por servidores provenientes de outros setores da Assembleia Legislativa.",
+            "B": "A lotação dos servidores que integram o pessoal de apoio ocorre por requisição da Mesa Diretora.",
+            "C": "Compete ao pessoal de apoio receber por protocolo os documentos, processos e proposições encaminhados à Assessoria Técnica.",
+            "D": "Compete ao pessoal de apoio organizar e manter atualizado o arquivo de pareceres e as pastas de legislação e jurisprudência.",
+            "E": "Compete ao pessoal de apoio datilografar documentos elaborados pelos assessores técnicos e elaborar as correspondências oficiais da Assessoria."
+          },
+          "gabarito": "B",
+          "comentario": "A) CORRETA (opção verdadeira). O pessoal de apoio é composto por servidores de outros setores da Assembleia Legislativa, conforme o art. 16.\nB) INCORRETA (gabarito). A requisição para lotação na Assessoria Técnica compete ao coordenador, e não à Mesa Diretora, conforme o art. 16.\nC) CORRETA (opção verdadeira). O recebimento por protocolo desses documentos constitui atribuição expressa do pessoal de apoio, conforme o art. 17, inciso I.\nD) CORRETA (opção verdadeira). A organização e a atualização desses arquivos e pastas estão previstas no art. 17, inciso II.\nE) CORRETA (opção verdadeira). A datilografia dos documentos e a elaboração das correspondências oficiais estão previstas no art. 17, incisos III e VI.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 16 e art. 17",
+            "texto": "Art. 16 – Compreende-se por pessoal de apoio servidores de outros setores da Assembléia Legislativa, lotados na Assessoria Técnica por requisição do coordenador.\nArt. 17 – Compete ao pessoal de apoio:\nI – Receber por protocolo todos os documentos, processos e proposições encaminhadas à Assessoria Técnica;\nII – Organizar e manter atualizado protocolo interno, arquivo de pareceres, fichários, pastas de legislação e jurisprudência, pasta dos atos publicados pela Mesa Diretora da Assembléia Legislativa que normatizem as atividades do Poder Legislativo;\nIII – Datilografar pareceres, pronunciamento e todos os demais documentos elaborados pelos assessores técnicos;\nVI –Elaborara as correspondências oficiais da Assessoria Técnica;\nVII – Executar todas as demais tarefas inerentes as suas atribuições."
+          }
+        },
+        {
+          "enunciado": "Considerando as competências da Assessoria Técnica na esfera legislativa, estabelecidas pelo Regimento Interno da Assessoria Técnica da Assembleia Legislativa (Resolução nº 04/1995), assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "Assessorar a Mesa Diretora nos assuntos definidos como de sua competência pelo Regimento Interno da Assembleia Legislativa.",
+            "B": "Assessorar as comissões técnicas permanentes ou temporárias da Assembleia Legislativa.",
+            "C": "Assessorar os parlamentares na elaboração de proposições para deliberação plenária e na participação em órgãos colegiados.",
+            "D": "Coordenar a elaboração de relatórios, gráficos e mapas estatísticos dos trabalhos administrativos da Assembleia Legislativa.",
+            "E": "Apresentar pareceres técnicos em proposições que integrem, nos termos constitucionais, o processo legislativo."
+          },
+          "gabarito": "D",
+          "comentario": "A) CORRETA (opção verdadeira). O assessoramento da Mesa Diretora nos assuntos de sua competência está previsto no art. 18, inciso I, alínea a.\nB) CORRETA (opção verdadeira). O assessoramento abrange tanto as comissões técnicas permanentes quanto as temporárias, conforme o art. 18, inciso I, alínea b.\nC) CORRETA (opção verdadeira). O assessoramento aos parlamentares na elaboração de proposições e na participação em órgãos colegiados integra as competências legislativas, conforme o art. 18, inciso I, alínea c.\nD) INCORRETA (gabarito). O dispositivo refere-se aos trabalhos legislativos, e não aos administrativos, conforme o art. 18, inciso I, alínea d.\nE) CORRETA (opção verdadeira). A apresentação de pareceres técnicos nessas proposições está prevista no art. 18, inciso I, alínea e.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 18",
+            "texto": "Art. 18 – É competência da Assessoria Técnica:\nI – Na esfera Legislativa:\na – Assessorar a Mesa Diretora nos assuntos que o Regimento Interno da Assembléia Legislativa define como de competência desta:\nb – Assessorar as comissões técnicas, permanentes ou temporárias, da Assembléia Legislativa;\nc – Assessorar os membros do Poder Legislativo na elaboração de proposições para deliberação plenária e quanto a participação dos mesmos em comissões e órgãos colegiados;\nd – Coordenar a elaboração de relatórios, gráficos e mapas estatísticos dos trabalhos legislativos da Assembléia Legislativa;\ne – Apresentar parecer técnicos em proposições que, nos termos constitucionais, integrem o processo legislativo."
+          }
+        },
+        {
+          "enunciado": "Nos termos do Regimento Interno da Assessoria Técnica da Assembleia Legislativa (Resolução nº 04/1995), assinale a alternativa que apresenta corretamente as competências da Assessoria Técnica na esfera administrativa.",
+          "alternativas": {
+            "A": "Participar do treinamento de pessoal, emitir pareceres em processos, inclusive sobre servidores, e lavrar certidões e autenticar fotocópias por delegação expressa da Presidência.",
+            "B": "Participar do treinamento de pessoal, emitir pareceres exclusivamente em processos referentes a servidores e lavrar certidões e autenticar fotocópias por delegação expressa da Presidência.",
+            "C": "Participar do treinamento de pessoal, excluída a programação de cursos, emitir pareceres em processos e lavrar certidões e autenticar fotocópias por delegação expressa da Presidência.",
+            "D": "Participar do treinamento de pessoal, emitir pareceres em processos e lavrar certidões e autenticar fotocópias por delegação expressa das Comissões Técnicas.",
+            "E": "Participar do treinamento de pessoal, emitir pareceres em processos e lavrar certidões e autenticar fotocópias independentemente de delegação da Presidência."
+          },
+          "gabarito": "A",
+          "comentario": "A) CORRETA. A alternativa reúne adequadamente as competências administrativas previstas no art. 18, inciso II, alíneas a, b e c.\nB) INCORRETA. Os pareceres administrativos não se restringem aos processos referentes a servidores. O art. 18, inciso II, alínea b, utiliza a expressão inclusive com referência a servidores.\nC) INCORRETA. A programação e a elaboração de simpósios, palestras e cursos estão expressamente abrangidas pela competência prevista no art. 18, inciso II, alínea a.\nD) INCORRETA. A delegação expressa para lavrar certidões e autenticar fotocópias deve partir da Presidência da Assembleia Legislativa, conforme o art. 18, inciso II, alínea c.\nE) INCORRETA. O exercício dessas atribuições está condicionado à delegação expressa da Presidência, conforme o art. 18, inciso II, alínea c.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 18",
+            "texto": "Art. 18 – É competência da Assessoria Técnica:\nII – Na esfera administrativa:\na – Participar de treinamento pessoal da Assembléia Legislativa, inclusive quanto à programação e elaboração de simpósios, palestras e cursos.\nb – emitir parecer em processos, inclusive com referência a servidores;\nc – Lavrar certidões e autenticar fotocópias de documentos, por delegação expressa da Presidência da Assembléia Legislativa."
+          }
+        },
+        {
+          "enunciado": "Conforme o Regimento Interno da Assessoria Técnica da Assembleia Legislativa (Resolução nº 04/1995), quanto à competência exclusiva da Assessoria Técnica em matéria recursal, assinale a alternativa correta.",
+          "alternativas": {
+            "A": "Apreciar recursos interpostos em decisões administrativas, desde que referentes exclusivamente a pessoal.",
+            "B": "Apreciar recursos interpostos em decisões administrativas, ressalvados aqueles referentes a pessoal.",
+            "C": "Apreciar recursos interpostos em decisões administrativas, inclusive aqueles referentes a pessoal.",
+            "D": "Apreciar recursos interpostos em decisões administrativas, limitados àqueles proferidos pela Presidência.",
+            "E": "Apreciar recursos interpostos em decisões legislativas, inclusive aqueles referentes à tramitação de proposições."
+          },
+          "gabarito": "C",
+          "comentario": "A) INCORRETA. O art. 19, inciso I, não restringe a competência exclusiva aos recursos referentes a pessoal.\nB) INCORRETA. Os recursos referentes a pessoal estão expressamente incluídos na competência exclusiva, conforme o art. 19, inciso I.\nC) CORRETA. A apreciação de recursos interpostos em decisões administrativas, inclusive quanto a pessoal, integra a competência exclusiva da Assessoria Técnica, conforme o art. 19, inciso I.\nD) INCORRETA. O art. 19, inciso I, não limita essa competência aos recursos relativos a decisões da Presidência.\nE) INCORRETA. A competência recursal exclusiva estabelecida pelo art. 19, inciso I, refere-se às decisões administrativas, e não às decisões legislativas.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 19",
+            "texto": "Art. 19 – É da competência exclusiva da Assessoria Técnica:\nI – Apreciar e exarar em recursos interpostos em decisões administrativas, inclusive quanto a pessoal."
+          }
+        },
+        {
+          "enunciado": "Segundo o Regimento Interno da Assessoria Técnica da Assembleia Legislativa (Resolução nº 04/1995), assinale a alternativa que descreve corretamente as competências exclusivas relacionadas à instrução das proposições e ao Banco de Leis.",
+          "alternativas": {
+            "A": "Juntar cópias dos dispositivos legais e constitucionais após a análise das Comissões Técnicas e atualizar e manter o Banco de Leis.",
+            "B": "Juntar exclusivamente cópias dos dispositivos constitucionais antes da análise das Comissões Técnicas e atualizar e manter o Banco de Leis.",
+            "C": "Juntar cópias dos dispositivos legais e constitucionais antes da análise das Comissões Técnicas e exercer apenas a manutenção do Banco de Leis.",
+            "D": "Juntar cópias dos dispositivos legais e constitucionais antes da análise das Comissões Técnicas e exercer apenas a atualização do Banco de Leis.",
+            "E": "Juntar cópias dos dispositivos legais e constitucionais pertinentes antes da análise das Comissões Técnicas e atualizar e manter o Banco de Leis."
+          },
+          "gabarito": "E",
+          "comentario": "A) INCORRETA. A juntada deve ocorrer antes da análise das Comissões Técnicas, conforme o art. 19, inciso II.\nB) INCORRETA. A juntada abrange os dispositivos legais e constitucionais inerentes ao assunto abordado, conforme o art. 19, inciso II.\nC) INCORRETA. A competência exclusiva referente ao Banco de Leis compreende tanto a manutenção quanto a atualização, conforme o art. 19, inciso III.\nD) INCORRETA. A manutenção do Banco de Leis também integra a competência exclusiva da Assessoria Técnica, conforme o art. 19, inciso III.\nE) CORRETA. A alternativa reproduz adequadamente as competências exclusivas estabelecidas no art. 19, incisos II e III.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 19",
+            "texto": "Art. 19 – É da competência exclusiva da Assessoria Técnica:\nII – Fazer a juntada nas proposições que integram o processo legislativo de cópias dos dispositivos legais e constitucionais inerentes ao assunto abordado antes da análise das Comissões Técnicas.\nIII – atualização e manutenção do Banco de Leis da Assembléia Legislativa do Estado do Pará."
+          }
+        },
+        {
+          "enunciado": "A respeito da sistemática de distribuição de documentos e processos, disciplinada pelo Regimento Interno da Assessoria Técnica da Assembleia Legislativa (Resolução nº 04/1995), assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "A redistribuição de processo que esteja sob análise de assessor técnico afastado dependerá do caráter definitivo de seu afastamento.",
+            "B": "A distribuição de documentos e processos aos assessores técnicos ocorrerá em sistema de permanente rodízio.",
+            "C": "Um mesmo processo poderá ser distribuído a mais de um assessor técnico quando necessária manifestação específica sobre suas respectivas formações profissionais.",
+            "D": "A necessidade de manifestações profissionais específicas não exclui o exame jurídico da matéria submetida à análise de mais de um assessor técnico.",
+            "E": "O coordenador poderá avocar processos mesmo depois de já terem sido distribuídos ou redistribuídos."
+          },
+          "gabarito": "A",
+          "comentario": "A) INCORRETA (gabarito). O art. 21 determina a redistribuição em caso de afastamento do assessor técnico, observadas as regras do art. 20, sem exigir que o afastamento seja definitivo.\nB) CORRETA (opção verdadeira). O permanente rodízio é o sistema de distribuição expressamente estabelecido pelo art. 20, caput.\nC) CORRETA (opção verdadeira). A distribuição a mais de um assessor técnico é admitida na hipótese de necessidade de manifestação específica sobre a formação profissional de cada um, conforme o art. 20, parágrafo único.\nD) CORRETA (opção verdadeira). O exame jurídico da matéria está expressamente contemplado nessa hipótese pelo art. 20, parágrafo único.\nE) CORRETA (opção verdadeira). O coordenador pode exercer a avocação mesmo após a distribuição ou a redistribuição, conforme o art. 22.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 20, art. 21 e art. 22",
+            "texto": "Art. 20 – Os documentos e processos serão distribuídos aos assessores técnicos em sistema de permanente rodízio.\nParágrafo Único – Poderá um mesmo processo ser distribuído a mais de um assessor técnico, em caso de necessidade de manifestação específica sobre a formação profissional de cada, além do exame jurídico da matéria.\nArt. 21 – Em caso de afastamento de assessor técnico, processo que esteja sob a sua análise será distribuído, obedecidas as regras do artigo anterior.\nArt. 22 – O coordenador poderá avocar processos, mesmo depois de distribuídos ou redistribuídos."
+          }
+        },
+        {
+          "enunciado": "De acordo com o Regimento Interno da Assessoria Técnica da Assembleia Legislativa (Resolução nº 04/1995), assinale a alternativa que apresenta corretamente os elementos que deverão constar dos pareceres.",
+          "alternativas": {
+            "A": "Número do processo correspondente ao do parecer, com numeração iniciada mensalmente, relatório, análise técnica e jurídica, voto e assinatura do relator.",
+            "B": "Número do processo correspondente ao do parecer, com numeração iniciada anualmente, relatório, análise exclusivamente jurídica, voto e assinatura do relator.",
+            "C": "Número do processo correspondente ao do parecer, com numeração iniciada anualmente, relatório, análise técnica e jurídica, voto do relator e assinatura do coordenador.",
+            "D": "Número do processo correspondente ao do parecer, com numeração iniciada anualmente, relatório, análise técnica e jurídica, voto e assinatura do relator.",
+            "E": "Número do processo correspondente ao do parecer, com numeração iniciada anualmente, relatório, análise técnica e jurídica e assinatura do relator, dispensado o voto."
+          },
+          "gabarito": "D",
+          "comentario": "A) INCORRETA. O início da numeração é anual, e não mensal, conforme o art. 23, inciso I.\nB) INCORRETA. O parecer deve conter análise técnica e jurídica, não apenas jurídica, conforme o art. 23, inciso II.\nC) INCORRETA. A assinatura exigida pelo dispositivo é a do relator, conforme o art. 23, inciso III.\nD) CORRETA. A alternativa apresenta todos os elementos previstos no art. 23, incisos I, II e III.\nE) INCORRETA. O voto constitui elemento obrigatório do parecer, juntamente com a assinatura do relator, conforme o art. 23, inciso III.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 23",
+            "texto": "Art.23 – Os pareceres conterão:\nI – Número do processo a que corresponde o número do parecer, iniciado anualmente;\nII – Relatório e análise técnica e jurídica dos assuntos de que tratam;\nIII – Voto e assinatura do relator"
+          }
+        },
+        {
+          "enunciado": "No que se refere ao encaminhamento dos pareceres e à aquisição de caráter normativo, assinale a alternativa correta, segundo o Regimento Interno da Assessoria Técnica da Assembleia Legislativa (Resolução nº 04/1995).",
+          "alternativas": {
+            "A": "Os pareceres oriundos da Mesa Diretora serão submetidos à deliberação da própria Mesa, os solicitados pelos Deputados serão encaminhados diretamente a estes e a homologação pela Presidência lhes conferirá caráter normativo.",
+            "B": "Os pareceres oriundos da Mesa Diretora serão submetidos à deliberação do Presidente, os solicitados pelos Deputados serão encaminhados diretamente a estes e a homologação pela Presidência lhes conferirá caráter normativo.",
+            "C": "Os pareceres oriundos da Mesa Diretora serão submetidos à deliberação do Presidente, os solicitados pelos Deputados também serão encaminhados ao Presidente e a homologação pela Presidência lhes conferirá caráter normativo.",
+            "D": "Os pareceres oriundos da Mesa Diretora serão submetidos à deliberação do Presidente, os solicitados pelos Deputados serão encaminhados diretamente a estes e a homologação pela Mesa Diretora lhes conferirá caráter normativo.",
+            "E": "Os pareceres oriundos da Mesa Diretora serão submetidos à deliberação do Presidente, os solicitados pelos Deputados serão encaminhados diretamente a estes e o simples encaminhamento lhes conferirá caráter normativo."
+          },
+          "gabarito": "B",
+          "comentario": "A) INCORRETA. Os pareceres oriundos da Mesa Diretora são levados à deliberação do Presidente da Assembleia Legislativa, conforme o art. 25, caput.\nB) CORRETA. O encaminhamento observa a origem do parecer, e a homologação pela Presidência confere caráter normativo, conforme o art. 25, caput e parágrafo único.\nC) INCORRETA. Os pareceres encaminhados à Assessoria Técnica pelos Deputados são levados diretamente a estes, conforme o art. 25, caput.\nD) INCORRETA. A homologação que confere caráter normativo é atribuída à Presidência, conforme o art. 25, parágrafo único.\nE) INCORRETA. O caráter normativo decorre da homologação pela Presidência, e não do simples encaminhamento do parecer, conforme o art. 25, parágrafo único.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 25",
+            "texto": "Art. 25 – Os pareceres serão levados à deliberação do Presidente da Assembléia Legislativa quando oriundos da Mesa Diretora ou aos senhores Deputados, diretamente, quando por eles encaminhados à Assessoria Técnica.\nParágrafo Único – Os pareceres homologados pela Presidência terão caráter normativo."
+          }
+        },
+        {
+          "enunciado": "Considerando as disposições gerais do Regimento Interno da Assessoria Técnica da Assembleia Legislativa (Resolução nº 04/1995), relativas aos recursos materiais, às pesquisas e à realização de eventos, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "A indicação de obras e programas de informática deverá considerar as necessidades dos trabalhos da Assessoria Técnica e da Assembleia Legislativa como um todo.",
+            "B": "A Mesa Diretora colocará à disposição da Assessoria Técnica o material e o equipamento técnico, inclusive de informática, necessários ao desenvolvimento de suas atividades.",
+            "C": "O coordenador da Assessoria Técnica indicará à Mesa Diretora a relação de obras técnicas e didáticas, além de programas de informática.",
+            "D": "A Assessoria Técnica sugerirá à Mesa Diretora nomes de profissionais que possam atender às necessidades específicas de cursos, palestras e simpósios.",
+            "E": "O acesso dos assessores técnicos aos terminais de computadores destinados à pesquisa de legislação e jurisprudência ficará restrito ao setor da própria Assessoria Técnica."
+          },
+          "gabarito": "E",
+          "comentario": "A) CORRETA (opção verdadeira). As obras e os programas indicados devem atender às necessidades dos trabalhos da Assessoria Técnica e da Assembleia Legislativa como um todo, conforme o art. 28.\nB) CORRETA (opção verdadeira). A disponibilização de material e equipamento técnico, inclusive de informática, constitui atribuição da Mesa Diretora, conforme o art. 27.\nC) CORRETA (opção verdadeira). A indicação dessas obras e programas à Mesa Diretora é atribuição do coordenador, conforme o art. 28.\nD) CORRETA (opção verdadeira). A sugestão de profissionais adequados às necessidades específicas dos eventos compete à Assessoria Técnica, conforme o art. 29.\nE) INCORRETA (gabarito). Os assessores técnicos têm acesso, no exercício de suas atividades, aos terminais de computadores da Assembleia Legislativa em qualquer setor, desde que contenham legislação e jurisprudência para pesquisa, conforme o art. 26.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 26, art. 27, art. 28 e art. 29",
+            "texto": "Art. 26 – Os assessores técnicos terão acesso, no exercício de suas atividades, aos terminais de computadores da Assembléia Legislativa, em qualquer setor, que contenham legislação e jurisprudência para pesquisa.\nArt. 27 – A Mesa Diretora colocará à disposição da Assessoria Técnica todo o material e equipamento técnico, inclusive de informática, para o perfeito desenvolvimento de suas atividades.\nArt. 28 – O coordenador da Assessoria Técnica indicará à Mesa Diretora a relação de obras técnicas e didáticas além de programas de informática, necessários ao desenvolvimento de seus trabalhos e necessários à Assembléia Legislativa como um todo.\nArt. 29 – Para a realização de cursos, palestra e simpósios em geral, a Assessoria Técnica sugerirá à Mesa Diretor o nome de profissionais que possam atender as necessidades específicas de cada evento."
+          }
+        },
+        {
+          "enunciado": "Um processo foi recebido pela Assessoria Técnica no dia 10 de determinado mês. Durante sua análise, verificou-se a necessidade de manifestação do colegiado. De acordo com o Regimento Interno da Assessoria Técnica da Assembleia Legislativa (Resolução nº 04/1995), assinale a alternativa que indica corretamente o prazo máximo para apresentação do parecer e o dia de início de sua contagem.",
+          "alternativas": {
+            "A": "Até três dias, contados a partir do dia 10.",
+            "B": "Até três dias, contados a partir do dia 11.",
+            "C": "Até seis dias, contados a partir do dia 11.",
+            "D": "Até seis dias, contados a partir do dia 10.",
+            "E": "Até nove dias, contados a partir do dia 11."
+          },
+          "gabarito": "C",
+          "comentario": "A) INCORRETA. A necessidade de manifestação do colegiado determina a duplicação do prazo, cuja contagem começa no dia posterior ao recebimento, conforme o art. 24, caput e parágrafo único.\nB) INCORRETA. O início da contagem está correto, mas o prazo deve ser dobrado em razão da necessidade de manifestação do colegiado, conforme o art. 24, parágrafo único.\nC) CORRETA. O prazo ordinário é de até três dias. Como há necessidade de manifestação do colegiado, aplica-se o dobro: 3 × 2 = 6 dias. O recebimento ocorreu no dia 10, de modo que a contagem começa no dia 11, conforme o art. 24, caput e parágrafo único.\nD) INCORRETA. Embora o prazo de seis dias esteja correto, sua contagem começa no dia posterior ao recebimento, conforme o art. 24, caput.\nE) INCORRETA. A necessidade de manifestação do colegiado duplica o prazo ordinário, não o triplica, conforme o art. 24, parágrafo único.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 24",
+            "texto": "Art. 24 – O prazo para apresentação do parecer é de que até 3 (três) dias, contado do dia posterior ao recebimento do processo.\nParágrafo único – Quando houver a necessidade de manifestação do colegiado, o prazo será dobrado."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -701,7 +701,7 @@
       "tipo": "Resolução",
       "numero": "04",
       "ano": 1995,
-      "ementa": "Há dois atos com este número no Banco de Leis da ALEPA. Confira qual é o cobrado.",
+      "ementa": "Aprova e Institui o Regimento Interno da Assessoria Técnica da Assembléia Legislativa do Estado do Pará.",
       "pdfs": [
         {
           "rotulo": "Aprova e Institui o Regimento Interno da Assessoria Técnica da Assembléia Legislativa do Estado do Pará.",
@@ -712,7 +712,8 @@
           "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei04%20-%202_1995_84446.pdf"
         }
       ],
-      "material": null
+      "material": "dados/normas/res-04-1995.json",
+      "observacao": "Há outra Resolução nº 04/1995, de 23/08/1995, que alterava o antigo Regimento Interno da Assembleia (Res. 02/1994), revogado pelo Regimento de 2022."
     },
     {
       "id": "res-11-1997",
