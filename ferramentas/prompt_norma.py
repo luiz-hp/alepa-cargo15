@@ -163,8 +163,15 @@ def le_texto(fonte, trecho=None):
             if m:
                 inicios.setdefault(int(m.group(1)), i)
         ini = inicios[a]
+        # inclui os títulos de capítulo e seção logo acima do primeiro artigo
+        while ini > 0 and not ARTIGO.match(linhas[ini - 1]) and not linhas[ini - 1].endswith((".", ";", ":")):
+            ini -= 1
         proximos = [i for n, i in inicios.items() if n > b]
-        linhas = linhas[ini:min(proximos) if proximos else len(linhas)]
+        fim = min(proximos) if proximos else len(linhas)
+        # e deixa os títulos do trecho seguinte de fora
+        while proximos and fim > ini and not linhas[fim - 1].endswith((".", ";", ":", "”", '"')):
+            fim -= 1
+        linhas = linhas[ini:fim]
     return "\n".join(linhas).strip()
 
 
