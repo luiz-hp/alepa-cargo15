@@ -573,7 +573,7 @@
           "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei13_1991_11788.pdf"
         }
       ],
-      "material": null
+      "material": "dados/normas/dl-02-2017.json"
     },
     {
       "id": "res-18-1991",

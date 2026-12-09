@@ -1,12 +1,15 @@
 {
   "id": "dl-02-2017",
-  "titulo": "Decreto Legislativo nº 02, de 22 de fevereiro de 2017 (Memorial do Legislativo)",
+  "titulo": "Memorial do Legislativo e Museu Legislativo (DL 02/2017 e Res. 13/1991)",
   "ementa": "CRIA O DEPARTAMENTO DE MEMORIAL DO LEGISLATIVO DO ESTADO DO PARÁ, NA ESTRUTURA DA ASSEMBLEIA LEGISLATIVA, DISPÕE SOBRE AS COMISSÕES DE EDUCAÇÃO E CULTURA.",
   "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei02_2017_94378.pdf",
   "alteracoes": [
     "O Departamento de Memorial Legislativo foi transformado em Diretoria de Memorial Legislativo, vinculada à Secretaria Legislativa, pelo art. 19 do Decreto Legislativo nº 11/2025, e a Seção de Arquivo passou a ser Seção de Arquivo do Memorial (parágrafo único). Pelo DL 02/2017, o Departamento era vinculado diretamente à Presidência.",
     "No Anexo Único do Decreto Legislativo nº 11/2025, os cargos aparecem com os códigos DAS.201.5 (Diretor de Memorial do Legislativo), DAS.201.3 (Chefes das duas Divisões) e DAS.201.2 (Chefes das Seções). O art. 30 do mesmo Decreto transformou o cargo de Assistente de Comissão Técnica em Assistente de Comissão Legislativa.",
-    "O texto oficial do DL 02/2017 tem falhas de redação: o caput do art. 1º está incompleto; o art. 5º, I, diz \"Previdência\"; o art. 10 subordina a Seção de Biblioteca à Divisão de Acervo Histórico, enquanto o art. 4º a coloca na Divisão de Educação Patrimonial; e a numeração do art. 3º repete o inciso XXI. As questões desta página evitam esses pontos."
+    "O texto oficial do DL 02/2017 tem falhas de redação: o caput do art. 1º está incompleto; o art. 5º, I, diz \"Previdência\"; o art. 10 subordina a Seção de Biblioteca à Divisão de Acervo Histórico, enquanto o art. 4º a coloca na Divisão de Educação Patrimonial; e a numeração do art. 3º repete o inciso XXI. As questões desta página evitam esses pontos.",
+    "**Museu Legislativo (Res. 13/1991, parte 2)**: o DL 02/2017 não revogou expressamente a Res. 13/1991, mas criou o Departamento de Memorial do Legislativo (DEMELEGIS), com finalidades quase idênticas às do Museu e uma Seção de Museu em sua estrutura. As questões da parte 2 seguem a letra da Res. 13/1991 (consulta ao Banco de Leis da ALEPA em dezembro de 2026).",
+    "**Não confunda**: o Museu (Res. 13/1991) era vinculado ao **Gabinete Civil da Presidência** e tinha duas Divisões (Museologia; Conservação e Restauração Museológica); o Memorial (DL 02/2017) era vinculado diretamente à **Presidência** e hoje é a Diretoria de Memorial Legislativo, vinculada à Secretaria Legislativa (DL 11/2025).",
+    "Particularidades do original da Res. 13/1991: o art. 3º repete o inciso XXI e termina com \"XIV\" no lugar de \"XXIV\"."
   ],
   "partes": [
     {
@@ -340,6 +343,279 @@
           "base_legal": {
             "dispositivo": "Art. 3º, inciso XX; art. 6º, inciso IV; art. 9º, inciso IV; art. 12",
             "texto": "Art. 3º O Departamento de Memorial do Legislativo do Estado do Pará tem por finalidade:\nXX - opinar sobre o valor e aceitação de peças oferecidas ao Memorial por doação ou oferecimento para compra, feito por terceiros;\nArt. 6º São atribuições da Divisão de Acervo Histórico e Publicação diretamente subordinada ao Diretor do Museu:\nIV - definir o espaço adequado à apresentação e guarda das doações;\nArt. 9º São atribuições da Divisão de Educação Patrimonial e Acervo Museológico, diretamente subordinada ao Diretor do Museu:\nIV - definir o espaço museológico adequado à apresentação e guarda das doações;\nArt. 12. O Memorial do Legislativo do Estado do Pará poderá propor a Presidência da Assembleia Legislativa, nos termos de regulamento próprio, a outorga do título de\n“Colaborador Benemérito” a pessoa física ou Jurídica por destacados serviços ou significativas doações enriquecedoras de seus acervos."
+          }
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "titulo": "Museu Legislativo do Pará – MUSLEGIS (Resolução nº 13/1991)",
+      "artigos": "Res. 13/1991 e Regimento anexo (arts. 1º a 22)",
+      "resumo": [
+        {
+          "tipo": "texto",
+          "conteudo": "O **MUSLEGIS** foi criado para **resgatar, preservar e divulgar** a Memória Legislativa no Pará. Possui duração **indeterminada** e subordinação direta ao **Gabinete Civil da Presidência**. A Presidência define o local de sua sede própria."
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "O **Presidente** designa o Diretor e determina a lotação dos servidores.",
+            "O Diretor pode ser escolhido entre pessoas da Assembleia **ou fora dela**.",
+            "O Diretor representa o Museu, elabora, cumpre e faz cumprir o **Plano Anual de Atividades**, administra o pessoal e indica especialistas.",
+            "As Divisões subordinam-se diretamente ao **Diretor**; as Seções, às respectivas Divisões.",
+            "Os relatórios de atividades são **mensais**."
+          ]
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Divisão",
+            "Seções"
+          ],
+          "linhas": [
+            [
+              "Museologia",
+              "Pesquisa, Classificação, Cadastramento Museológico e Museografia"
+            ],
+            [
+              "Museologia",
+              "Atividades Educativas e Culturais"
+            ],
+            [
+              "Conservação",
+              "Conservação"
+            ],
+            [
+              "Conservação",
+              "Restauro"
+            ]
+          ]
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Seção",
+            "Competência"
+          ],
+          "linhas": [
+            [
+              "Pesquisa",
+              "Informatização e solicitação de peritos"
+            ],
+            [
+              "Educativas",
+              "Visitas orientadas ou guiadas"
+            ],
+            [
+              "Conservação",
+              "Curadoria museológica"
+            ],
+            [
+              "Restauro",
+              "Restauração do acervo"
+            ]
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Os recursos financeiros provêm do orçamento anual da Assembleia e de **Fundos Especiais**. Os convênios com outros museus obedecem a instrumento próprio. O Museu **pode propor** à Presidência a outorga do título de **Colaborador Benemérito** a pessoa física ou jurídica."
+        },
+        {
+          "tipo": "atencao",
+          "conteudo": "**1. Tombamento:** o Museu sugere aos órgãos competentes o tombamento de bens culturais. **2. Implementação:** a Mesa Diretora tem **15 dias após a publicação** para iniciar a implementação, não para concluí-la. **3. Casos omissos:** são dirimidos pela **Mesa Diretora**, não pelo Diretor do Museu."
+        }
+      ],
+      "questoes": [
+        {
+          "enunciado": "De acordo com a Resolução nº 13/1991, que cria o Museu Legislativo do Estado do Pará, assinale a alternativa INCORRETA acerca das disposições relativas à sua criação.",
+          "alternativas": {
+            "A": "O Museu foi criado para resgatar, preservar e divulgar a Memória Legislativa no Pará.",
+            "B": "Os dispositivos do Regimento Interno anexo integram o instrumento normativo de criação do Museu.",
+            "C": "A Resolução estabelece sua entrada em vigor na data da respectiva publicação.",
+            "D": "Compete à Mesa Diretora da Assembleia definir o local destinado à sede própria do Museu.",
+            "E": "A Resolução determina a revogação das disposições que lhe sejam contrárias."
+          },
+          "gabarito": "D",
+          "comentario": "A) CORRETA (opção verdadeira). Essas são as finalidades expressamente estabelecidas pelo art. 1º da Resolução.\nB) CORRETA (opção verdadeira). O Regimento Interno anexo integra a Resolução e foi aprovado por ela, conforme o art. 2º.\nC) CORRETA (opção verdadeira). A vigência ocorre na data da publicação, nos termos do art. 4º da Resolução.\nD) INCORRETA (gabarito). A definição do local destinado à sede própria compete à Presidência da Assembleia, conforme o art. 3º da Resolução.\nE) CORRETA (opção verdadeira). O art. 4º da Resolução estabelece expressamente a revogação das disposições em contrário.",
+          "base_legal": {
+            "dispositivo": "Res. 13/1991, arts. 1º a 4º",
+            "texto": "Art.1º- Fica criado o Museu Legislativo do Estado do Pará, para resgatar, preservar e divulgar a Memória Legislativa no Pará.\nArt. 2º- Fazem parte deste instrumento, os dispositivos do seu regimento interno em anexo, ora aprovado.\nArt.3º- A Presidência da Assembléia definirá, local destinado para sede própria do Museu Legislativo do Pará.\nArt.4º- Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário."
+          }
+        },
+        {
+          "enunciado": "Considerando as disposições iniciais do Regimento Interno anexo à Resolução nº 13/1991, que cria o Museu Legislativo do Estado do Pará, assinale a alternativa CORRETA.",
+          "alternativas": {
+            "A": "A duração do Museu é determinada pelo período correspondente a cada legislatura da Assembleia.",
+            "B": "A sigla MUSLEGIS e a expressão Museu Legislativo do Estado do Pará equivalem-se como denominação da entidade.",
+            "C": "O Museu rege-se exclusivamente pelas disposições de seu Regimento Interno, independentemente das demais normas aplicáveis.",
+            "D": "Os planos, programas e projetos do Museu serão elaborados independentemente da política fixada.",
+            "E": "A colaboração do Museu com a iniciativa da comunidade restringe-se às atividades de seu serviço educativo."
+          },
+          "gabarito": "B",
+          "comentario": "A) INCORRETA. O art. 2º do Regimento estabelece duração ou vida indeterminada, sem vinculação ao período de uma legislatura.\nB) CORRETA. O parágrafo único do art. 1º do Regimento estabelece expressamente a equivalência entre essas denominações.\nC) INCORRETA. O art. 1º do Regimento prevê a aplicação tanto do próprio Regimento quanto das demais normas aplicáveis ao Museu.\nD) INCORRETA. O art. 3º, inciso IV, do Regimento determina que os planos, programas e projetos sejam elaborados em conformidade com a política fixada.\nE) INCORRETA. O art. 3º, inciso III, do Regimento prevê a colaboração com a iniciativa da comunidade nas atividades inerentes à área do Museu, sem restringi-la ao serviço educativo.",
+          "base_legal": {
+            "dispositivo": "Regimento, arts. 1º, 2º e 3º, incisos III e IV",
+            "texto": "Art.1º- O Museu Legislativo do Pará, vinculado ao Gabinete Civil da Presidência da Assembléia Legislativa do Pará e rege-se por este Regimento e pelas demais normas que lhe forem aplicáveis.\nParágrafo Único - A sigla MUSLEGIS e a expressão MUSEU LEGISLATIVO DO ESTADO DO PARÁ se equivalem como denominação da entidade.\nArt.2º- O Museu tem duração ou vida indeterminada.\nArt.3º- O Museu Legislativo do Estado do Pará tem por finalidade:\nIII - Colaborar com a iniciativa privada e iniciativa da comunidade, no que se relacione as atividades inerentes à área do Museu;\nIV - Elaborar planos, programas e projetos que objetivem o desenvolvimento de suas atividades em conformidade com a política fixada."
+          }
+        },
+        {
+          "enunciado": "Nos termos do Regimento Interno anexo à Resolução nº 13/1991, que cria o Museu Legislativo do Estado do Pará, assinale a alternativa INCORRETA acerca das finalidades atribuídas ao Museu.",
+          "alternativas": {
+            "A": "Informar aos órgãos competentes sobre o deslocamento irregular de bens culturais.",
+            "B": "Adotar, sempre que possível, as técnicas museológicas e museográficas sugeridas pelo Comitê Internacional de Museus.",
+            "C": "Receber doações, legados, patrocínios, investimentos e subvenções de origens públicas ou privadas.",
+            "D": "Propor a aquisição ou a permuta de bens museológicos e museográficos.",
+            "E": "Determinar o tombamento de bens culturais perante os órgãos competentes."
+          },
+          "gabarito": "E",
+          "comentario": "A) CORRETA (opção verdadeira). A comunicação sobre o deslocamento irregular de bens culturais está prevista no art. 3º, inciso VI, do Regimento.\nB) CORRETA (opção verdadeira). O art. 3º, inciso XI, do Regimento prevê a adoção dessas técnicas sempre que possível.\nC) CORRETA (opção verdadeira). O recebimento desses recursos e contribuições está previsto no art. 3º, inciso XIV, do Regimento.\nD) CORRETA (opção verdadeira). A proposição de aquisição ou permuta constitui finalidade prevista no art. 3º, inciso XII, do Regimento.\nE) INCORRETA (gabarito). O art. 3º, inciso V, do Regimento atribui ao Museu a finalidade de sugerir o tombamento de bens culturais aos órgãos competentes, e não determiná-lo.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 3º, incisos V, VI, XI, XII e XIV",
+            "texto": "Art.3º- O Museu Legislativo do Estado do Pará tem por finalidade:\nV - Sugerir o tombamento de bens culturais aos órgãos competentes;\nVI - Informar aos órgãos competentes sobre o deslocamento irregular de bens culturais;\nXI - Adotar sempre que possível, as técnicas museológicas e museográficas sugeridas pelo ICOM (Comitê internacional de Museus) e o reconhecidas pelos Conselhos Regionais e Federal de Museologia e orientar essas técnicas, através de cursos de museologia;\nXII - Propor a aquisição ou permuta de bens museológicos e museográficos.\nXIV - Receber doações e legados, patrocínios, investimentos, subvenções do Governo Federal, Estadual e Municipal, de empresas e instituições privadas e de particulares;"
+          }
+        },
+        {
+          "enunciado": "Acerca das finalidades institucionais estabelecidas pelo Regimento Interno anexo à Resolução nº 13/1991, que cria o Museu Legislativo do Estado do Pará, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "Promover a utilização pedagógica e didática do Museu, reservando seu acesso aos pesquisadores e às instituições educacionais e científicas.",
+            "B": "Articular as providências necessárias à segurança e à conservação do acervo e das instalações do Museu.",
+            "C": "Realizar exposições temporárias com acervo próprio ou de terceiros, visando ao aprimoramento cultural da comunidade.",
+            "D": "Difundir e estimular o conhecimento legislativo mediante exposições, cursos, conferências e publicações.",
+            "E": "Propor convênios com instituições públicas e privadas para obter respaldos técnicos e financeiros destinados à implementação de suas atividades."
+          },
+          "gabarito": "A",
+          "comentario": "A) INCORRETA (gabarito). O art. 3º, inciso VII, do Regimento também contempla a perspectiva turística e coloca o Museu à disposição do público em geral, não restringindo seu acesso aos grupos indicados.\nB) CORRETA (opção verdadeira). A segurança e a conservação do acervo e das instalações estão previstas no art. 3º, inciso X, do Regimento.\nC) CORRETA (opção verdadeira). O art. 3º, inciso XVII, do Regimento admite exposições temporárias com acervo próprio e/ou de terceiros.\nD) CORRETA (opção verdadeira). Esses instrumentos de difusão do conhecimento legislativo estão relacionados no art. 3º, inciso XVIII, do Regimento.\nE) CORRETA (opção verdadeira). A proposição desses convênios está prevista no art. 3º, inciso XIX, do Regimento.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 3º, incisos VII, X, XVII, XVIII e XIX",
+            "texto": "Art.3º- O Museu Legislativo do Estado do Pará tem por finalidade:\nVII - Promover a utilização do Museu dentro de uma perspectiva pedagógica, didática e turística, colocando-o á disposição de público em geral, pesquisadores e instituições educacionais, científicas e turísticas;\nX - Articular as providências para a segurança e conservação do acervo e instalações do Museu;\nXVII - Realizar exposições temporárias com acervo próprio e/ou de terceiros, visando o desenvolvimento e aprimoramento cultural da comunidade;\nXVIII - Difundir e estimular o conhecimento legislativo, através de exposições, cursos, conferências, exposições itinerantes, publicações, postais, cartazes, dispositivos, catálogos, concursos e outros;\nXIX - Propor convênio com instituições públicas e privadas, objetivando respaldos técnicos e financeiros para dinamizar a implementação de suas atividades;"
+          }
+        },
+        {
+          "enunciado": "Em relação à organização administrativa prevista no Regimento Interno anexo à Resolução nº 13/1991, que cria o Museu Legislativo do Estado do Pará, assinale a alternativa CORRETA.",
+          "alternativas": {
+            "A": "O Museu encontra-se diretamente subordinado à Mesa Diretora da Assembleia Legislativa do Estado do Pará.",
+            "B": "A lotação dos servidores técnicos e administrativos necessários às atividades do Museu ocorre por ato de seu Diretor.",
+            "C": "O Presidente da Assembleia designará o Diretor entre pessoas de maior conhecimento cultural, da Assembleia ou fora dela.",
+            "D": "A estrutura de pessoal do Museu será constituída pelo Diretor e por servidores exclusivamente técnicos.",
+            "E": "A escolha do Diretor deverá observar o critério de maior tempo de exercício funcional na Assembleia Legislativa."
+          },
+          "gabarito": "C",
+          "comentario": "A) INCORRETA. O art. 5º do Regimento estabelece a subordinação direta ao Gabinete Civil da Presidência da Assembleia Legislativa.\nB) INCORRETA. Conforme o art. 6º do Regimento, a lotação dos servidores ocorre por ato do Presidente da Assembleia Legislativa.\nC) CORRETA. O art. 7º do Regimento estabelece a designação de pessoas de maior conhecimento cultural da Assembleia Legislativa ou fora dela, de acordo com a legislação existente.\nD) INCORRETA. O art. 6º do Regimento prevê um Diretor e servidores técnicos e administrativos.\nE) INCORRETA. O critério estabelecido pelo art. 7º do Regimento é o maior conhecimento cultural, não o tempo de exercício funcional.",
+          "base_legal": {
+            "dispositivo": "Regimento, arts. 5º a 7º",
+            "texto": "Art.5º - O Museu será subordinado diretamente ao Gabinete Civil da Presidência das Assembléia Legislativa do Pará.\nArt.6º - Para execução de suas atividades, o Museu terá um Diretor, servidores técnicos e administrativos, nele lotados por ato do Presidente da Assembléia Legislativa.\nArt.7º - O Diretor será designado pelo Presidente da Assembléia Legislativa entre pessoas de maior conhecimento cultural da Assembléia Legislativa ou fora dela e de acordo com a legislação existente."
+          }
+        },
+        {
+          "enunciado": "Considerando as competências do Diretor do Museu previstas no Regimento Interno anexo à Resolução nº 13/1991, que cria o Museu Legislativo do Estado do Pará, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "Representar o Museu tanto no âmbito da Assembleia Legislativa quanto fora dele.",
+            "B": "Indicar ao Gabinete Civil da Presidência os especialistas que irão compor o quadro do Museu.",
+            "C": "Elaborar o Plano Anual de Atividades do Museu em consonância com seus objetivos.",
+            "D": "Cumprir e fazer cumprir o Plano Anual de Atividades estabelecido para o Museu.",
+            "E": "Exercer a administração de todos os serviços de apoio e de pessoal do Museu."
+          },
+          "gabarito": "B",
+          "comentario": "A) CORRETA (opção verdadeira). A representação interna e externa do Museu constitui competência prevista no art. 8º, alínea a, do Regimento.\nB) INCORRETA (gabarito). O art. 8º, alínea e, do Regimento determina que a indicação dos especialistas seja feita ao Presidente da Assembleia Legislativa.\nC) CORRETA (opção verdadeira). A elaboração do Plano Anual de Atividades está prevista no art. 8º, alínea b, do Regimento.\nD) CORRETA (opção verdadeira). O cumprimento do Plano Anual de Atividades constitui competência estabelecida no art. 8º, alínea c, do Regimento.\nE) CORRETA (opção verdadeira). A administração dos serviços de apoio e de pessoal está prevista no art. 8º, alínea d, do Regimento.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 8º",
+            "texto": "Art. 8º - Compete ao Diretor do Museu:\na) Representar o Museu dentro e fora do âmbito da Assembléia Legislativa;\nb) Elaborar o Plano Anual de Atividades do Museu, consoante aos objetivos do mesmo;\nc) Cumprir e fazer cumprir o Plano Anual de Atividades do Museu;\nd) Exercer a administração de todos os serviços de apoio e de pessoal do Museu;\ne) Fazer a indicação, ao Presidente da Assembléia Legislativa dos especialistas que irão compor o quadro do Museu;"
+          }
+        },
+        {
+          "enunciado": "Segundo a estrutura técnica e administrativa estabelecida no Regimento Interno anexo à Resolução nº 13/1991, que cria o Museu Legislativo do Estado do Pará, assinale a alternativa CORRETA.",
+          "alternativas": {
+            "A": "Três Divisões, sendo duas delas constituídas por uma Seção e a terceira constituída por duas Seções.",
+            "B": "Duas Divisões, sendo três Seções na Divisão de Museologia e uma na Divisão de Conservação e Restauração Museológica.",
+            "C": "Uma Divisão de Museologia, à qual se subordinam as quatro Seções da estrutura técnica e administrativa do Museu.",
+            "D": "Duas Divisões, de Museologia e de Conservação e Restauração Museológica, constituídas por duas Seções cada.",
+            "E": "Duas Divisões, sendo uma Seção na Divisão de Museologia e três na Divisão de Conservação e Restauração Museológica."
+          },
+          "gabarito": "D",
+          "comentario": "A) INCORRETA. O art. 9º do Regimento estabelece duas Divisões, e não três.\nB) INCORRETA. Segundo o art. 9º, incisos I e II, do Regimento, cada Divisão possui duas Seções.\nC) INCORRETA. O art. 9º, incisos I e II, do Regimento distribui as quatro Seções entre duas Divisões distintas.\nD) CORRETA. A estrutura prevista no art. 9º, incisos I e II, do Regimento compreende duas Divisões, cada uma com duas Seções.\nE) INCORRETA. O art. 9º, incisos I e II, do Regimento estabelece duas Seções para cada Divisão.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 9º",
+            "texto": "Art.9º - Da estrutura técnica e administrativa do Museu farão parte as seguintes divisões:\nI – Divisão de Museologia:\na) Seção de Pesquisa, Classificação, Cadastramento Museológico e Museografia;\nb) Seção de Atividades Educativas e Culturais do Museu.\nII – Divisão de Conservação e Restauração Museológica:\na) Seção de Conservação;\nb) Seção de Restauro."
+          }
+        },
+        {
+          "enunciado": "À luz das competências dos setores da Divisão de Museologia, previstas no Regimento Interno anexo à Resolução nº 13/1991, que cria o Museu Legislativo do Estado do Pará, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "Compete à Divisão de Museologia definir o espaço museológico adequado à apresentação e à guarda das coleções.",
+            "B": "Compete à Seção de Pesquisa, Classificação, Cadastramento Museológico e Museografia viabilizar a informatização do acervo.",
+            "C": "Compete à Seção de Atividades Educacionais e Culturais executar as visitas orientadas ou guiadas do Museu.",
+            "D": "Compete à Seção de Atividades Educacionais e Culturais promover programas de desenvolvimento e aperfeiçoamento dos funcionários do Museu.",
+            "E": "Compete à Seção de Pesquisa, Classificação, Cadastramento Museológico e Museografia solicitar serviços de peritos nos assuntos em que o Museu já possua especialistas."
+          },
+          "gabarito": "E",
+          "comentario": "A) CORRETA (opção verdadeira). A definição do espaço museológico adequado constitui competência prevista no art. 10, inciso IV, do Regimento.\nB) CORRETA (opção verdadeira). A informatização do acervo está prevista no art. 11, inciso VII, do Regimento.\nC) CORRETA (opção verdadeira). A execução das visitas orientadas ou guiadas constitui competência estabelecida no art. 12, inciso V, do Regimento.\nD) CORRETA (opção verdadeira). A promoção desses programas de desenvolvimento e aperfeiçoamento está prevista no art. 12, inciso III, do Regimento.\nE) INCORRETA (gabarito). O art. 11, inciso VI, do Regimento estabelece a solicitação de serviços de peritos em assuntos nos quais não haja especialistas no Museu.",
+          "base_legal": {
+            "dispositivo": "Regimento, arts. 10, inciso IV; 11, incisos VI e VII; e 12, incisos III e V",
+            "texto": "Art.10 – da competência da Divisão de Museologia, diretamente subordinada ao Diretor do Museu:\nIV - Definir o espaço museológico adequado à apresentação e guarda das coleções;\nArt.11- Á seção de Pesquisa, Classificação, Cadastramento Museológico e de Museografia, diretamente subordinada à Divisão de Museologia, compete:\nVI - Solicitar os serviços de perito (s) em assunto (s) no(s) qual(s), não haja especialistas no Museu;\nVII - Viabilizar a informatização do acervo do Museu;\nArt.12 - Á Seção de Atividades Educacionais e Culturais do Museu diretamente subordinada à Divisão de Museologia, compete:\nIII - Promover programas de desenvolvimento e aperfeiçoamento para funcionários do Museu;\nV - Executar as visitas orientadas ou guiadas do Museu;"
+          }
+        },
+        {
+          "enunciado": "Considerando a distribuição de competências na área de conservação e restauro estabelecida pelo Regimento Interno anexo à Resolução nº 13/1991, que cria o Museu Legislativo do Estado do Pará, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "Compete à Divisão de Conservação e Restauro Museológico organizar e manter núcleos de conservação e restauro de bens museológicos.",
+            "B": "Compete à Seção de Conservação fiscalizar periódica e sistematicamente o acervo e a reserva técnica do Museu.",
+            "C": "Compete à Seção de Restauro executar os serviços e as atividades de curadoria museológica do Museu.",
+            "D": "Compete à Seção de Restauro articular-se com a Seção de Conservação, objetivando as finalidades do Museu.",
+            "E": "Compete à Divisão de Conservação e Restauro Museológico apresentar relatórios mensais das atividades do setor."
+          },
+          "gabarito": "C",
+          "comentario": "A) CORRETA (opção verdadeira). A organização e a manutenção desses núcleos constituem competência prevista no art. 13, inciso II, do Regimento.\nB) CORRETA (opção verdadeira). A fiscalização periódica e sistemática está prevista no art. 14, inciso IV, do Regimento.\nC) INCORRETA (gabarito). A execução dos serviços e das atividades de curadoria museológica é competência da Seção de Conservação, conforme o art. 14, inciso II, do Regimento.\nD) CORRETA (opção verdadeira). A articulação com a Seção de Conservação constitui competência prevista no art. 15, inciso II, do Regimento.\nE) CORRETA (opção verdadeira). O art. 13, inciso IV, do Regimento estabelece a apresentação de relatórios mensais das atividades do setor.",
+          "base_legal": {
+            "dispositivo": "Regimento, arts. 13, incisos II e IV; 14, incisos II e IV; e 15, inciso II",
+            "texto": "Art.13- Da competência da Divisão de Conservação e Restauro Museológico, diretamente subordinada ao Diretor do Museu:\nII - Organizar e manter núcleos de conservação e restauro de bens museológicos;\nIV - Apresentar relatórios mensais das atividades do setor;\nArt.14- À Seção de Conservação, diretamente subordinada à Divisão de Conservação e Restauração Museológica, compete:\nII - Executar os serviços e atividades de curadoria Museológica;\nIV - Fiscalizar periodicamente e sistematicamente o acervo, reserva técnica do Museu;\nArt.15- A secção de Restauro, diretamente subordinada à Divisão de Conservação e Restauração Museológica, compete:\nII - Articular-se com a Seção de Conservação, objetivando as finalidades do Museu;"
+          }
+        },
+        {
+          "enunciado": "No que se refere aos convênios, aos recursos financeiros e ao pessoal do Museu, conforme o Regimento Interno anexo à Resolução nº 13/1991, que cria o Museu Legislativo do Estado do Pará, assinale a alternativa CORRETA.",
+          "alternativas": {
+            "A": "O Museu disporá anualmente de recursos financeiros destinados no orçamento da Assembleia Legislativa e de recursos provenientes de Fundos Especiais.",
+            "B": "Os convênios celebrados entre o Museu Legislativo e outros museus dispensam a utilização de instrumento próprio.",
+            "C": "A formação profissional dos funcionários da Assembleia dispensa a exigência de aptidão aos objetivos do Museu.",
+            "D": "Os Fundos Especiais do Museu serão constituídos exclusivamente por subvenções e auxílios provenientes dos poderes públicos.",
+            "E": "O Museu utilizará exclusivamente funcionários de quadro próprio, em substituição aos funcionários do quadro de pessoal da Assembleia Legislativa."
+          },
+          "gabarito": "A",
+          "comentario": "A) CORRETA. O art. 17 do Regimento estabelece essas duas fontes de recursos financeiros para o Museu.\nB) INCORRETA. O art. 16 do Regimento determina que os convênios entre o Museu Legislativo e outros museus obedeçam a instrumento próprio.\nC) INCORRETA. O art. 19 do Regimento exige formação profissional e aptidão aos objetivos do Museu, cumulativamente.\nD) INCORRETA. O art. 17 do Regimento também prevê recursos decorrentes de convênios e doações, inclusive provenientes de entidades privadas e pessoas físicas.\nE) INCORRETA. O art. 19 do Regimento determina a utilização de funcionários do quadro de pessoal da Assembleia Legislativa que atendam aos requisitos estabelecidos.",
+          "base_legal": {
+            "dispositivo": "Regimento, arts. 16, 17 e 19",
+            "texto": "Art.16- Os convênios entre o Museu Legislativo do Estado do Pará e outros Museus, obedecerão a instrumento próprio.\nArt.17- O Museu Legislativo do Estado do Pará disporá anualmente de recursos financeiros que lhe forem destinados no orçamento da Assembléia Legislativa e de Fundos Especiais conseguidos em virtude de subvenções, convênios, auxílios e doações dos poderes públicos, entidades privadas e pessoas físicas.\nArt.19- O Museu Legislativo do Estado do Pará utilizará em sua estrutura os funcionários do quadro de pessoal da Assembléia Legislativa, que tenham formação profissional e aptidão aos objetivos do mesmo."
+          }
+        },
+        {
+          "enunciado": "Acerca das disposições finais do Regimento Interno anexo à Resolução nº 13/1991, que cria o Museu Legislativo do Estado do Pará, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "O prazo para iniciar a implementação do Museu é de quinze dias após a publicação da Resolução.",
+            "B": "A responsabilidade pelo início da implementação do Museu é atribuída à Mesa Diretora.",
+            "C": "A Assembleia Legislativa criará em seu quadro os cargos necessários ao funcionamento do Museu.",
+            "D": "Os casos omissos do Regimento Interno serão dirimidos pelo Diretor do Museu Legislativo.",
+            "E": "O Regimento Interno do Museu entrará em vigor na data de sua publicação."
+          },
+          "gabarito": "D",
+          "comentario": "A) CORRETA (opção verdadeira). O art. 20 do Regimento estabelece o prazo de quinze dias após a publicação da Resolução para iniciar a implementação do Museu.\nB) CORRETA (opção verdadeira). O art. 20 do Regimento atribui expressamente essa responsabilidade à Mesa Diretora.\nC) CORRETA (opção verdadeira). A criação dos cargos necessários ao funcionamento do Museu pela Assembleia Legislativa está prevista no art. 21 do Regimento.\nD) INCORRETA (gabarito). O art. 22 do Regimento determina que os casos omissos sejam dirimidos pela Mesa Diretora da Assembleia Legislativa.\nE) CORRETA (opção verdadeira). O art. 22 do Regimento estabelece sua entrada em vigor na data da publicação.",
+          "base_legal": {
+            "dispositivo": "Regimento, arts. 20 a 22",
+            "texto": "Art.20- A Mesa Diretora terá 15 (quinze) dias, após a publicação da presente Resolução para iniciar a implementação do Museu.\nArt.21- A Assembléia Legislativa criará em seu Quadro, os cargos necessários ao funcionamento do Museu nas formas deste Regimento.\nArt.22- Este Regimento Interno entrará em vigor na data de sua publicação e casos omissos serão dirimidos pela Mesa Diretora da Assembléia Legislativa."
+          }
+        },
+        {
+          "enunciado": "Uma instituição privada realizou significativa doação de documentos históricos, enriquecendo o acervo do Museu Legislativo do Estado do Pará. Pretendendo reconhecer a contribuição recebida, o Museu analisa a possibilidade de homenagear a instituição. Conforme o Regimento Interno anexo à Resolução nº 13/1991, que cria o Museu Legislativo do Estado do Pará, assinale a alternativa CORRETA.",
+          "alternativas": {
+            "A": "O Museu poderá conceder diretamente à instituição o título de Colaborador Benemérito, nos termos de regulamento próprio.",
+            "B": "O Museu poderá propor à Presidência da Assembleia Legislativa a outorga do título de Colaborador Benemérito, nos termos de regulamento próprio.",
+            "C": "O Museu poderá propor à Mesa Diretora da Assembleia Legislativa a outorga do título de Colaborador Benemérito, nos termos de regulamento próprio.",
+            "D": "A instituição não poderá receber o título de Colaborador Benemérito, pois a homenagem é destinada exclusivamente a pessoas físicas.",
+            "E": "A instituição somente poderá receber o título de Colaborador Benemérito se, além da significativa doação, tiver prestado destacados serviços ao Museu."
+          },
+          "gabarito": "B",
+          "comentario": "A) INCORRETA. O art. 18 do Regimento atribui ao Museu a faculdade de propor a outorga do título à Presidência, não a competência para concedê-lo diretamente.\nB) CORRETA. O art. 18 do Regimento permite que o Museu proponha à Presidência a outorga do título a pessoa física ou jurídica por destacados serviços ou significativas doações enriquecedoras de seus acervos, nos termos de regulamento próprio.\nC) INCORRETA. O art. 18 do Regimento estabelece que a proposta seja dirigida à Presidência da Assembleia Legislativa, e não à Mesa Diretora.\nD) INCORRETA. O art. 18 do Regimento admite expressamente a outorga do título tanto a pessoas físicas quanto a pessoas jurídicas.\nE) INCORRETA. O art. 18 do Regimento utiliza a conjunção alternativa ou entre destacados serviços e significativas doações, não exigindo a ocorrência cumulativa desses requisitos.",
+          "base_legal": {
+            "dispositivo": "Regimento, art. 18",
+            "texto": "Art.18- O Museu Legislativo do Estado do Pará poderá propor a Presidência da Assembléia Legislativa, nos termos de regulamento próprio, a outorga do título de “Colaborador Benemérito” a pessoa física ou jurídica por destacados serviços ou significativas doações enriquecedoras de seus acervos."
           }
         }
       ]

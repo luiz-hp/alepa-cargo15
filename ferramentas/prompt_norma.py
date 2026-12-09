@@ -235,7 +235,9 @@ def main():
     material = REPO / "dados" / "normas" / f"{arquivo}.json"
     primeira = not material.exists()
     notas = RASCUNHOS / f"{a.id}-notas.txt"
-    if primeira and rec.get("notas"):
+    # receita que entra numa página que já existe (ex.: Res. 13/1991 na página do DL 02/2017)
+    entra = not primeira and arquivo != a.id and a.parte == 1
+    if (primeira or entra) and rec.get("notas"):
         notas.write_text("\n".join(rec["notas"]) + "\n", encoding="utf-8")
 
     rasc = f"rascunhos/{a.id}-p{a.parte}.json"
@@ -255,6 +257,13 @@ def main():
         print(f"  python ferramentas/monta_material.py {a.id} {rasc}{extra} --fontes {fts}")
     else:
         extra = f" --arquivo {arquivo}" if arquivo != a.id else ""
+        if entra:
+            if rec.get("titulo_pagina"):
+                extra += f' --titulo "{rec["titulo_pagina"]}"'
+            if rec.get("notas"):
+                extra += f" --notas rascunhos/{a.id}-notas.txt"
+            if ids:
+                extra += " --ids " + " ".join(ids)
         print(f"  python ferramentas/monta_material.py {a.id} {rasc} --acrescentar{extra} --fontes {fts}")
     print(f"  python ferramentas/testa_norma.py {a.id}")
     print("  git add dados ferramentas")

@@ -1,0 +1,41 @@
+{
+  "id": "res-13-1991",
+  "arquivo": "dl-02-2017",
+  "titulo_pagina": "Memorial do Legislativo e Museu Legislativo (DL 02/2017 e Res. 13/1991)",
+  "fontes": [
+    "res-13-1991"
+  ],
+  "notas": [
+    "**Museu Legislativo (Res. 13/1991, parte 2)**: o DL 02/2017 não revogou expressamente a Res. 13/1991, mas criou o Departamento de Memorial do Legislativo (DEMELEGIS), com finalidades quase idênticas às do Museu e uma Seção de Museu em sua estrutura. As questões da parte 2 seguem a letra da Res. 13/1991 (consulta ao Banco de Leis da ALEPA em dezembro de 2026).",
+    "**Não confunda**: o Museu (Res. 13/1991) era vinculado ao **Gabinete Civil da Presidência** e tinha duas Divisões (Museologia; Conservação e Restauração Museológica); o Memorial (DL 02/2017) era vinculado diretamente à **Presidência** e hoje é a Diretoria de Memorial Legislativo, vinculada à Secretaria Legislativa (DL 11/2025).",
+    "Particularidades do original da Res. 13/1991: o art. 3º repete o inciso XXI e termina com \"XIV\" no lugar de \"XXIV\"."
+  ],
+  "partes": [
+    {
+      "titulo": "Museu Legislativo do Pará – MUSLEGIS (Resolução nº 13/1991)",
+      "artigos": "Res. 13/1991 e Regimento anexo (arts. 1º a 22)",
+      "questoes": 12,
+      "norma": "Regimento Interno do Museu Legislativo do Pará (Resolução nº 13/1991)",
+      "citacao": "a Resolução nº 13/1991, que cria o Museu Legislativo do Estado do Pará",
+      "observacoes": "O texto tem duas numerações de artigos (a Resolução e o Regimento anexo): no campo \"dispositivo\", escreva \"Res. 13/1991, art. X\" ou \"Regimento, art. X\". O original repete o inciso XXI do art. 3º do Regimento e encerra a lista com \"XIV\" no lugar de \"XXIV\": não faça questões sobre esses incisos nem sobre a numeração. Não compare com o Memorial do Legislativo (DL 02/2017), que não está no texto. Mantenha na base_legal os erros do original (\"Á seção\", \"secção\", \"das Assembléia\").",
+      "distribuicao": [
+        "Res. 13/1991, arts. 1º a 4º (criação e propósito do Museu, regimento anexo, sede definida pela Presidência, vigência): 1",
+        "Regimento, arts. 1º a 3º (vinculação, sigla MUSLEGIS, duração indeterminada, finalidades): 3",
+        "Regimento, arts. 5º a 8º (subordinação, Diretor: designação, lotação de servidores e competências): 2",
+        "Regimento, arts. 9º a 15 (duas Divisões, quatro Seções e suas competências): 3",
+        "Regimento, arts. 16 a 22 (convênios, recursos, título de \"Colaborador Benemérito\", pessoal, prazo de implementação, cargos, casos omissos): 2",
+        "1 caso prático (por exemplo, doação de peça ao Museu ou proposta de homenagem a um doador): 1"
+      ],
+      "pontos": [
+        "Res. 13/1991, art. 1º: Museu criado para RESGATAR, PRESERVAR e DIVULGAR a Memória Legislativa no Pará. Art. 3º: a PRESIDÊNCIA da Assembleia define o local da sede própria. Art. 4º: vigência na data da publicação.",
+        "Regimento, art. 1º: vinculado ao GABINETE CIVIL DA PRESIDÊNCIA; parágrafo único: a sigla MUSLEGIS e a expressão \"MUSEU LEGISLATIVO DO ESTADO DO PARÁ\" se equivalem. Art. 2º: duração INDETERMINADA. Art. 5º: subordinado DIRETAMENTE ao Gabinete Civil da Presidência.",
+        "Regimento, art. 3º: o Museu SUGERE o tombamento de bens culturais aos órgãos competentes (V); INFORMA sobre o deslocamento irregular de bens culturais (VI); adota técnicas sugeridas pelo ICOM, o Comitê Internacional de Museus (XI); recebe doações, legados, patrocínios e subvenções (XIV); OPINA sobre o valor e a aceitação de peças oferecidas por doação ou para compra (primeiro inciso XXI).",
+        "Regimento, art. 6º: servidores lotados por ato do PRESIDENTE da Assembleia. Art. 7º: o Diretor é DESIGNADO pelo Presidente entre pessoas de maior conhecimento cultural da Assembleia OU FORA DELA. Art. 8º: o Diretor representa o Museu, elabora e cumpre o PLANO ANUAL de Atividades, administra o pessoal e INDICA ao Presidente os especialistas.",
+        "Regimento, art. 9º: Divisão de Museologia (Seção de Pesquisa, Classificação, Cadastramento Museológico e Museografia; Seção de Atividades Educativas e Culturais) e Divisão de Conservação e Restauração Museológica (Seção de Conservação; Seção de Restauro). As duas Divisões são diretamente subordinadas ao DIRETOR; as Seções, às respectivas Divisões. Os setores apresentam relatórios MENSAIS.",
+        "Regimento, art. 11, VI: a Seção de Pesquisa solicita peritos quando não houver especialistas no Museu; VII: viabiliza a informatização do acervo. Art. 12, V: visitas orientadas ou guiadas. Art. 14, II: curadoria museológica cabe à Seção de Conservação.",
+        "Regimento, art. 16: convênios com outros Museus por instrumento próprio. Art. 17: recursos anuais do orçamento da Assembleia e de Fundos Especiais. Art. 18: o Museu PODE PROPOR à Presidência a outorga do título de \"Colaborador Benemérito\" a pessoa física ou jurídica.",
+        "Regimento, art. 19: usa funcionários do quadro da Assembleia com formação profissional e aptidão. Art. 20: a MESA DIRETORA tem 15 (QUINZE) dias após a publicação para iniciar a implementação. Art. 21: a Assembleia criará os cargos necessários. Art. 22: casos omissos dirimidos pela MESA DIRETORA."
+      ]
+    }
+  ]
+}
