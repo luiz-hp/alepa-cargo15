@@ -70,7 +70,8 @@
           "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei53_1993_46216.pdf"
         }
       ],
-      "material": null
+      "material": "dados/normas/remuneracao-deputados.json",
+      "observacao": "Disciplina remuneratória histórica; art. 1º altera o art. 1º do DL 68/1990. Aplicabilidade atual do ressarcimento não confirmada."
     },
     {
       "id": "dl-29-1995",
@@ -210,7 +211,8 @@
           "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei04_2007_65497.pdf"
         }
       ],
-      "material": null
+      "material": "dados/normas/remuneracao-deputados.json",
+      "observacao": "Fixação do subsídio da 16ª Legislatura, com efeitos temporais exauridos."
     },
     {
       "id": "dl-10-2007",
@@ -798,7 +800,8 @@
           "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei03_2013_55941.pdf"
         }
       ],
-      "material": null
+      "material": "dados/normas/remuneracao-deputados.json",
+      "observacao": "Altera o caput e o § 2º do art. 3º da Res. 02/1995; última redação específica localizada em dezembro de 2026, sem confirmação de aplicabilidade integral atual."
     },
     {
       "id": "res-01-2017",
