@@ -434,7 +434,7 @@
           "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei36_2021_73361.pdf"
         }
       ],
-      "material": null
+      "material": "dados/normas/gratificacoes.json"
     },
     {
       "id": "dl-02-2022",
@@ -560,7 +560,7 @@
           "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei11_1991_82692.pdf"
         }
       ],
-      "material": null
+      "material": "dados/normas/gratificacoes.json"
     },
     {
       "id": "res-13-1991",
@@ -667,7 +667,7 @@
           "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei05_1993_98376.pdf"
         }
       ],
-      "material": null
+      "material": "dados/normas/gratificacoes.json"
     },
     {
       "id": "res-18-1993",
