@@ -1,0 +1,360 @@
+{
+  "id": "dl-32-1993",
+  "titulo": "Quadro Suplementar Especial e escolaridade dos cargos em comissão (DL 32/1993, revogado, e DL 36/1997)",
+  "ementa": "TRANSFORMA CARGOS NO QUADRO DE PESSOAL DA ASSEMBLÉIA LEGISLATIVA PARA EFEITO DE POSSIBILITAR O REBAIXAMENTO OU RELOTAÇÃO DE SERVIDORES IRREGULARES OU ILEGAIS, E DÁ OUTRAS PROVIDÊNCIAS.",
+  "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei32_1993_22614.pdf",
+  "alteracoes": [
+    "**DL 32/1993 revogado**: o Decreto Legislativo nº 35/2015 revogou expressamente o DL 32/1993 (art. 23). A parte 1 cobra o texto histórico, porque o edital ainda o lista; nos enunciados, ele aparece como revogado.",
+    "**Quadro Suplementar hoje**: o PCCR (DL 04/2012, com texto integral reproduzido pelo DL 35/2015, art. 5º) mantém um Quadro Suplementar de cargos em extinção, ocupados por servidores que não preenchiam os requisitos de escolaridade do DL 70/1990. Veja a página do PCCR.",
+    "**DL 36/1997**: deu nova redação ao § 1º do art. 5º do DL 70/1990 (escolaridade dos cargos em comissão), também cobrada na página do DL 70/1990. Os códigos DAS dos cargos ressalvados mudaram depois (o DL 01/2007, art. 8º, passou os Chefes de Gabinete da Presidência, Civil e Militar para DAS 201.5); as questões seguem a letra do DL 36/1997.",
+    "Os anexos do DL 32/1993 trazem a relação nominal de servidores e não são objeto de questões."
+  ],
+  "partes": [
+    {
+      "numero": 1,
+      "titulo": "Quadro Suplementar Especial (DL 32/1993, revogado pelo DL 35/2015)",
+      "artigos": "Arts. 1º a 10 do DL 32/1993 e art. 23 do DL 35/2015",
+      "resumo": [
+        {
+          "tipo": "texto",
+          "conteudo": "O DL 32/1993 instituiu o **Quadro Suplementar Especial**, de provimento **efetivo**, mediante transformação de cargos ocupados por servidores sem a escolaridade legalmente exigida, nominados no relatório da comissão processante da **Portaria nº 048/92**."
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Cargo",
+            "Escolaridade exigida"
+          ],
+          "linhas": [
+            [
+              "Assistente",
+              "Assistente Legislativo: **2º grau completo**"
+            ],
+            [
+              "Agente Adm.",
+              "Agente de Administração: **1º grau completo**"
+            ],
+            [
+              "Agente SG",
+              "Agente de Serviços Gerais: **1º grau incompleto**"
+            ]
+          ]
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Atribuições e vencimentos: correspondentes aos cargos de **mesma nomenclatura** do quadro efetivo.",
+            "Reenquadramento ou lotação: escolaridade efetivamente possuída à época do enquadramento decorrente do **DL 70/90**.",
+            "Competência para reenquadramento, lotação e atos necessários: **Mesa Diretora**."
+          ]
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Tema",
+            "Regra"
+          ],
+          "linhas": [
+            [
+              "Extinção",
+              "Nas respectivas **vacâncias**"
+            ],
+            [
+              "Desconto",
+              "Imediato, mensal, com correção monetária"
+            ],
+            [
+              "Percentual",
+              "**20% dos vencimentos**"
+            ],
+            [
+              "Lotação",
+              "Na própria **Assembleia**, vedada a disposição aos gabinetes"
+            ],
+            [
+              "Cadastro",
+              "**30 dias** da publicação para estabelecer os dias de recadastramento"
+            ],
+            [
+              "Abrangência",
+              "**Todos os servidores**"
+            ]
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Os servidores enquadrados no Quadro Suplementar, nominados e responsabilizados como fraudadores ou usuários de diplomas falsos, receberiam vencimentos compatíveis com a **escolaridade da época do enquadramento decorrente do DL 70/90**, observados os vencimentos dos demais servidores envolvidos, externos ao Quadro Suplementar e nominados no decreto."
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "O DL 32/1993 entrou em vigor na **data da publicação**, revogando as disposições em contrário. Posteriormente, foi integralmente **revogado pelo art. 23 do DL 35/2015**."
+        },
+        {
+          "tipo": "atencao",
+          "conteudo": "**Três pegadinhas:** 1. Escolaridade do Agente de Serviços Gerais: **1º grau incompleto**. 2. Escolaridade considerada: a da época do enquadramento decorrente do **DL 70/90**, não a atual. 3. O desconto mensal era de **20% dos vencimentos**, não do montante recebido ilegalmente."
+        }
+      ],
+      "questoes": [
+        {
+          "enunciado": "De acordo com o texto do Decreto Legislativo nº 32/1993 (revogado pelo Decreto Legislativo nº 35/2015), assinale a alternativa correta quanto à natureza e à origem dos cargos integrantes do Quadro Suplementar Especial.",
+          "alternativas": {
+            "A": "Tratava-se de quadro de provimento efetivo, composto por cargos criados originariamente pelo próprio Decreto Legislativo.",
+            "B": "Tratava-se de quadro de provimento efetivo, composto por cargos resultantes da transformação de cargos em comissão.",
+            "C": "Tratava-se de quadro de provimento efetivo, composto por cargos resultantes da transformação de cargos do quadro de provimento efetivo.",
+            "D": "Tratava-se de quadro de provimento em comissão, composto por cargos resultantes da transformação de cargos do quadro efetivo.",
+            "E": "Tratava-se de quadro de provimento efetivo, composto por cargos resultantes da transformação conjunta de cargos efetivos e em comissão."
+          },
+          "gabarito": "C",
+          "comentario": "A) INCORRETA. Os cargos resultavam da transformação de cargos existentes, e não de criação originária, conforme o art. 1º.\nB) INCORRETA. Os cargos transformados pertenciam ao quadro de provimento efetivo, conforme o art. 1º.\nC) CORRETA. O Quadro Suplementar Especial era de provimento efetivo e seus cargos resultavam da transformação de cargos do quadro de provimento efetivo, conforme o art. 1º.\nD) INCORRETA. O Quadro Suplementar Especial era de provimento efetivo, conforme o art. 1º.\nE) INCORRETA. A transformação incidia sobre cargos do quadro de provimento efetivo, conforme o art. 1º.",
+          "base_legal": {
+            "dispositivo": "DL 32/1993, art. 1º",
+            "texto": "Art. 1° - Passa a integrar a estrutura de pessoal da Assembléia Legislativa do Estado do Pará um QUADRO SUPLEMENTAR ESPECIAL, do provimento efetivo com cargos resultantes da transformação de cargos do quadro de provimento efetivo."
+          }
+        },
+        {
+          "enunciado": "De acordo com o texto do Decreto Legislativo nº 32/1993 (revogado pelo Decreto Legislativo nº 35/2015), assinale a alternativa que apresenta corretamente a correspondência entre as nomenclaturas dos cargos do Quadro Suplementar Especial e a escolaridade exigida para seu provimento.",
+          "alternativas": {
+            "A": "Assistente Legislativo: 2º grau completo; Agente de Administração: 1º grau completo; Agente de Serviços Gerais: 1º grau incompleto.",
+            "B": "Assistente Legislativo: 2º grau completo; Agente de Administração: 1º grau completo; Agente de Serviços Gerais: 1º grau completo.",
+            "C": "Assistente Legislativo: 2º grau incompleto; Agente de Administração: 1º grau completo; Agente de Serviços Gerais: 1º grau incompleto.",
+            "D": "Assistente Legislativo: 2º grau completo; Agente de Administração: 2º grau completo; Agente de Serviços Gerais: 1º grau incompleto.",
+            "E": "Assistente Legislativo: 2º grau completo; Agente de Administração: 1º grau incompleto; Agente de Serviços Gerais: 1º grau incompleto."
+          },
+          "gabarito": "A",
+          "comentario": "A) CORRETA. A correspondência entre os três cargos e suas respectivas exigências de escolaridade reproduz o art. 2º, § 1º, incisos I a III.\nB) INCORRETA. Para Agente de Serviços Gerais, exigia-se o 1º grau incompleto, conforme o art. 2º, § 1º, inciso III.\nC) INCORRETA. Para Assistente Legislativo, exigia-se o 2º grau completo, conforme o art. 2º, § 1º, inciso I.\nD) INCORRETA. Para Agente de Administração, exigia-se o 1º grau completo, conforme o art. 2º, § 1º, inciso II.\nE) INCORRETA. Para Agente de Administração, exigia-se a conclusão do 1º grau, conforme o art. 2º, § 1º, inciso II.",
+          "base_legal": {
+            "dispositivo": "DL 32/1993, art. 2º",
+            "texto": "Art. 2° - Os cargos transformados são os constantes dos anexos I e II que integram este Decreto Legislativo.\n§ 1° - Os cargos do QUADRO SUPLEMENTAR ESPECIAL, de caráter efetivo, de que trata este Decreto Legislativo, terão as seguintes nomenclaturas:\nI - Assistente Legislativo, exigido para o provimento, 2° grau completo.\nII - Agente de Administração, exigido para o provimento, 1° grau completo.\nIII - Agente de Serviços Gerais, exigido para o provimento, 1° grau incompleto."
+          }
+        },
+        {
+          "enunciado": "De acordo com o texto do Decreto Legislativo nº 32/1993 (revogado pelo Decreto Legislativo nº 35/2015), acerca das atribuições, dos vencimentos, do reenquadramento e dos cargos objeto de transformação, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "As atribuições e os vencimentos dos cargos transformados correspondiam aos definidos para cargos da mesma nomenclatura do quadro de provimento efetivo.",
+            "B": "Os cargos objeto de transformação eram aqueles constantes dos anexos I e II, integrantes do Decreto Legislativo.",
+            "C": "A escolaridade considerada para o reenquadramento ou a lotação era aquela efetivamente possuída à época do enquadramento decorrente do Decreto Legislativo 70/90.",
+            "D": "A Mesa Diretora estava autorizada a promover o reenquadramento ou a lotação dos servidores e a baixar os atos necessários à aplicação do Decreto Legislativo.",
+            "E": "Os cargos transformados eram aqueles ocupados por servidores nominados no relatório da comissão processante, ainda que possuíssem a escolaridade legalmente exigida."
+          },
+          "gabarito": "E",
+          "comentario": "A) CORRETA (opção verdadeira). Tanto as atribuições quanto os vencimentos correspondiam aos dos cargos de mesma nomenclatura do quadro de provimento efetivo, conforme o art. 2º, § 2º.\nB) CORRETA (opção verdadeira). Os cargos transformados eram os constantes dos anexos I e II, conforme o art. 2º, caput.\nC) CORRETA (opção verdadeira). O marco temporal era a época do enquadramento decorrente do Decreto Legislativo 70/90, conforme o art. 2º, § 3º.\nD) CORRETA (opção verdadeira). A autorização para essas providências foi concedida à Mesa Diretora, conforme o art. 2º, § 4º.\nE) INCORRETA (gabarito). A transformação alcançava cargos ocupados por servidores sem a escolaridade legalmente exigida, nominados no relatório da comissão processante instituída pela Portaria nº 048/92 da Mesa Diretora, conforme o art. 3º.",
+          "base_legal": {
+            "dispositivo": "DL 32/1993, art. 2º e art. 3º",
+            "texto": "Art. 2° - Os cargos transformados são os constantes dos anexos I e II que integram este Decreto Legislativo.\n§ 2° - As atribuições e os vencimentos dos cargos ora transformados correspondem aos definidos para cargos da mesma nomenclatura, do quadro de provimento efetivo.\n§ 3° - A escolaridade exigida para o reenquadramento ou lotação dos servidores, em decorrência deste Decreto Legislativo, é aquela que eles possuíam, efetivamente, à época do enquadramento decorrente do Decreto Legislativo 70/90.\n§ 4° - Fica autorizada a Mesa Diretora a promover o reenquadramento ou lotação de servidores que irão ocupar os cargos ora transformados, bem como a praticar e baixar os atos necessários para a aplicação deste Decreto Legislativo.\nArt. 3° - Os cargos transformados por este Decreto Legislativo são aqueles ocupados por servidores sem a escolaridade legalmente exigida, nominados no relatório da comissão processante instituída pela Portaria n° 048/92, da Mesa Diretora."
+          }
+        },
+        {
+          "enunciado": "De acordo com o texto do Decreto Legislativo nº 32/1993 (revogado pelo Decreto Legislativo nº 35/2015), relativamente à extinção dos cargos do Quadro Suplementar Especial e à restituição das quantias ilegalmente recebidas pelos ocupantes dos cargos constantes do quadro referido no Anexo I, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "Os cargos integrantes do Quadro Suplementar Especial seriam extintos com as respectivas vacâncias.",
+            "B": "O desconto das quantias ilegalmente recebidas seria calculado na base de vinte e cinco por cento dos vencimentos.",
+            "C": "As quantias ilegalmente recebidas pelos servidores alcançados pela medida deveriam ser descontadas imediatamente.",
+            "D": "As quantias ilegalmente recebidas estavam sujeitas à devida correção monetária para efeito de desconto.",
+            "E": "A periodicidade estabelecida para a realização do desconto das quantias ilegalmente recebidas era mensal."
+          },
+          "gabarito": "B",
+          "comentario": "A) CORRETA (opção verdadeira). A extinção dos cargos ocorreria com as respectivas vacâncias, conforme o art. 4º.\nB) INCORRETA (gabarito). O percentual estabelecido era de 20% dos vencimentos, e não de 25%, conforme o art. 5º.\nC) CORRETA (opção verdadeira). O dispositivo determinava o desconto imediato das quantias ilegalmente recebidas, conforme o art. 5º.\nD) CORRETA (opção verdadeira). O desconto deveria observar a devida correção monetária das quantias ilegalmente recebidas, conforme o art. 5º.\nE) CORRETA (opção verdadeira). A realização do desconto deveria ocorrer mensalmente, conforme o art. 5º.",
+          "base_legal": {
+            "dispositivo": "DL 32/1993, art. 4º e art. 5º",
+            "texto": "Art. 4° - Os cargos que compõem o QUADRO SUPLEMENTAR ESPECIAL, objeto deste Decreto Legislativo, serão extintos com as respectivas vacâncias.\nArt. 5° - Os ocupantes dos cargos constantes do quadro referido no anexo I deste Decreto Legislativo terão descontadas, imediatamente, as quantias ilegalmente recebidas, feita a devida correção monetária, sendo tal desconto realizado mensalmente, na base de vinte por cento (20%) dos vencimentos."
+          }
+        },
+        {
+          "enunciado": "De acordo com o texto do Decreto Legislativo nº 32/1993 (revogado pelo Decreto Legislativo nº 35/2015), assinale a alternativa correta acerca da lotação dos servidores nominados no relatório da comissão processante instituída pela Portaria nº 048/92 da Mesa Diretora.",
+          "alternativas": {
+            "A": "Deveriam ser lotados na própria Assembleia Legislativa, vedada a disposição aos Gabinetes de Deputados, conforme deliberação da Mesa Diretora.",
+            "B": "Deveriam ser lotados nos Gabinetes de Deputados, admitida sua transferência para outras unidades da Assembleia Legislativa.",
+            "C": "Poderiam optar entre a lotação nas unidades administrativas da Assembleia Legislativa e a disposição aos Gabinetes de Deputados.",
+            "D": "Deveriam ser lotados na própria Assembleia Legislativa, vedada a disposição aos Gabinetes de Deputados, conforme deliberação do Plenário.",
+            "E": "Deveriam ser lotados preferencialmente na própria Assembleia Legislativa, admitida a disposição aos Gabinetes de Deputados mediante deliberação do Plenário."
+          },
+          "gabarito": "D",
+          "comentario": "A) INCORRETA. O art. 6º atribuía a deliberação mencionada ao Plenário, e não à Mesa Diretora.\nB) INCORRETA. A lotação deveria ocorrer na própria Assembleia Legislativa, sendo vedada a disposição aos Gabinetes de Deputados, conforme o art. 6º.\nC) INCORRETA. O art. 6º estabelecia a obrigatoriedade da lotação na própria Assembleia Legislativa e vedava a disposição aos Gabinetes de Deputados.\nD) CORRETA. A lotação na própria Assembleia Legislativa e a proibição de disposição aos Gabinetes de Deputados estavam previstas no art. 6º, conforme deliberação do Plenário.\nE) INCORRETA. A lotação na própria Assembleia Legislativa era obrigatória, e não preferencial, sendo proibida a disposição aos Gabinetes de Deputados, conforme o art. 6º.",
+          "base_legal": {
+            "dispositivo": "DL 32/1993, art. 6º",
+            "texto": "Art. 6° - Os servidores nominados no relatório da comissão processante instituída pela Portaria n° 048/92, da Mesa Diretora, devem ser lotados na própria Assembléia Legislativa, não podendo ficar à disposição de Gabinetes de Deputados, conforme deliberação do Plenário."
+          }
+        },
+        {
+          "enunciado": "De acordo com o texto do Decreto Legislativo nº 32/1993 (revogado pelo Decreto Legislativo nº 35/2015), considerando as disposições sobre o recadastramento dos servidores e a adequação dos vencimentos daqueles alcançados pelo art. 8º, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "A Mesa Diretora dispunha de quarenta e cinco dias, contados da publicação do Decreto Legislativo, para estabelecer os dias de recadastramento.",
+            "B": "A obrigação de participar do recadastramento alcançava todos os servidores da Assembleia Legislativa, e não somente aqueles envolvidos nas irregularidades.",
+            "C": "A Mesa Diretora deveria estabelecer um ou mais dias destinados à realização do recadastramento dos servidores da Assembleia Legislativa.",
+            "D": "O recadastramento compreendia, entre outras providências, a atualização de dados, a prestação de informações e a apresentação de documentos.",
+            "E": "Os servidores enquadrados no Quadro Suplementar e alcançados pelo art. 8º receberiam vencimentos compatíveis com sua escolaridade a partir da publicação do Decreto Legislativo."
+          },
+          "gabarito": "A",
+          "comentario": "A) INCORRETA (gabarito). O prazo concedido à Mesa Diretora para estabelecer os dias de recadastramento era de 30 dias, contados da publicação, conforme o art. 7º.\nB) CORRETA (opção verdadeira). O recadastramento era obrigatório para todos os servidores da Assembleia, conforme o art. 7º.\nC) CORRETA (opção verdadeira). O dispositivo determinava o estabelecimento de um ou mais dias de recadastramento pela Mesa Diretora, conforme o art. 7º.\nD) CORRETA (opção verdadeira). Essas providências estavam expressamente previstas entre as obrigações dos servidores durante o recadastramento, conforme o art. 7º.\nE) CORRETA (opção verdadeira). O art. 8º determinava, a partir da publicação do Decreto Legislativo, o recebimento de vencimentos compatíveis com a escolaridade que os servidores alcançados pelo dispositivo possuíam à época do enquadramento decorrente do Decreto Legislativo nº 70/90.",
+          "base_legal": {
+            "dispositivo": "DL 32/1993, art. 7º e art. 8º",
+            "texto": "Art. 7° - No prazo de trinta (30) dias, contados da publicação deste Decreto Legislativo, a Mesa Diretora estabelecerá um ou mais dias de recadastramento, obrigando todos os servidores da Assembléia a atualizar seus dados, prestar informações, dar esclarecimentos, apresentar documentos, bem como tomar conhecimento do que, a seu respeito, está assentado ou anotado nas pastas ou fichas funcionais.\nArt. 8° - Os servidores que tenham sido nominados pela comissão processante instituída pela Portaria n° 048/92, e responsabilizados como fraudadores ou que utilizaram diplomas falsos de escolaridade, e que tenham sido enquadrados no Quadro Suplementar, a partir da publicação deste Decreto Legislativo receberão vencimentos compatíveis com o nível de escolaridade que tinham à época do enquadramento decorrente do Decreto Legislativo n° 70/90, observando-se, como parâmetro, o que irão perceber os demais servidores envolvidos, e que não são do Quadro Suplementar, devidamente nominados neste Decreto Legislativo."
+          }
+        },
+        {
+          "enunciado": "Considerando o texto do Decreto Legislativo nº 32/1993 (revogado pelo Decreto Legislativo nº 35/2015), assinale a alternativa que indica corretamente a forma pela qual o art. 23 do Decreto Legislativo nº 35/2015 estabeleceu a revogação do diploma de 1993.",
+          "alternativas": {
+            "A": "Mediante indicação expressa dos artigos relativos à instituição e à composição do Quadro Suplementar Especial.",
+            "B": "Mediante indicação expressa do Decreto Legislativo nº 32, de 05 de maio de 1993, sem individualização de artigos.",
+            "C": "Mediante indicação expressa dos artigos relativos ao desconto de quantias ilegalmente recebidas e à adequação dos vencimentos.",
+            "D": "Mediante indicação expressa dos artigos relativos à extinção dos cargos do Quadro Suplementar Especial e à lotação dos servidores.",
+            "E": "Mediante indicação expressa dos artigos relativos ao reenquadramento e ao recadastramento dos servidores da Assembleia Legislativa."
+          },
+          "gabarito": "B",
+          "comentario": "A) INCORRETA. O art. 23 do DL 35/2015 não individualizou os artigos relativos à instituição e à composição do quadro para revogá-los.\nB) CORRETA. O art. 23 do DL 35/2015 indicou expressamente o Decreto Legislativo nº 32, de 05 de maio de 1993, sem restringir a revogação a determinados artigos.\nC) INCORRETA. O art. 23 do DL 35/2015 não individualizou os dispositivos relativos aos descontos e aos vencimentos do DL 32/1993.\nD) INCORRETA. O art. 23 do DL 35/2015 não individualizou os dispositivos do DL 32/1993 relativos à extinção de cargos e à lotação dos servidores.\nE) INCORRETA. O art. 23 do DL 35/2015 não individualizou os artigos do DL 32/1993 relativos ao reenquadramento e ao recadastramento.",
+          "base_legal": {
+            "dispositivo": "DL 35/2015, art. 23",
+            "texto": "Art. 23. Ficam revogados o parágrafo único, do Art. 27, do Decreto Legislativo nº 70, de 13 de dezembro de 1990; os Art. 5º, 7º, 8º, 12 e 17, do Decreto Legislativo nº 06, de 17 de junho de 2010; o Art. 7º do Decreto Legislativo nº 106, de 24 de outubro de 2012; e o Decreto Legislativo nº 32, de 05 de maio de 1993."
+          }
+        },
+        {
+          "enunciado": "Durante a vigência do Decreto Legislativo nº 32/1993, um servidor nominado pela comissão processante instituída pela Portaria nº 048/92, responsabilizado pela utilização de diploma falso e enquadrado no Quadro Suplementar, teve seus vencimentos submetidos à adequação prevista no art. 8º. Considerando que a Administração já havia identificado o nível de escolaridade aplicável ao servidor, de acordo com o texto do Decreto Legislativo nº 32/1993 (revogado pelo Decreto Legislativo nº 35/2015), qual parâmetro deveria ser observado para a determinação dos seus vencimentos?",
+          "alternativas": {
+            "A": "Os vencimentos do próprio servidor, considerados os valores percebidos antes de seu enquadramento no Quadro Suplementar.",
+            "B": "Os vencimentos dos demais servidores envolvidos, integrantes do Quadro Suplementar e devidamente nominados no Decreto Legislativo.",
+            "C": "Os vencimentos que seriam percebidos pelos demais servidores envolvidos, não integrantes do Quadro Suplementar e devidamente nominados no Decreto Legislativo.",
+            "D": "Os vencimentos dos servidores integrantes do Quadro Suplementar que não haviam sido responsabilizados pela utilização de diplomas falsos.",
+            "E": "Os vencimentos dos servidores lotados na mesma unidade administrativa, independentemente de seu envolvimento nas irregularidades."
+          },
+          "gabarito": "C",
+          "comentario": "A) INCORRETA. O art. 8º não estabelecia os vencimentos anteriores do próprio servidor como parâmetro, mas os vencimentos de outros servidores envolvidos.\nB) INCORRETA. O parâmetro correspondia aos vencimentos dos demais servidores envolvidos que não integravam o Quadro Suplementar, conforme o art. 8º.\nC) CORRETA. O art. 8º determinava a observância dos vencimentos que seriam percebidos pelos demais servidores envolvidos, não integrantes do Quadro Suplementar e devidamente nominados no Decreto Legislativo.\nD) INCORRETA. O parâmetro previsto no art. 8º correspondia aos vencimentos dos demais servidores envolvidos que não integravam o Quadro Suplementar.\nE) INCORRETA. O art. 8º adotava como referência os demais servidores envolvidos, não integrantes do Quadro Suplementar e devidamente nominados, e não a identidade de unidade administrativa.",
+          "base_legal": {
+            "dispositivo": "DL 32/1993, art. 8º",
+            "texto": "Art. 8° - Os servidores que tenham sido nominados pela comissão processante instituída pela Portaria n° 048/92, e responsabilizados como fraudadores ou que utilizaram diplomas falsos de escolaridade, e que tenham sido enquadrados no Quadro Suplementar, a partir da publicação deste Decreto Legislativo receberão vencimentos compatíveis com o nível de escolaridade que tinham à época do enquadramento decorrente do Decreto Legislativo n° 70/90, observando-se, como parâmetro, o que irão perceber os demais servidores envolvidos, e que não são do Quadro Suplementar, devidamente nominados neste Decreto Legislativo."
+          }
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "titulo": "Escolaridade dos cargos em comissão (DL 36/1997)",
+      "artigos": "Arts. 1º e 2º do DL 36/1997",
+      "resumo": [
+        {
+          "tipo": "texto",
+          "conteudo": "O DL 36/1997 alterou o § 1º do art. 5º do DL 70/1990, estabelecendo requisitos de **escolaridade** para o provimento dos cargos em comissão."
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Níveis",
+            "Escolaridade exigida"
+          ],
+          "linhas": [
+            [
+              "DAS.1–2",
+              "Habilitação de **2º Grau**"
+            ],
+            [
+              "DAS.3–6",
+              "Diploma ou documento equivalente à conclusão e recebimento do **Grau de Nível Superior**"
+            ]
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Cargos de Chefe de Gabinete dispensados da escolaridade de **3º Grau**:"
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Gabinete",
+            "Código"
+          ],
+          "linhas": [
+            [
+              "Presidência",
+              "**DAS.201.3**"
+            ],
+            [
+              "Liderança",
+              "**DAS.201.3**"
+            ],
+            [
+              "Militar",
+              "**DAS.201.4**"
+            ],
+            [
+              "Civil",
+              "**DAS.201.4**"
+            ]
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "**Vigência:** data da publicação, revogadas as disposições em contrário."
+        },
+        {
+          "tipo": "atencao",
+          "conteudo": "**Três pegadinhas:** 1. A exigência geral de nível superior começa no **DAS.3**. 2. A dispensa de escolaridade de 3º Grau abrange os **quatro cargos ressalvados**. 3. Admite-se **documento equivalente** à conclusão e ao recebimento do grau."
+        }
+      ],
+      "questoes": [
+        {
+          "enunciado": "De acordo com o Decreto Legislativo nº 36/1997, assinale a alternativa que apresenta corretamente a escolaridade exigida para o provimento dos cargos em comissão de níveis DAS.1 e DAS.2.",
+          "alternativas": {
+            "A": "Habilitação de escolaridade de 1º Grau para o nível DAS.1 e de 2º Grau para o nível DAS.2.",
+            "B": "Habilitação de escolaridade de 2º Grau para o nível DAS.1 e de 3º Grau para o nível DAS.2.",
+            "C": "Habilitação de escolaridade de 2º Grau tanto para o nível DAS.1 quanto para o nível DAS.2.",
+            "D": "Habilitação de escolaridade de 1º Grau tanto para o nível DAS.1 quanto para o nível DAS.2.",
+            "E": "Habilitação de escolaridade de 3º Grau tanto para o nível DAS.1 quanto para o nível DAS.2."
+          },
+          "gabarito": "C",
+          "comentario": "A) INCORRETA. O art. 1º exige habilitação de escolaridade de 2º Grau também para os cargos de nível DAS.1.\nB) INCORRETA. Para os cargos de nível DAS.2, a escolaridade exigida é de 2º Grau, conforme o art. 1º.\nC) CORRETA. O art. 1º estabelece a habilitação de escolaridade de 2º Grau para os cargos de níveis DAS.1 a DAS.2.\nD) INCORRETA. A escolaridade exigida para ambos os níveis é de 2º Grau, e não de 1º Grau, conforme o art. 1º.\nE) INCORRETA. O art. 1º estabelece a exigência de escolaridade de 2º Grau para os dois níveis mencionados, e não de 3º Grau.",
+          "base_legal": {
+            "dispositivo": "DL 36/1997, art. 1º",
+            "texto": "Art. 1° - A redação do § 1° do art. 5° do Decreto Legislativo n° 70, de 13 de dezembro de 1990, passa a ser a seguinte:\n§ 1° - Será exigida para provimento dos cargos do Quadro de Provimento em Comissão, de níveis DAS.1 a DAS.2, a habilitação de escolaridade de 2° Grau e para os de níveis DAS.3 a DAS.6 o diploma ou documento equivalente à conclusão e recebimento do Grau de Nível Superior, ressalvados os cargos de Chefe de Gabinete da Presidência - DAS.201.3; Chefe de Gabinete de Liderança - DAS.201.3; Chefe de Gabinete Militar - DAS.201.4 e Chefe de Gabinete Civil - DAS.201.4, para os quais fica dispensada a exigência da escolaridade de 3° Grau."
+          }
+        },
+        {
+          "enunciado": "De acordo com o Decreto Legislativo nº 36/1997, considerando os requisitos gerais de escolaridade de nível superior para o provimento dos cargos em comissão, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "O diploma de nível superior constitui documento admitido para comprovação da escolaridade exigida para o provimento dos cargos alcançados pela regra.",
+            "B": "O intervalo de níveis submetidos à exigência geral de escolaridade de nível superior tem início no DAS.3.",
+            "C": "O nível DAS.6 integra o intervalo de níveis submetidos à exigência geral de escolaridade de nível superior.",
+            "D": "Para os cargos de nível DAS.5, admite-se documento equivalente à conclusão do curso superior, independentemente do recebimento do respectivo grau.",
+            "E": "Além do diploma, admite-se documento equivalente para comprovação da escolaridade de nível superior exigida para o provimento dos cargos."
+          },
+          "gabarito": "D",
+          "comentario": "A) CORRETA (opção verdadeira). O diploma é expressamente previsto como documento apto à comprovação da escolaridade de nível superior, conforme o art. 1º.\nB) CORRETA (opção verdadeira). A exigência geral de escolaridade de nível superior começa no nível DAS.3, conforme o art. 1º.\nC) CORRETA (opção verdadeira). O intervalo estabelecido pelo art. 1º compreende os níveis DAS.3 a DAS.6, incluindo este último.\nD) INCORRETA (gabarito). O art. 1º exige diploma ou documento equivalente à conclusão e ao recebimento do Grau de Nível Superior, não dispensando o recebimento do grau para os cargos de nível DAS.5.\nE) CORRETA (opção verdadeira). O art. 1º admite, alternativamente ao diploma, documento equivalente à conclusão e ao recebimento do Grau de Nível Superior.",
+          "base_legal": {
+            "dispositivo": "DL 36/1997, art. 1º",
+            "texto": "Art. 1° - A redação do § 1° do art. 5° do Decreto Legislativo n° 70, de 13 de dezembro de 1990, passa a ser a seguinte:\n§ 1° - Será exigida para provimento dos cargos do Quadro de Provimento em Comissão, de níveis DAS.1 a DAS.2, a habilitação de escolaridade de 2° Grau e para os de níveis DAS.3 a DAS.6 o diploma ou documento equivalente à conclusão e recebimento do Grau de Nível Superior, ressalvados os cargos de Chefe de Gabinete da Presidência - DAS.201.3; Chefe de Gabinete de Liderança - DAS.201.3; Chefe de Gabinete Militar - DAS.201.4 e Chefe de Gabinete Civil - DAS.201.4, para os quais fica dispensada a exigência da escolaridade de 3° Grau."
+          }
+        },
+        {
+          "enunciado": "De acordo com o Decreto Legislativo nº 36/1997, acerca dos cargos ressalvados da exigência de escolaridade de 3º Grau e das disposições relativas à vigência e à revogação, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "O cargo de Chefe de Gabinete da Presidência, de código DAS.201.3, está dispensado da exigência de escolaridade de 3º Grau.",
+            "B": "O Decreto Legislativo estabeleceu sua entrada em vigor na data da promulgação, independentemente da data de publicação.",
+            "C": "O cargo de Chefe de Gabinete de Liderança, de código DAS.201.3, integra a relação de cargos dispensados da escolaridade de 3º Grau.",
+            "D": "O cargo de Chefe de Gabinete Militar, de código DAS.201.4, está entre os cargos ressalvados da exigência de escolaridade de 3º Grau.",
+            "E": "O Decreto Legislativo contém disposição expressa determinando a revogação das disposições em contrário."
+          },
+          "gabarito": "B",
+          "comentario": "A) CORRETA (opção verdadeira). O art. 1º ressalva expressamente o cargo de Chefe de Gabinete da Presidência, identificado pelo código DAS.201.3.\nB) INCORRETA (gabarito). O art. 2º estabelece a entrada em vigor na data da publicação, e não na data da promulgação.\nC) CORRETA (opção verdadeira). O cargo de Chefe de Gabinete de Liderança, de código DAS.201.3, está expressamente ressalvado pelo art. 1º.\nD) CORRETA (opção verdadeira). O art. 1º dispensa a escolaridade de 3º Grau para o cargo de Chefe de Gabinete Militar, de código DAS.201.4.\nE) CORRETA (opção verdadeira). O art. 2º estabelece expressamente a revogação das disposições em contrário.",
+          "base_legal": {
+            "dispositivo": "DL 36/1997, art. 1º e art. 2º",
+            "texto": "Art. 1° - A redação do § 1° do art. 5° do Decreto Legislativo n° 70, de 13 de dezembro de 1990, passa a ser a seguinte:\n§ 1° - Será exigida para provimento dos cargos do Quadro de Provimento em Comissão, de níveis DAS.1 a DAS.2, a habilitação de escolaridade de 2° Grau e para os de níveis DAS.3 a DAS.6 o diploma ou documento equivalente à conclusão e recebimento do Grau de Nível Superior, ressalvados os cargos de Chefe de Gabinete da Presidência - DAS.201.3; Chefe de Gabinete de Liderança - DAS.201.3; Chefe de Gabinete Militar - DAS.201.4 e Chefe de Gabinete Civil - DAS.201.4, para os quais fica dispensada a exigência da escolaridade de 3° Grau.\nArt. 2° - Este Decreto Legislativo entra em vigor na data de sua publicação, revogando as disposições em contrário."
+          }
+        },
+        {
+          "enunciado": "Uma pessoa indicada para ocupar o cargo em comissão de Chefe de Gabinete Civil não possui escolaridade de nível superior. Durante a análise dos requisitos para sua nomeação, surgiu dúvida quanto à exigência dessa escolaridade. De acordo com o Decreto Legislativo nº 36/1997, considerando o código do cargo e a exigência de escolaridade de 3º Grau, assinale a alternativa correta.",
+          "alternativas": {
+            "A": "A ausência de escolaridade de 3º Grau não impede, por si só, a nomeação, pois o cargo, de código DAS.201.4, está expressamente ressalvado.",
+            "B": "A ausência de escolaridade de 3º Grau não impede, por si só, a nomeação, pois o cargo está expressamente ressalvado sob o código DAS.201.3.",
+            "C": "A escolaridade de 3º Grau permanece obrigatória, pois o cargo de Chefe de Gabinete Civil não integra a relação dos cargos ressalvados.",
+            "D": "A escolaridade de 3º Grau permanece obrigatória para o cargo, de código DAS.201.4, pois a dispensa alcança exclusivamente cargos de código DAS.201.3.",
+            "E": "A ressalva aplicável ao cargo dispensa somente a apresentação do diploma, permanecendo obrigatória a escolaridade de 3º Grau."
+          },
+          "gabarito": "A",
+          "comentario": "A) CORRETA. O art. 1º inclui expressamente o cargo de Chefe de Gabinete Civil, de código DAS.201.4, entre aqueles dispensados da exigência de escolaridade de 3º Grau.\nB) INCORRETA. Embora o cargo esteja ressalvado, seu código é DAS.201.4, e não DAS.201.3, conforme o art. 1º.\nC) INCORRETA. O cargo de Chefe de Gabinete Civil integra expressamente a relação de cargos ressalvados pelo art. 1º.\nD) INCORRETA. O art. 1º não restringe a dispensa aos cargos de código DAS.201.3, abrangendo expressamente o cargo de Chefe de Gabinete Civil, de código DAS.201.4.\nE) INCORRETA. O art. 1º dispensa a própria exigência da escolaridade de 3º Grau, e não somente a apresentação do diploma.",
+          "base_legal": {
+            "dispositivo": "DL 36/1997, art. 1º",
+            "texto": "Art. 1° - A redação do § 1° do art. 5° do Decreto Legislativo n° 70, de 13 de dezembro de 1990, passa a ser a seguinte:\n§ 1° - Será exigida para provimento dos cargos do Quadro de Provimento em Comissão, de níveis DAS.1 a DAS.2, a habilitação de escolaridade de 2° Grau e para os de níveis DAS.3 a DAS.6 o diploma ou documento equivalente à conclusão e recebimento do Grau de Nível Superior, ressalvados os cargos de Chefe de Gabinete da Presidência - DAS.201.3; Chefe de Gabinete de Liderança - DAS.201.3; Chefe de Gabinete Militar - DAS.201.4 e Chefe de Gabinete Civil - DAS.201.4, para os quais fica dispensada a exigência da escolaridade de 3° Grau."
+          }
+        }
+      ]
+    }
+  ]
+}

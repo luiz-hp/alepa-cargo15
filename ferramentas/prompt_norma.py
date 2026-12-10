@@ -150,11 +150,14 @@ def aplica_registro(rec):
     return feitos
 
 
-def le_texto(fonte, trecho=None):
+def le_texto(fonte, trecho=None, corte=None):
     caminho = TEXTOS / f"{fonte}.txt"
     linhas = [re.sub(r"[ \t]{2,}", " ", l.strip()) for l in caminho.read_text(encoding="utf-8").splitlines()]
     linhas = [l for l in linhas if not re.fullmatch(r"_{5,}", l.strip())]
     linhas = sem_redacao_anterior(linhas)
+    if corte:  # corta o texto a partir da primeira linha que começa com o marcador (ex.: "ANEXO I")
+        fim = next((i for i, l in enumerate(linhas) if l.startswith(corte)), len(linhas))
+        linhas = linhas[:fim]
     if trecho:
         a, b = trecho
         inicios = {}
@@ -205,9 +208,13 @@ def main():
     ids = rec.get("ids", [])
 
     blocos = []
-    for f in parte.get("fontes", fontes):
-        cabeca = f"[{nome_norma(reg[f])}]\n" if len(parte.get("fontes", fontes)) > 1 and f in reg else ""
-        blocos.append(cabeca + le_texto(f, parte.get("trecho")))
+    lista = parte.get("fontes", fontes)
+    for item in lista:
+        f = item["fonte"] if isinstance(item, dict) else item
+        trecho = item.get("trecho") if isinstance(item, dict) else parte.get("trecho")
+        corte = item.get("corte") if isinstance(item, dict) else parte.get("corte")
+        cabeca = f"[{nome_norma(reg[f])}]\n" if len(lista) > 1 and f in reg else ""
+        blocos.append(cabeca + le_texto(f, trecho, corte))
     for feito in aplica_registro(rec):
         print(f"Registro ajustado: {feito}")
     reg = {n["id"]: n for n in json.loads(REGISTRO.read_text(encoding="utf-8"))["normas"]}

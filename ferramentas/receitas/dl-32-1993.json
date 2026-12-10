@@ -1,0 +1,85 @@
+{
+  "id": "dl-32-1993",
+  "titulo_pagina": "Quadro Suplementar Especial e escolaridade dos cargos em comissão (DL 32/1993, revogado, e DL 36/1997)",
+  "fontes": [
+    "dl-32-1993",
+    "dl-36-1997",
+    "dl-35-2015"
+  ],
+  "ids": [
+    "dl-36-1997"
+  ],
+  "registro": {
+    "dl-32-1993": {
+      "observacao": "Revogado pelo DL 35/2015 (art. 23)."
+    }
+  },
+  "notas": [
+    "**DL 32/1993 revogado**: o Decreto Legislativo nº 35/2015 revogou expressamente o DL 32/1993 (art. 23). A parte 1 cobra o texto histórico, porque o edital ainda o lista; nos enunciados, ele aparece como revogado.",
+    "**Quadro Suplementar hoje**: o PCCR (DL 04/2012, com texto integral reproduzido pelo DL 35/2015, art. 5º) mantém um Quadro Suplementar de cargos em extinção, ocupados por servidores que não preenchiam os requisitos de escolaridade do DL 70/1990. Veja a página do PCCR.",
+    "**DL 36/1997**: deu nova redação ao § 1º do art. 5º do DL 70/1990 (escolaridade dos cargos em comissão), também cobrada na página do DL 70/1990. Os códigos DAS dos cargos ressalvados mudaram depois (o DL 01/2007, art. 8º, passou os Chefes de Gabinete da Presidência, Civil e Militar para DAS 201.5); as questões seguem a letra do DL 36/1997.",
+    "Os anexos do DL 32/1993 trazem a relação nominal de servidores e não são objeto de questões."
+  ],
+  "partes": [
+    {
+      "titulo": "Quadro Suplementar Especial (DL 32/1993, revogado pelo DL 35/2015)",
+      "artigos": "Arts. 1º a 10 do DL 32/1993 e art. 23 do DL 35/2015",
+      "questoes": 8,
+      "norma": "Decreto Legislativo nº 32/1993 (revogado pelo Decreto Legislativo nº 35/2015)",
+      "citacao": "o texto do Decreto Legislativo nº 32/1993 (revogado pelo Decreto Legislativo nº 35/2015)",
+      "fontes": [
+        {
+          "fonte": "dl-32-1993",
+          "corte": "ANEXO I"
+        },
+        {
+          "fonte": "dl-35-2015",
+          "trecho": [
+            23,
+            23
+          ]
+        }
+      ],
+      "observacoes": "NÃO cite nomes nem matrículas de servidores (os anexos com a relação nominal foram retirados do texto). O DL 32/1993 foi REVOGADO pelo art. 23 do DL 35/2015, que vem no fim do texto: use-o na questão sobre a revogação e não faça outras questões sobre o DL 35/2015. No campo \"dispositivo\", escreva \"DL 32/1993, art. X\" ou \"DL 35/2015, art. 23\".",
+      "distribuicao": [
+        "DL 32/1993, arts. 1º e 2º, caput e § 1º (Quadro Suplementar Especial; nomenclaturas e escolaridade exigida): 2",
+        "DL 32/1993, art. 2º, §§ 2º a 4º, e art. 3º (atribuições e vencimentos; escolaridade da época do enquadramento; Mesa Diretora; quais cargos foram transformados): 1",
+        "DL 32/1993, arts. 4º a 6º (extinção na vacância; desconto de 20%; lotação na própria Assembleia): 2",
+        "DL 32/1993, arts. 7º e 8º (recadastramento em 30 dias; vencimentos compatíveis com a escolaridade): 1",
+        "DL 35/2015, art. 23 (revogação do DL 32/1993): 1",
+        "1 caso prático sobre servidor alcançado pelo DL 32/1993: 1"
+      ],
+      "pontos": [
+        "Art. 1º: QUADRO SUPLEMENTAR ESPECIAL, de provimento EFETIVO, com cargos resultantes da TRANSFORMAÇÃO de cargos do quadro de provimento efetivo.",
+        "Art. 2º, § 1º: Assistente Legislativo (2º grau completo); Agente de Administração (1º grau completo); Agente de Serviços Gerais (1º grau INCOMPLETO). § 2º: atribuições e vencimentos iguais aos dos cargos de mesma nomenclatura do quadro efetivo.",
+        "Art. 2º, § 3º: vale a escolaridade que os servidores possuíam EFETIVAMENTE à época do enquadramento do DL 70/90. § 4º: a MESA DIRETORA fica autorizada a promover o reenquadramento ou a lotação e a baixar os atos necessários.",
+        "Art. 3º: cargos ocupados por servidores SEM A ESCOLARIDADE legalmente exigida, nominados no relatório da comissão processante da Portaria nº 048/92 da Mesa Diretora.",
+        "Art. 4º: cargos EXTINTOS com as respectivas VACÂNCIAS. Art. 5º: desconto imediato das quantias ilegalmente recebidas, com correção monetária, MENSALMENTE, na base de VINTE POR CENTO (20%) dos vencimentos.",
+        "Art. 6º: lotação na PRÓPRIA Assembleia, sem ficar à disposição de Gabinetes de Deputados, conforme deliberação do PLENÁRIO. Art. 7º: em TRINTA (30) dias da publicação, a Mesa Diretora estabelece dias de RECADASTRAMENTO obrigatório para TODOS os servidores.",
+        "Art. 8º: os responsabilizados como fraudadores ou que usaram diplomas falsos recebem vencimentos compatíveis com a escolaridade que tinham à época do enquadramento do DL 70/90. Art. 9º: vigência na data da publicação.",
+        "DL 35/2015, art. 23: revoga, entre outros dispositivos, o Decreto Legislativo nº 32, de 05 de maio de 1993."
+      ]
+    },
+    {
+      "titulo": "Escolaridade dos cargos em comissão (DL 36/1997)",
+      "artigos": "Arts. 1º e 2º do DL 36/1997",
+      "questoes": 4,
+      "palavras_resumo": 120,
+      "norma": "Decreto Legislativo nº 36/1997",
+      "fontes": [
+        "dl-36-1997"
+      ],
+      "observacoes": "O DL 36/1997 dá nova redação ao § 1º do art. 5º do DL 70/1990: cite-o como \"Decreto Legislativo nº 36/1997\". Não faça questões sobre códigos DAS que não estejam no texto. No campo \"dispositivo\", escreva \"DL 36/1997, art. X\".",
+      "distribuicao": [
+        "Art. 1º (escolaridade: DAS.1 a DAS.2 e DAS.3 a DAS.6): 2",
+        "Art. 1º (cargos ressalvados, dispensados do 3º grau) e art. 2º (vigência): 1",
+        "1 caso prático sobre nomeação para cargo em comissão: 1"
+      ],
+      "pontos": [
+        "Níveis DAS.1 a DAS.2: habilitação de escolaridade de 2º GRAU. Níveis DAS.3 a DAS.6: diploma ou documento equivalente de NÍVEL SUPERIOR.",
+        "Ressalvados (dispensados da escolaridade de 3º grau): Chefe de Gabinete da Presidência – DAS.201.3; Chefe de Gabinete de Liderança – DAS.201.3; Chefe de Gabinete Militar – DAS.201.4; Chefe de Gabinete Civil – DAS.201.4.",
+        "Art. 2º: vigência na data da publicação, revogadas as disposições em contrário."
+      ]
+    }
+  ]
+}

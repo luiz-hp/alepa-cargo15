@@ -55,7 +55,8 @@
           "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei32_1993_22614.pdf"
         }
       ],
-      "material": null
+      "material": "dados/normas/dl-32-1993.json",
+      "observacao": "Revogado pelo DL 35/2015 (art. 23)."
     },
     {
       "id": "dl-53-1993",
@@ -125,7 +126,7 @@
           "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei36_1997_28879.pdf"
         }
       ],
-      "material": null
+      "material": "dados/normas/dl-32-1993.json"
     },
     {
       "id": "dl-41-1997",
