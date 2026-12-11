@@ -1,0 +1,230 @@
+{
+  "id": "res-01-2025",
+  "titulo": "Programa ALEPA Itinerante COP 30 (Res. 01/2025 e Res. 02/2025)",
+  "ementa": "Dispõe sobre a criação do Programa ALEPA Itinerante COP 30.",
+  "fonte": "https://www.alepa.pa.gov.br/Comunicacao/Diario?IdApDiaDiario=448",
+  "alteracoes": [
+    "**Alteração expressa**: a Res. 02/2025 acrescentou os §§ 1º e 2º ao art. 1º da Res. 01/2025, sem substituir seu caput. As duas normas são estudadas conjuntamente.",
+    "**Encerramento da edição COP 30**: a ALEPA noticiou oficialmente o encerramento do programa em Breves, em 25/11/2025. Isso não equivale à revogação formal das resoluções. A agenda de outras sessões itinerantes mencionada pela ALEPA em 2026 não comprova a prorrogação dessa edição especial.",
+    "**Vigência (10/12/2026)**: não foi localizada revogação expressa nas consultas ao Banco de Leis e nas buscas no portal institucional da ALEPA. A API não retornou dados nas consultas diretas; não se confirma vigência ou eficácia integral atual. As questões cobram a literalidade das normas do edital, no contexto da edição de 2025.",
+    "**Não confunda**: o programa ALEPA Itinerante COP 30, criado pela Res. 01/2025, visa ouvir a população em razão da conferência climática. O FORMA ALEPA/ELEPA ITINERANTE, instituído pela Res. 02/2021, é um programa de formação continuada e modernização do Legislativo, coordenado pela Escola do Legislativo.",
+    "**Fonte documental**: o Banco de Leis passou a disponibilizar o PDF correto da Res. 01/2025, com os parágrafos acrescidos pela Res. 02/2025. O texto original da Res. 01/2025 foi extraído do DOAL nº 2560, de 28 a 29/08/2025, p. 7, e o ato modificador consta do DOAL nº 2572, de 09 a 10/10/2025. Para validar as questões, mantenha os dois arquivos TXT separados."
+  ],
+  "partes": [
+    {
+      "numero": 1,
+      "titulo": "Criação, funcionamento e competências do programa (Res. 01/2025, arts. 1º a 5º; Res. 02/2025, arts. 1º e 2º)",
+      "artigos": "Res. 01/2025, arts. 1º a 5º; Res. 02/2025, arts. 1º e 2º",
+      "resumo": [
+        {
+          "tipo": "texto",
+          "conteudo": "A **Resolução nº 01/2025** criou o programa ALEPA Itinerante COP 30 para ouvir a população das diversas regiões do Pará, em razão da **30ª Conferência das Nações Unidas sobre Mudanças Climáticas**, prevista para Belém, em novembro de 2025."
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "A Assembleia Legislativa foi autorizada a reunir-se em **qualquer localidade do Estado**, nos termos do **art. 99, §7º**, da Constituição Estadual.",
+            "As cidades-polo deverão ser consignadas em **Ato da Mesa Diretora**.",
+            "A Assembleia Legislativa poderá firmar **convênios com órgãos públicos ou privados**, inclusive quanto às despesas de implementação.",
+            "As despesas correrão à conta do **orçamento da ALEPA**."
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "A **Resolução nº 02/2025** acrescentou os **§§ 1º e 2º ao art. 1º** da Resolução nº 01/2025."
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Autoridade",
+            "Competência"
+          ],
+          "linhas": [
+            [
+              "**Mesa**",
+              "Definir cidades-polo e decidir sobre a realização das modalidades previstas."
+            ],
+            [
+              "**Presidente**",
+              "Flexibilizar o horário de início das Sessões."
+            ]
+          ]
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Modalidades: **Sessão Ordinária**, **Sessão Especial** e **Audiência Pública Extraordinária**.",
+            "Res. 01/2025: vigência na **publicação**.",
+            "Res. 02/2025: vigência na **publicação**, com efeitos a partir de **15/09/2025**."
+          ]
+        },
+        {
+          "tipo": "atencao",
+          "conteudo": "**Três pegadinhas:** Sessão Extraordinária não integra a enumeração expressa; a flexibilização do horário de início das Sessões compete ao Presidente, não à Mesa Diretora; a publicação da Res. 02/2025 é o marco da vigência, enquanto 15/09/2025 é o marco da produção de efeitos."
+        }
+      ],
+      "questoes": [
+        {
+          "enunciado": "Segundo a redação do art. 1º da Resolução nº 01/2025, acerca da criação do programa ALEPA Itinerante COP 30, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "O programa foi criado no âmbito da Assembleia Legislativa do Estado do Pará.",
+            "B": "A criação do programa teve como objetivo ouvir a população.",
+            "C": "A conferência mencionada no dispositivo estava prevista para ocorrer em Belém, em outubro de 2025.",
+            "D": "O alcance territorial do objetivo do programa compreende as diversas regiões do Estado do Pará.",
+            "E": "A criação do programa foi motivada pela 30ª Conferência das Nações Unidas sobre Mudanças Climáticas."
+          },
+          "gabarito": "C",
+          "comentario": "A) CORRETA (opção verdadeira). O art. 1º situa a criação do programa no âmbito da Assembleia Legislativa do Estado do Pará.\nB) CORRETA (opção verdadeira). Ouvir a população constitui o objetivo expressamente estabelecido pelo art. 1º.\nC) INCORRETA (gabarito). O art. 1º indica novembro de 2025, e não outubro, como o mês previsto para a realização da conferência em Belém.\nD) CORRETA (opção verdadeira). O art. 1º contempla a população das diversas regiões do Estado do Pará.\nE) CORRETA (opção verdadeira). O art. 1º vincula a criação do programa à 30ª Conferência das Nações Unidas sobre Mudanças Climáticas.",
+          "base_legal": {
+            "dispositivo": "Res. 01/2025, art. 1º",
+            "texto": "Art. 1º Fica criado o programa ALEPA Itinerante COP 30, no âmbito da Assembleia Legislativa do Estado do Pará, com o objetivo de ouvir a população das diversas regiões do Estado do Pará, em razão da 30ª Conferência das Nações Unidas sobre Mudanças Climáticas, que será realizada na Cidade de Belém, em novembro de 2025."
+          }
+        },
+        {
+          "enunciado": "Segundo a redação do art. 2º, caput, da Resolução nº 01/2025, assinale a alternativa correta quanto à autorização territorial concedida à Assembleia Legislativa e à respectiva remissão constitucional.",
+          "alternativas": {
+            "A": "A Assembleia Legislativa foi autorizada a reunir-se em qualquer localidade do Estado, nos termos do art. 99, §7º, da Constituição Estadual.",
+            "B": "A Assembleia Legislativa foi autorizada a reunir-se exclusivamente na capital do Estado, nos termos do art. 99, §7º, da Constituição Estadual.",
+            "C": "A Assembleia Legislativa foi autorizada a reunir-se em qualquer localidade do Estado, nos termos do art. 99, §5º, da Constituição Estadual.",
+            "D": "A Assembleia Legislativa foi autorizada a reunir-se somente em municípios do interior do Estado, nos termos do art. 99, §7º, da Constituição Estadual.",
+            "E": "A Assembleia Legislativa foi autorizada a reunir-se em qualquer localidade do Estado, nos termos do art. 97, §7º, da Constituição Estadual."
+          },
+          "gabarito": "A",
+          "comentario": "A) CORRETA. O art. 2º, caput, estabelece a autorização para reuniões em qualquer localidade do Estado e remete expressamente ao art. 99, §7º, da Constituição Estadual.\nB) INCORRETA. O art. 2º, caput, autoriza reuniões em qualquer localidade do Estado, sem restringi-las à capital.\nC) INCORRETA. A remissão expressa do art. 2º, caput, é ao §7º, e não ao §5º, do art. 99 da Constituição Estadual.\nD) INCORRETA. O art. 2º, caput, autoriza reuniões em qualquer localidade do Estado, sem restringi-las aos municípios do interior.\nE) INCORRETA. O dispositivo constitucional expressamente mencionado no art. 2º, caput, é o art. 99, §7º, e não o art. 97, §7º.",
+          "base_legal": {
+            "dispositivo": "Res. 01/2025, art. 2º, caput",
+            "texto": "Art. 2º A fim de dar cumprimento ao que dispõe o art. 1º desta Resolução, fica a Assembleia Legislativa autorizada a se reunir em qualquer localidade do Estado, nos termos do art. 99, §7º, da Constituição Estadual."
+          }
+        },
+        {
+          "enunciado": "Segundo a redação do art. 2º da Resolução nº 01/2025, considerando a disciplina das localidades destinadas à realização das sessões do programa ALEPA Itinerante COP 30, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "A autorização territorial foi estabelecida para dar cumprimento ao disposto no art. 1º da Resolução.",
+            "B": "As cidades que deverão sediar as sessões do programa são denominadas cidades consideradas polo.",
+            "C": "As sessões mencionadas no parágrafo único são sessões da Assembleia Legislativa referentes ao programa.",
+            "D": "A consignação formal das cidades consideradas polo possui caráter obrigatório.",
+            "E": "A definição formal das cidades consideradas polo deverá ocorrer mediante resolução específica do Plenário."
+          },
+          "gabarito": "E",
+          "comentario": "A) CORRETA (opção verdadeira). O art. 2º, caput, estabelece expressamente essa finalidade para a autorização territorial.\nB) CORRETA (opção verdadeira). O parágrafo único do art. 2º utiliza a denominação de cidades consideradas polo para aquelas que deverão sediar as sessões.\nC) CORRETA (opção verdadeira). O parágrafo único do art. 2º refere-se às sessões da Assembleia Legislativa relacionadas ao programa ALEPA Itinerante COP 30.\nD) CORRETA (opção verdadeira). O parágrafo único do art. 2º emprega a expressão deverão ser consignadas, estabelecendo a obrigatoriedade da consignação dessas cidades.\nE) INCORRETA (gabarito). O parágrafo único do art. 2º determina que as cidades consideradas polo sejam consignadas em Ato da Mesa Diretora, e não em resolução específica do Plenário.",
+          "base_legal": {
+            "dispositivo": "Res. 01/2025, art. 2º, parágrafo único",
+            "texto": "Art. 2º A fim de dar cumprimento ao que dispõe o art. 1º desta Resolução, fica a Assembleia Legislativa autorizada a se reunir em qualquer localidade do Estado, nos termos do art. 99, §7º, da Constituição Estadual.\nParágrafo único. As cidades consideradas “polo” e que deverão sediar as sessões da Assembleia Legislativa referentes ao programa ALEPA Itinerante COP 30 deverão ser consignadas em Ato da Mesa Diretora."
+          }
+        },
+        {
+          "enunciado": "Segundo a redação do art. 3º da Resolução nº 01/2025, relativamente aos convênios destinados à implementação do programa ALEPA Itinerante COP 30, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "A celebração dos convênios tem por finalidade atender aos objetivos do programa.",
+            "B": "Os convênios previstos no dispositivo somente poderão ser celebrados com órgãos públicos.",
+            "C": "A autorização para firmar os convênios foi concedida à Assembleia Legislativa.",
+            "D": "A celebração dos convênios constitui uma faculdade estabelecida pela Resolução.",
+            "E": "Os convênios poderão abranger as despesas necessárias para a implementação do programa."
+          },
+          "gabarito": "B",
+          "comentario": "A) CORRETA (opção verdadeira). O art. 3º vincula a celebração dos convênios ao atendimento dos objetivos do programa.\nB) INCORRETA (gabarito). O art. 3º admite expressamente a celebração de convênios com órgãos públicos ou privados.\nC) CORRETA (opção verdadeira). O art. 3º identifica a Assembleia Legislativa como titular da faculdade de firmar os convênios.\nD) CORRETA (opção verdadeira). O emprego da expressão poderá firmar, no art. 3º, estabelece uma faculdade, e não uma obrigação.\nE) CORRETA (opção verdadeira). O art. 3º inclui expressamente as despesas necessárias para a implementação do programa no alcance dos convênios.",
+          "base_legal": {
+            "dispositivo": "Res. 01/2025, art. 3º",
+            "texto": "Art. 3º No sentido de atender aos objetivos do programa, a Assembleia Legislativa poderá firmar convênios com órgãos públicos ou privados, inclusive em relação às despesas necessárias para a implementação do programa."
+          }
+        },
+        {
+          "enunciado": "Segundo a redação do art. 4º da Resolução nº 01/2025, as despesas decorrentes dessa Resolução correrão à conta de qual orçamento?",
+          "alternativas": {
+            "A": "Do orçamento da Secretaria de Estado responsável pelo planejamento.",
+            "B": "Do orçamento do Poder Executivo do Estado do Pará.",
+            "C": "Dos orçamentos dos municípios que sediarem as sessões.",
+            "D": "Do orçamento da Assembleia Legislativa do Estado do Pará.",
+            "E": "Do orçamento da Secretaria de Estado responsável pelo meio ambiente."
+          },
+          "gabarito": "D",
+          "comentario": "A) INCORRETA. O art. 4º atribui as despesas ao orçamento da Assembleia Legislativa, e não ao da Secretaria de Estado responsável pelo planejamento.\nB) INCORRETA. O orçamento expressamente indicado pelo art. 4º é o da Assembleia Legislativa do Estado do Pará, e não o do Poder Executivo.\nC) INCORRETA. O art. 4º atribui as despesas ao orçamento da Assembleia Legislativa, e não aos orçamentos municipais.\nD) CORRETA. O art. 4º estabelece expressamente que as despesas decorrentes da Resolução correrão à conta do orçamento da Assembleia Legislativa do Estado do Pará.\nE) INCORRETA. O art. 4º atribui as despesas ao orçamento da Assembleia Legislativa, e não ao da Secretaria de Estado responsável pelo meio ambiente.",
+          "base_legal": {
+            "dispositivo": "Res. 01/2025, art. 4º",
+            "texto": "Art. 4º As despesas decorrentes desta Resolução correrão à conta do orçamento da Assembleia Legislativa do Estado do Pará."
+          }
+        },
+        {
+          "enunciado": "Segundo a redação do art. 5º da Resolução nº 01/2025, que criou o programa ALEPA Itinerante COP 30, assinale a alternativa correta quanto ao marco estabelecido para sua entrada em vigor.",
+          "alternativas": {
+            "A": "Na data de sua aprovação pela Assembleia Legislativa.",
+            "B": "Na data de sua publicação.",
+            "C": "Na data de sua promulgação pela Mesa Diretora.",
+            "D": "No primeiro dia subsequente ao de sua publicação.",
+            "E": "Após decorridos trinta dias de sua publicação."
+          },
+          "gabarito": "B",
+          "comentario": "A) INCORRETA. O art. 5º estabelece a publicação, e não a aprovação, como marco de entrada em vigor.\nB) CORRETA. O art. 5º determina expressamente a entrada em vigor na data da publicação da Resolução.\nC) INCORRETA. O marco expressamente indicado pelo art. 5º é a publicação, e não a promulgação.\nD) INCORRETA. O art. 5º determina a vigência na própria data da publicação, e não no dia subsequente.\nE) INCORRETA. O art. 5º estabelece a vigência na data da publicação, sem prever prazo de trinta dias.",
+          "base_legal": {
+            "dispositivo": "Res. 01/2025, art. 5º",
+            "texto": "Art. 5º Esta Resolução entra em vigor na data de sua publicação."
+          }
+        },
+        {
+          "enunciado": "Segundo a redação do art. 1º da Resolução nº 02/2025, assinale a alternativa que identifica corretamente a alteração normativa promovida em relação à Resolução nº 01/2025.",
+          "alternativas": {
+            "A": "Substituição da redação do caput do art. 1º da Resolução nº 01/2025.",
+            "B": "Acréscimo dos §§ 1º e 2º ao art. 2º da Resolução nº 01/2025.",
+            "C": "Acréscimo dos arts. 6º e 7º à Resolução nº 01/2025.",
+            "D": "Acréscimo dos §§ 1º e 2º ao art. 1º da Resolução nº 01/2025.",
+            "E": "Acréscimo de um parágrafo único ao art. 3º da Resolução nº 01/2025."
+          },
+          "gabarito": "D",
+          "comentario": "A) INCORRETA. O art. 1º da Resolução nº 02/2025 determina o acréscimo de parágrafos, e não a substituição da redação do caput do dispositivo original.\nB) INCORRETA. O dispositivo da Resolução nº 01/2025 que recebeu os dois parágrafos foi o art. 1º, conforme o art. 1º da Resolução nº 02/2025.\nC) INCORRETA. O art. 1º da Resolução nº 02/2025 determina o acréscimo de dois parágrafos, e não de novos artigos.\nD) CORRETA. O art. 1º da Resolução nº 02/2025 acrescenta expressamente os §§ 1º e 2º ao art. 1º da Resolução nº 01/2025.\nE) INCORRETA. O art. 1º da Resolução nº 02/2025 acrescenta dois parágrafos ao art. 1º, e não um parágrafo único ao art. 3º da norma alterada.",
+          "base_legal": {
+            "dispositivo": "Res. 02/2025, art. 1º, caput",
+            "texto": "Art. 1º Ficam acrescidos os §§ 1º e 2º no art. 1º da Resolução nº 01/25, que dispõe sobre a criação do programa “ALEPA Itinerante COP 30”, com a seguinte redação:"
+          }
+        },
+        {
+          "enunciado": "Segundo a redação da Resolução nº 02/2025, considerando as modalidades expressamente enumeradas no § 1º acrescentado ao art. 1º da Resolução nº 01/2025, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "A Sessão Extraordinária integra a enumeração expressa das modalidades previstas para efeito do programa.",
+            "B": "A Sessão Ordinária figura entre as modalidades expressamente previstas para efeito do programa.",
+            "C": "A Sessão Especial constitui uma das modalidades expressamente contempladas pelo dispositivo.",
+            "D": "A Audiência Pública Extraordinária integra a enumeração das modalidades previstas pelo dispositivo.",
+            "E": "A realização das modalidades expressamente enumeradas fica a critério da Mesa Diretora."
+          },
+          "gabarito": "A",
+          "comentario": "A) INCORRETA (gabarito). O § 1º acrescentado ao art. 1º da Resolução nº 01/2025 pela Resolução nº 02/2025 não inclui a Sessão Extraordinária em sua enumeração expressa. O dispositivo menciona a Audiência Pública Extraordinária.\nB) CORRETA (opção verdadeira). A Sessão Ordinária está expressamente enumerada no § 1º acrescentado pela Resolução nº 02/2025.\nC) CORRETA (opção verdadeira). A Sessão Especial está expressamente prevista no § 1º acrescentado pela Resolução nº 02/2025.\nD) CORRETA (opção verdadeira). A Audiência Pública Extraordinária integra a enumeração expressa do § 1º acrescentado pela Resolução nº 02/2025.\nE) CORRETA (opção verdadeira). O § 1º acrescentado pela Resolução nº 02/2025 estabelece que as modalidades enumeradas poderão ser realizadas a critério da Mesa Diretora.",
+          "base_legal": {
+            "dispositivo": "Res. 02/2025, art. 1º (art. 1º, § 1º, da Res. 01/2025)",
+            "texto": "Art. 1º Ficam acrescidos os §§ 1º e 2º no art. 1º da Resolução nº 01/25, que dispõe sobre a criação do programa “ALEPA Itinerante COP 30”, com a seguinte redação:\n§ 1º Para efeito do programa “ALEPA Itinerante COP 30” poderão ser realizadas Sessão Ordinária, Sessão Especial e Audiência Pública Extraordinária, a critério da Mesa Diretora."
+          }
+        },
+        {
+          "enunciado": "Segundo a redação do art. 2º da Resolução nº 02/2025, assinale a alternativa que distingue corretamente o marco de entrada em vigor da norma e a data estabelecida para o início da produção de seus efeitos.",
+          "alternativas": {
+            "A": "Entrada em vigor na data da publicação, com produção de efeitos a partir de 1º de setembro de 2025.",
+            "B": "Entrada em vigor em 15 de setembro de 2025, com produção de efeitos a partir da publicação.",
+            "C": "Entrada em vigor na data da publicação, com produção de efeitos a partir de 15 de setembro de 2025.",
+            "D": "Entrada em vigor na data da publicação, com produção de efeitos a partir de 23 de setembro de 2025.",
+            "E": "Entrada em vigor na data da publicação, com produção de efeitos a partir de 15 de outubro de 2025."
+          },
+          "gabarito": "C",
+          "comentario": "A) INCORRETA. O art. 2º estabelece 15 de setembro de 2025, e não 1º de setembro, como marco da produção de efeitos.\nB) INCORRETA. A alternativa inverte os marcos estabelecidos pelo art. 2º: a vigência ocorre na publicação, enquanto os efeitos são produzidos a partir de 15 de setembro de 2025.\nC) CORRETA. O art. 2º distingue expressamente a entrada em vigor na data da publicação e a produção de efeitos a partir de 15 de setembro de 2025.\nD) INCORRETA. O art. 2º estabelece 15 de setembro de 2025, e não 23 de setembro, como marco da produção de efeitos.\nE) INCORRETA. O art. 2º indica o mês de setembro, e não outubro, para o início da produção de efeitos.",
+          "base_legal": {
+            "dispositivo": "Res. 02/2025, art. 2º",
+            "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação, produzindo efeitos a partir do dia 15 de setembro de 2025."
+          }
+        },
+        {
+          "enunciado": "Considere que, no âmbito da edição de 2025 do programa ALEPA Itinerante COP 30, tenha surgido a necessidade de flexibilizar o horário de início de uma sessão. Segundo a redação da Resolução nº 02/2025, a quem compete decidir sobre essa flexibilização?",
+          "alternativas": {
+            "A": "À Mesa Diretora da Assembleia Legislativa.",
+            "B": "Ao Plenário da Assembleia Legislativa.",
+            "C": "Ao Primeiro-Secretário da Assembleia Legislativa.",
+            "D": "Ao Vice-Presidente do Poder Legislativo.",
+            "E": "Ao Presidente do Poder Legislativo."
+          },
+          "gabarito": "E",
+          "comentario": "A) INCORRETA. O § 2º acrescentado ao art. 1º da Resolução nº 01/2025 pela Resolução nº 02/2025 atribui essa decisão ao Presidente do Poder Legislativo, e não à Mesa Diretora.\nB) INCORRETA. O § 2º acrescentado pela Resolução nº 02/2025 atribui essa decisão ao Presidente do Poder Legislativo, e não ao Plenário.\nC) INCORRETA. O Primeiro-Secretário não é a autoridade indicada pelo § 2º acrescentado pela Resolução nº 02/2025 para decidir sobre a flexibilização do horário de início das Sessões.\nD) INCORRETA. O § 2º acrescentado pela Resolução nº 02/2025 indica o Presidente, e não o Vice-Presidente, do Poder Legislativo.\nE) CORRETA. O § 2º acrescentado pela Resolução nº 02/2025 determina que o início das Sessões terá horário flexibilizado a critério do Presidente do Poder Legislativo.",
+          "base_legal": {
+            "dispositivo": "Res. 02/2025, art. 1º (art. 1º, § 2º, da Res. 01/2025)",
+            "texto": "Art. 1º Ficam acrescidos os §§ 1º e 2º no art. 1º da Resolução nº 01/25, que dispõe sobre a criação do programa “ALEPA Itinerante COP 30”, com a seguinte redação:\n§ 2º O início das Sessões terá horário flexibilizado, a critério do Presidente do Poder Legislativo”."
+          }
+        }
+      ]
+    }
+  ]
+}

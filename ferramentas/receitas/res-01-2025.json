@@ -1,0 +1,73 @@
+{
+  "id": "res-01-2025",
+  "arquivo": "alepa-itinerante-cop30",
+  "titulo_pagina": "Programa ALEPA Itinerante COP 30 (Res. 01/2025 e Res. 02/2025)",
+  "fontes": [
+    "res-01-2025",
+    "res-02-2025"
+  ],
+  "ids": [
+    "res-02-2025"
+  ],
+  "registro": {
+    "res-01-2025": {
+      "observacao": "Edição COP 30 encerrada em 25/11/2025; art. 1º acrescido dos §§ 1º e 2º pela Res. 02/2025."
+    },
+    "res-02-2025": {
+      "observacao": "Acrescenta os §§ 1º e 2º ao art. 1º da Res. 01/2025, com efeitos a partir de 15/09/2025."
+    }
+  },
+  "notas": [
+    "**Alteração expressa**: a Res. 02/2025 acrescentou os §§ 1º e 2º ao art. 1º da Res. 01/2025, sem substituir seu caput. As duas normas são estudadas conjuntamente.",
+    "**Encerramento da edição COP 30**: a ALEPA noticiou oficialmente o encerramento do programa em Breves, em 25/11/2025. Isso não equivale à revogação formal das resoluções. A agenda de outras sessões itinerantes mencionada pela ALEPA em 2026 não comprova a prorrogação dessa edição especial.",
+    "**Vigência (10/12/2026)**: não foi localizada revogação expressa nas consultas ao Banco de Leis e nas buscas no portal institucional da ALEPA. A API não retornou dados nas consultas diretas; não se confirma vigência ou eficácia integral atual. As questões cobram a literalidade das normas do edital, no contexto da edição de 2025.",
+    "**Não confunda**: o programa ALEPA Itinerante COP 30, criado pela Res. 01/2025, visa ouvir a população em razão da conferência climática. O FORMA ALEPA/ELEPA ITINERANTE, instituído pela Res. 02/2021, é um programa de formação continuada e modernização do Legislativo, coordenado pela Escola do Legislativo.",
+    "**Fonte documental**: o Banco de Leis passou a disponibilizar o PDF correto da Res. 01/2025, com os parágrafos acrescidos pela Res. 02/2025. O texto original da Res. 01/2025 foi extraído do DOAL nº 2560, de 28 a 29/08/2025, p. 7, e o ato modificador consta do DOAL nº 2572, de 09 a 10/10/2025. Para validar as questões, mantenha os dois arquivos TXT separados."
+  ],
+  "partes": [
+    {
+      "titulo": "Criação, funcionamento e competências do programa (Res. 01/2025, arts. 1º a 5º; Res. 02/2025, arts. 1º e 2º)",
+      "artigos": "Res. 01/2025, arts. 1º a 5º; Res. 02/2025, arts. 1º e 2º",
+      "questoes": 10,
+      "norma": "Resolução nº 01/2025 e Resolução nº 02/2025",
+      "citacao": "a redação da norma indicada no enunciado (Resolução nº 01/2025 ou Resolução nº 02/2025)",
+      "fontes": [
+        {
+          "fonte": "res-01-2025",
+          "corte": "PALÁCIO CABANAGEM"
+        },
+        {
+          "fonte": "res-02-2025",
+          "corte": "PALÁCIO CABANAGEM"
+        }
+      ],
+      "palavras_resumo": 220,
+      "caso_pratico": true,
+      "observacoes": "Identifique em cada enunciado a resolução cobrada. Use formulações como “Segundo a redação da Resolução nº ...”, sem pressupor atividade atual do programa. Para os parágrafos acrescentados, identifique no campo dispositivo “Res. 02/2025, art. 1º (art. 1º, § 1º, da Res. 01/2025)” ou “Res. 02/2025, art. 1º (art. 1º, § 2º, da Res. 01/2025)”. As bases legais devem ser excertos literais CONTÍGUOS do arquivo pertinente; não una passagens separadas por linhas pontilhadas nem transcreva a compilação externa. Preserve pontuação, aspas, grafia e números dos TXT. Não cobre o conteúdo do art. 99, § 7º, da CE, apenas a remissão expressa quando pertinente; não cobre municípios efetivamente escolhidos, datas do evento não constantes dos artigos, notícias, vigência atual, Res. 02/2021 ou atos externos. A lista expressa do § 1º não inclui Sessão Extraordinária: não confunda com Audiência Pública Extraordinária, nem afirme proibição geral fora do programa. Distinga a competência da Mesa Diretora quanto às modalidades e às cidades-polo da competência do Presidente do Poder Legislativo quanto ao horário de início das Sessões. Não estenda a flexibilização expressamente prevista para Sessões às audiências públicas. No caso prático, pergunte exclusivamente a quem compete flexibilizar o horário de início de uma sessão no âmbito da edição de 2025, sem introduzir outras competências como premissas. O resumo pode distinguir as duas normas e deverá indicar que a Res. 02/2025 acrescentou os parágrafos. Não inclua nomes pessoais, conteúdo externo, alternativas sobrepostas, questões que revelem diretamente a resposta de outras ou pegadinhas repetidas.",
+      "distribuicao": [
+        "Res. 01/2025, art. 1º (objetivo, âmbito e contexto da criação): 1",
+        "Res. 01/2025, art. 2º, caput (autorização territorial e remissão constitucional): 1",
+        "Res. 01/2025, art. 2º, parágrafo único (cidades-polo e instrumento de definição): 1",
+        "Res. 01/2025, art. 3º (convênios e abrangência das despesas): 1",
+        "Res. 01/2025, art. 4º (orçamento responsável pelas despesas): 1",
+        "Res. 01/2025, art. 5º (entrada em vigor): 1",
+        "Res. 02/2025, art. 1º, caput (acréscimo dos parágrafos e identificação da norma alterada): 1",
+        "Res. 02/2025, art. 1º, § 1º transcrito (modalidades expressamente enumeradas e critério da Mesa Diretora): 1",
+        "Res. 02/2025, art. 2º (vigência e marco dos efeitos retroativos): 1",
+        "1 caso prático sobre a autoridade competente para flexibilizar o horário de início das Sessões (Res. 02/2025, art. 1º, § 2º transcrito): 1"
+      ],
+      "pontos": [
+        "Res. 01/2025, art. 1º: ouvir a POPULAÇÃO das DIVERSAS REGIÕES DO ESTADO DO PARÁ, em razão da 30ª Conferência das Nações Unidas sobre Mudanças Climáticas; BELÉM, NOVEMBRO DE 2025.",
+        "Res. 01/2025, art. 2º: autorização para se reunir em QUALQUER LOCALIDADE DO ESTADO, nos termos do art. 99, §7º, da Constituição Estadual.",
+        "Res. 01/2025, art. 2º, parágrafo único: cidades consideradas “polo” que deverão sediar as sessões consignadas em ATO DA MESA DIRETORA.",
+        "Res. 01/2025, art. 3º: PODERÁ firmar CONVÊNIOS com órgãos PÚBLICOS OU PRIVADOS, INCLUSIVE em relação às despesas necessárias à implementação do programa.",
+        "Res. 01/2025, art. 4º: despesas à conta do ORÇAMENTO DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PARÁ.",
+        "Res. 01/2025, art. 5º: vigência na PUBLICAÇÃO.",
+        "Res. 02/2025, art. 1º: ACRESCENTA os §§ 1º e 2º ao ART. 1º da Res. 01/25; não substitui o caput.",
+        "Res. 02/2025, art. 1º, § 1º transcrito: SESSÃO ORDINÁRIA, SESSÃO ESPECIAL e AUDIÊNCIA PÚBLICA EXTRAORDINÁRIA; PODERÃO ser realizadas, a critério da MESA DIRETORA.",
+        "Res. 02/2025, art. 1º, § 2º transcrito: horário de INÍCIO das SESSÕES FLEXIBILIZADO a critério do PRESIDENTE DO PODER LEGISLATIVO.",
+        "Res. 02/2025, art. 2º: vigência na PUBLICAÇÃO, efeitos a partir de 15 DE SETEMBRO DE 2025."
+      ]
+    }
+  ]
+}

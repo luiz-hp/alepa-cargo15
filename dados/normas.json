@@ -931,7 +931,8 @@
           "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei01_2025_51751.pdf"
         }
       ],
-      "material": null
+      "material": "dados/normas/alepa-itinerante-cop30.json",
+      "observacao": "Edição COP 30 encerrada em 25/11/2025; art. 1º acrescido dos §§ 1º e 2º pela Res. 02/2025."
     },
     {
       "id": "res-02-2025",
@@ -945,7 +946,8 @@
           "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei02_2025_34223.pdf"
         }
       ],
-      "material": null
+      "material": "dados/normas/alepa-itinerante-cop30.json",
+      "observacao": "Acrescenta os §§ 1º e 2º ao art. 1º da Res. 01/2025, com efeitos a partir de 15/09/2025."
     },
     {
       "id": "res-18-1989",
