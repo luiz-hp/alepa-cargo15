@@ -1,0 +1,86 @@
+{
+  "id": "dl-41-1997",
+  "arquivo": "gabinetes-seguridade",
+  "titulo_pagina": "Estrutura dos gabinetes e Seguridade Parlamentar (DL 41/1997 e DL 27/2014)",
+  "fontes": [
+    "dl-41-1997",
+    "dl-27-2014"
+  ],
+  "ids": [
+    "dl-27-2014"
+  ],
+  "registro": {
+    "dl-41-1997": {
+      "observacao": "Cargos de liderança transformados pelos arts. 36 a 38 do DL 11/2025; estudar a redação histórica."
+    }
+  },
+  "notas": [
+    "**DL 41/1997 — atualização:** os arts. 36 a 38 do DL 11/2025 transformaram Oficial de Gabinete de Liderança em Secretário de Liderança, Chefe de Gabinete de Liderança em Supervisor de Liderança e Assistente Técnico de Liderança em Assistente de Liderança. Os códigos e quantitativos atuais seguem o Anexo Único do ato de 2025.",
+    "**DL 27/2014:** o Anexo Único do DL 11/2025 inclui cargos da COSEPAR. Isso não comprova, por si só, a manutenção integral da estrutura e competências de 2014.",
+    "**Limites:** não foi confirmada revogação integral expressa dos dois decretos nas fontes consultadas; as questões cobram a redação dos atos do edital. O anexo referido no art. 6º do DL 27/2014 não integra o TXT disponível; não são cobrados seus quantitativos."
+  ],
+  "partes": [
+    {
+      "titulo": "Cargos de liderança (DL 41/1997, arts. 1º a 3º)",
+      "artigos": "Arts. 1º a 3º",
+      "questoes": 4,
+      "norma": "Decreto Legislativo nº 41/1997",
+      "citacao": "a redação do ato normativo indicado no enunciado",
+      "fontes": [
+        {
+          "fonte": "dl-41-1997",
+          "corte": "Deputado Luiz Otávio Campos"
+        }
+      ],
+      "caso_pratico": false,
+      "palavras_resumo": 100,
+      "observacoes": "Use somente a literalidade dos textos fornecidos. Não trate regras históricas como necessariamente atuais. Identifique a norma e, quando houver homônimos, a data em todos os enunciados e no campo dispositivo. Base legal: trecho literal contínuo, preservando grafia, números e pontuação; não una trechos descontínuos. Não cite nomes de signatários ou pessoas privadas, nem fatos externos. Evite alternativas sobrepostas, vazamento de respostas e repetição de pegadinhas. Cobrar apenas a criação original de 1997, sem afirmar que os cargos ainda têm esses nomes ou quantidades. Não introduzir os códigos atuais. Distribuir as três questões do art. 1º por aspectos distintos, sem revelar respostas entre elas.",
+      "distribuicao": [
+        "Art. 1º (cargos, códigos e quantitativos): 3",
+        "Arts. 2º e 3º (vigência e cláusula revogatória): 1"
+      ],
+      "pontos": [
+        "Oficial de Gabinete de Liderança: 04, DAS.201.1.",
+        "Assistente Técnico de Liderança: 02, DAS.202.3.",
+        "Chefe de Gabinete de Liderança: 04, DAS.201.3.",
+        "Vigência na publicação; revogação das disposições em contrário."
+      ]
+    },
+    {
+      "titulo": "Coordenação de Seguridade Parlamentar (DL 27/2014, arts. 1º a 8º)",
+      "artigos": "Arts. 1º a 8º",
+      "questoes": 10,
+      "norma": "Decreto Legislativo nº 27/2014",
+      "citacao": "a redação do ato normativo indicado no enunciado",
+      "fontes": [
+        {
+          "fonte": "dl-27-2014",
+          "corte": "PALÁCIO CABANAGEM"
+        }
+      ],
+      "caso_pratico": true,
+      "palavras_resumo": 250,
+      "observacoes": "Use somente a literalidade dos textos fornecidos. Não trate regras históricas como necessariamente atuais. Identifique a norma e, quando houver homônimos, a data em todos os enunciados e no campo dispositivo. Base legal: trecho literal contínuo, preservando grafia, números e pontuação; não una trechos descontínuos. Não cite nomes de signatários ou pessoas privadas, nem fatos externos. Evite alternativas sobrepostas, vazamento de respostas e repetição de pegadinhas. Preservar diferenças de nomenclatura dos arts. 3º e 5º. Não cobrar atribuições compartilhadas como exclusivas: ambas as unidades atuam com pagamentos e certidões; para o caso prático escolher tarefa expressamente diferenciada. Não cobrar anexo ausente nem corrigir por conta própria a redação defeituosa dos arts. 7º e 8º.",
+      "distribuicao": [
+        "Arts. 1º e 2º (subordinação e objeto): 2",
+        "Art. 3º (estrutura): 1",
+        "Art. 4º (competências da Coordenadoria): 1",
+        "Art. 5º, I (atribuições da Chefia de Divisão): 2",
+        "Art. 5º, II (atribuições da Seção de Pagamentos): 1",
+        "Arts. 6º e 7º (funções e orçamento): 1",
+        "Art. 8º (vigência e efeitos): 1",
+        "Caso prático sobre atribuição exclusiva identificável no art. 5º: 1"
+      ],
+      "pontos": [
+        "Subordinação à MESA DIRETORA.",
+        "Plano de Seguridade Social dos Parlamentares e benefícios oriundos do Instituto extinto pela LC 092/2014.",
+        "Estrutura: Coordenadoria, Divisão de Instrução, Análise e Cálculos de Aposentadorias e Pensões Parlamentares, Seção de Pagamentos de Aposentadorias e Pensões.",
+        "Coordenadoria: reunião MENSAL, apoio ao orçamento anual, relatórios à Mesa Diretora.",
+        "Divisão: contagem de tempo, justificação administrativa, estudos e cálculos, atos de concessão, revisões, habilitações tardias.",
+        "Seção: pagamentos, registros de pagamentos, averbação dos descontos em consignações, declarações de rendimentos.",
+        "Art. 6º: funções comissionadas constantes do anexo; art. 7º: dotações próprias do orçamento da ALEPA.",
+        "Art. 8º: publicação; efeitos em 1º/01/2015."
+      ]
+    }
+  ]
+}

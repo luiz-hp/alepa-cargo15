@@ -1,0 +1,62 @@
+{
+  "id": "res-01-1999",
+  "arquivo": "escola-creche-eventos",
+  "titulo_pagina": "Escola-Creche e participação de funcionários em eventos (Res. 01/1999 e Res. 18/1989)",
+  "fontes": [
+    "res-01-1999",
+    "res-18-1989"
+  ],
+  "ids": [
+    "res-18-1989"
+  ],
+  "registro": {
+    "res-01-1999": {
+      "observacao": "Denominação do Núcleo Educacional; vinculação direta à Chefia do Gabinete Civil pelo art. 22 do DL 11/2025."
+    }
+  },
+  "notas": [
+    "**Escola-Creche:** o art. 22 do DL 11/2025 vincula diretamente o Núcleo Educacional Eng. Waldemar Chaves à Chefia do Gabinete Civil. A Res. 01/1999 trata da denominação, não dessa vinculação.",
+    "**Res. 18/1989:** a Retificação nº 002/2026 corrigiu a referência original do edital a 18/2026. Os dois TXT de 1989 contêm o mesmo ato; o material usa apenas um deles.",
+    "**Atualização administrativa:** o art. 14 do DL 11/2025 transforma o Departamento de Gestão de Pessoas em Diretoria de Gestão de Pessoas, vinculada à Secretaria Administrativa. Não se presume identidade automática com a Diretoria de Pessoal mencionada em 1989.",
+    "**Vigência:** não confirmada revogação expressa dessas resoluções nas fontes consultadas. A Res. 18/1989, art. 3º, preserva as disposições da Res. 03/1987 no contexto de sua edição; o conteúdo e vigência atual desse ato não foram verificados."
+  ],
+  "partes": [
+    {
+      "titulo": "Denominação da Escola-Creche e participação em eventos (Res. 01/1999, arts. 1º a 3º; Res. 18/1989, arts. 1º a 4º)",
+      "artigos": "Res. 01/1999, arts. 1º a 3º; Res. 18/1989, arts. 1º a 4º",
+      "questoes": 8,
+      "norma": "Resolução nº 01/1999 e Resolução nº 18/1989",
+      "citacao": "a redação da Resolução nº 01/1999 e Resolução nº 18/1989",
+      "fontes": [
+        {
+          "fonte": "res-01-1999",
+          "corte": "PALÁCIO CABANAGEM"
+        },
+        {
+          "fonte": "res-18-1989",
+          "corte": "Sala de Reuniões da Mesa Diretora"
+        }
+      ],
+      "caso_pratico": true,
+      "palavras_resumo": 180,
+      "observacoes": "Use somente a literalidade dos textos fornecidos. Não trate regras históricas como necessariamente atuais. Identifique a norma e, quando houver homônimos, a data em todos os enunciados e no campo dispositivo. Base legal: trecho literal contínuo, preservando grafia, números e pontuação; não una trechos descontínuos. Não cite nomes de signatários ou pessoas privadas, nem fatos externos. Evite alternativas sobrepostas, vazamento de respostas e repetição de pegadinhas. Identificar qual resolução em cada enunciado; não cobrar conteúdo da Res. 03/87 nem legislação atual. O nome oficial do Núcleo Educacional pode ser reproduzido por integrar a denominação legal, sem nomes dos signatários. Caso prático sobre prazo de 15 dias; não antecipar o prazo em outra questão.",
+      "distribuicao": [
+        "Res. 01/1999, art. 1º (denominação): 1",
+        "Res. 01/1999, art. 1º, parágrafo único e arts. 2º a 3º (homenagem e vigência): 1",
+        "Res. 18/1989, art. 1º, caput (destinatário e requisitos do pedido): 1",
+        "Res. 18/1989, art. 1º, §§ 1º e 2º (comprovantes, protocolo e decisão): 2",
+        "Res. 18/1989, art. 2º (documentos no retorno): 1",
+        "Res. 18/1989, arts. 3º e 4º (remissão e vigência): 1",
+        "Caso prático sobre antecedência mínima do requerimento da Res. 18/1989: 1"
+      ],
+      "pontos": [
+        "Escola-Creche denominada Núcleo Educacional Eng° Waldemar Chaves; Mesa Diretora toma providências necessárias à homenagem.",
+        "Res. 18/1989: funcionário EFETIVO, requerimento POR ESCRITO à PRESIDÊNCIA, antecedência MÍNIMA de 15 dias.",
+        "Comprovantes necessários do evento e protocolo; distribuição pelos setores competentes; decisão superior da Presidência.",
+        "Retorno: Relatórios E/OU Certificado de participação à Diretoria de Pessoal.",
+        "Art. 3º: permanecem em vigor disposições da Res. 03/87 de 06.01.87, segundo texto de 1989.",
+        "Ambas: vigência na publicação e revogação de disposições em contrário."
+      ]
+    }
+  ]
+}

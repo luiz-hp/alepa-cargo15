@@ -1,0 +1,384 @@
+{
+  "id": "dl-41-1997",
+  "titulo": "Estrutura dos gabinetes e Seguridade Parlamentar (DL 41/1997 e DL 27/2014)",
+  "ementa": "CONFERE NOVA ESTRUTURA FUNCIONAL AOS GABINETES DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO PARÁ E DÁ OUTRAS PROVIDÊNCIAS.",
+  "fonte": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei41_1997_85369.pdf",
+  "alteracoes": [
+    "**DL 41/1997 — atualização:** os arts. 36 a 38 do DL 11/2025 transformaram Oficial de Gabinete de Liderança em Secretário de Liderança, Chefe de Gabinete de Liderança em Supervisor de Liderança e Assistente Técnico de Liderança em Assistente de Liderança. Os códigos e quantitativos atuais seguem o Anexo Único do ato de 2025.",
+    "**DL 27/2014:** o Anexo Único do DL 11/2025 inclui cargos da COSEPAR. Isso não comprova, por si só, a manutenção integral da estrutura e competências de 2014.",
+    "**Limites:** não foi confirmada revogação integral expressa dos dois decretos nas fontes consultadas; as questões cobram a redação dos atos do edital. O anexo referido no art. 6º do DL 27/2014 não integra o TXT disponível; não são cobrados seus quantitativos."
+  ],
+  "partes": [
+    {
+      "numero": 1,
+      "titulo": "Cargos de liderança (DL 41/1997, arts. 1º a 3º)",
+      "artigos": "Arts. 1º a 3º",
+      "resumo": [
+        {
+          "tipo": "texto",
+          "conteudo": "O Decreto Legislativo nº **41, de 23 de setembro de 1997**, criou originalmente **10 cargos** no quadro funcional da **Assembléia Legislativa do Estado do Pará**."
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Cargo",
+            "Código",
+            "Qtd."
+          ],
+          "linhas": [
+            [
+              "Oficial",
+              "**DAS.201.1**",
+              "**04**"
+            ],
+            [
+              "Assistente",
+              "**DAS.202.3**",
+              "**02**"
+            ],
+            [
+              "Chefe",
+              "**DAS.201.3**",
+              "**04**"
+            ]
+          ]
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "**Vigência:** data da publicação.",
+            "**Revogação:** disposições em contrário."
+          ]
+        },
+        {
+          "tipo": "atencao",
+          "conteudo": "**Pegadinhas:** o Assistente Técnico possui código intermediário **202**, enquanto os demais possuem **201**; somente o Assistente Técnico teve **02 cargos** criados; a vigência ocorre na **publicação**, não na promulgação."
+        }
+      ],
+      "questoes": [
+        {
+          "enunciado": "Considerando a criação original de cargos promovida pelo Decreto Legislativo nº 41, de 23 de setembro de 1997, assinale a alternativa INCORRETA, de acordo com a redação do ato normativo indicado no enunciado, observada a ordem de apresentação dos cargos no art. 1º.",
+          "alternativas": {
+            "A": "Foram criados quatro cargos com a primeira denominação apresentada no art. 1º.",
+            "B": "Os cargos foram criados no quadro funcional do Poder Executivo do Estado do Pará.",
+            "C": "Foram criados dois cargos com a segunda denominação apresentada no art. 1º.",
+            "D": "Foram criados quatro cargos com a terceira denominação apresentada no art. 1º.",
+            "E": "O quantitativo total de cargos criados pelo art. 1º correspondeu a dez cargos."
+          },
+          "gabarito": "B",
+          "comentario": "A) CORRETA (opção verdadeira). O art. 1º estabeleceu o quantitativo de quatro cargos para a primeira denominação apresentada.\nB) INCORRETA (gabarito). O art. 1º determinou a criação dos cargos no quadro funcional da Assembléia Legislativa do Estado do Pará, e não no quadro funcional do Poder Executivo.\nC) CORRETA (opção verdadeira). O art. 1º estabeleceu o quantitativo de dois cargos para a segunda denominação apresentada.\nD) CORRETA (opção verdadeira). O art. 1º estabeleceu o quantitativo de quatro cargos para a terceira denominação apresentada.\nE) CORRETA (opção verdadeira). A soma dos quantitativos estabelecidos pelo art. 1º resulta em dez cargos: 4 + 2 + 4.",
+          "base_legal": {
+            "dispositivo": "Decreto Legislativo nº 41, de 23 de setembro de 1997, art. 1º",
+            "texto": "Art. 1° - Ficam criados no quadro funcional da Assembléia Legislativa do Estado do Pará 04 (quatro) cargos de DAS.201.1, de Oficial de Gabinete de Liderança, 02 (dois) cargos de DAS.202.3, de Assistente Técnico de Liderança e 04 (quatro) cargos DAS.201.3, de Chefe de Gabinete de Liderança."
+          }
+        },
+        {
+          "enunciado": "Sobre os códigos atribuídos originalmente aos cargos criados pelo Decreto Legislativo nº 41, de 23 de setembro de 1997, assinale a alternativa INCORRETA, de acordo com a redação do ato normativo indicado no enunciado, observada a ordem de apresentação dos cargos no art. 1º.",
+          "alternativas": {
+            "A": "O código atribuído à primeira categoria de cargos foi DAS.201.1.",
+            "B": "O segmento numérico intermediário do código da segunda categoria foi 202.",
+            "C": "O segmento numérico final do código da terceira categoria foi 3.",
+            "D": "O segmento numérico final do código da segunda categoria foi 2.",
+            "E": "A primeira e a terceira categorias receberam códigos com o mesmo segmento numérico intermediário."
+          },
+          "gabarito": "D",
+          "comentario": "A) CORRETA (opção verdadeira). O primeiro código apresentado no art. 1º é DAS.201.1.\nB) CORRETA (opção verdadeira). O segundo código apresentado no art. 1º é DAS.202.3, cujo segmento numérico intermediário é 202.\nC) CORRETA (opção verdadeira). O terceiro código apresentado no art. 1º é DAS.201.3, cujo segmento numérico final é 3.\nD) INCORRETA (gabarito). Conforme o art. 1º, o segundo código é DAS.202.3, cujo segmento numérico final é 3, e não 2.\nE) CORRETA (opção verdadeira). Conforme o art. 1º, os códigos DAS.201.1 e DAS.201.3 apresentam o mesmo segmento numérico intermediário: 201.",
+          "base_legal": {
+            "dispositivo": "Decreto Legislativo nº 41, de 23 de setembro de 1997, art. 1º",
+            "texto": "Art. 1° - Ficam criados no quadro funcional da Assembléia Legislativa do Estado do Pará 04 (quatro) cargos de DAS.201.1, de Oficial de Gabinete de Liderança, 02 (dois) cargos de DAS.202.3, de Assistente Técnico de Liderança e 04 (quatro) cargos DAS.201.3, de Chefe de Gabinete de Liderança."
+          }
+        },
+        {
+          "enunciado": "De acordo com a redação do ato normativo indicado no enunciado, assinale a alternativa que reproduz corretamente as denominações dos cargos originalmente criados pelo Decreto Legislativo nº 41, de 23 de setembro de 1997.",
+          "alternativas": {
+            "A": "Oficial de Gabinete de Liderança, Assistente Técnico de Liderança e Chefe de Gabinete de Liderança.",
+            "B": "Oficial de Gabinete de Liderança, Assistente Administrativo de Liderança e Chefe de Gabinete de Liderança.",
+            "C": "Oficial Técnico de Liderança, Assistente Técnico de Liderança e Chefe de Gabinete de Liderança.",
+            "D": "Oficial de Gabinete de Liderança, Assistente Técnico de Liderança e Coordenador de Gabinete de Liderança.",
+            "E": "Oficial de Gabinete de Liderança, Assessor Técnico de Liderança e Chefe de Gabinete de Liderança."
+          },
+          "gabarito": "A",
+          "comentario": "A) CORRETA. As três denominações correspondem exatamente àquelas estabelecidas no art. 1º do Decreto Legislativo.\nB) INCORRETA. O art. 1º criou o cargo de Assistente Técnico de Liderança, e não de Assistente Administrativo de Liderança.\nC) INCORRETA. O art. 1º criou o cargo de Oficial de Gabinete de Liderança, e não de Oficial Técnico de Liderança.\nD) INCORRETA. O art. 1º criou o cargo de Chefe de Gabinete de Liderança, e não de Coordenador de Gabinete de Liderança.\nE) INCORRETA. O art. 1º emprega a denominação Assistente Técnico de Liderança, e não Assessor Técnico de Liderança.",
+          "base_legal": {
+            "dispositivo": "Decreto Legislativo nº 41, de 23 de setembro de 1997, art. 1º",
+            "texto": "Art. 1° - Ficam criados no quadro funcional da Assembléia Legislativa do Estado do Pará 04 (quatro) cargos de DAS.201.1, de Oficial de Gabinete de Liderança, 02 (dois) cargos de DAS.202.3, de Assistente Técnico de Liderança e 04 (quatro) cargos DAS.201.3, de Chefe de Gabinete de Liderança."
+          }
+        },
+        {
+          "enunciado": "Em relação às cláusulas de vigência e revogação do Decreto Legislativo nº 41, de 23 de setembro de 1997, assinale a alternativa correta, de acordo com a redação do ato normativo indicado no enunciado.",
+          "alternativas": {
+            "A": "O Decreto Legislativo entra em vigor na data de sua publicação, revogando-se indistintamente todas as disposições anteriores.",
+            "B": "O Decreto Legislativo entra em vigor na data de sua promulgação, revogando-se as disposições em contrário.",
+            "C": "O Decreto Legislativo entra em vigor trinta dias após sua publicação, revogando-se as disposições em contrário.",
+            "D": "O Decreto Legislativo entra em vigor na data de sua publicação, mantendo-se as disposições em contrário.",
+            "E": "O Decreto Legislativo entra em vigor na data de sua publicação, revogando-se as disposições em contrário."
+          },
+          "gabarito": "E",
+          "comentario": "A) INCORRETA. Embora o marco de vigência corresponda ao art. 2º, o art. 3º determina a revogação das disposições em contrário, e não a revogação indistinta de todas as disposições anteriores.\nB) INCORRETA. O art. 2º estabelece a publicação, e não a promulgação, como marco de entrada em vigor.\nC) INCORRETA. O art. 2º determina a entrada em vigor na data da publicação, sem estabelecer prazo de trinta dias.\nD) INCORRETA. O art. 3º determina a revogação das disposições em contrário, e não sua manutenção.\nE) CORRETA. O art. 2º estabelece a entrada em vigor na data da publicação, enquanto o art. 3º determina a revogação das disposições em contrário.",
+          "base_legal": {
+            "dispositivo": "Decreto Legislativo nº 41, de 23 de setembro de 1997, arts. 2º e 3º",
+            "texto": "Art. 2° - Este Decreto Legislativo entra em vigor na data de sua publicação.\nArt. 3° - Revogam-se as disposições em contrário."
+          }
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "titulo": "Coordenação de Seguridade Parlamentar (DL 27/2014, arts. 1º a 8º)",
+      "artigos": "Arts. 1º a 8º",
+      "resumo": [
+        {
+          "tipo": "texto",
+          "conteudo": "O **Decreto Legislativo nº 27, de 18 de dezembro de 2014**, criou a Coordenação de Seguridade Parlamentar na estrutura administrativa da ALEPA, subordinada à **Mesa Diretora**."
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Executar as atribuições referentes ao **Plano de Seguridade Social dos Parlamentares**.",
+            "Conceder e manter os benefícios oriundos do Instituto de Previdência da ALEPA, extinto pela **LC nº 092/2014**."
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "**Estrutura administrativa (art. 3º):** Coordenadoria de Seguridade Parlamentar; Divisão de Instrução, Análise e Cálculos de Aposentadorias e Pensões Parlamentares; Seção de Pagamentos de Aposentadorias e Pensões."
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Unidade",
+            "Atribuições"
+          ],
+          "linhas": [
+            [
+              "Coord.",
+              "Coordenação da equipe, planejamento e controle"
+            ],
+            [
+              "Coord.",
+              "Reuniões **mensais**, apoio ao orçamento anual e relatórios à Mesa Diretora"
+            ],
+            [
+              "Divisão",
+              "Contagem de tempo, cadastros, análise de concessões e justificação administrativa"
+            ],
+            [
+              "Divisão",
+              "Estudos, cálculos, atos de concessão e manutenção"
+            ],
+            [
+              "Divisão",
+              "Processos revisionais e habilitações tardias"
+            ],
+            [
+              "Seção",
+              "Pagamentos e controle dos respectivos registros"
+            ],
+            [
+              "Seção",
+              "Averbação de descontos em consignações e declarações de rendimentos"
+            ]
+          ]
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "A Divisão e a Seção possuem atribuições relacionadas a **pagamentos e certidões**. Essas atividades não devem ser consideradas exclusivas de uma delas."
+        },
+        {
+          "tipo": "tabela",
+          "colunas": [
+            "Tema",
+            "Previsão"
+          ],
+          "linhas": [
+            [
+              "Funções",
+              "**Comissionadas**, constantes do anexo único"
+            ],
+            [
+              "Despesas",
+              "Dotações próprias do orçamento da ALEPA"
+            ],
+            [
+              "Vigência",
+              "Data da **publicação**"
+            ],
+            [
+              "Efeitos",
+              "**1º de janeiro de 2015**"
+            ]
+          ]
+        },
+        {
+          "tipo": "atencao",
+          "conteudo": "**Pegadinhas:** (1) Reuniões mensais, não trimestrais. (2) A denominação da Divisão no art. 3º não contém a palavra Processual, presente no art. 5º, inciso I. (3) Não confunda publicação, marco da vigência, com início dos efeitos em 1º de janeiro de 2015."
+        },
+        {
+          "tipo": "texto",
+          "conteudo": "Material baseado na **redação do ato de 2014**, sem afirmação sobre sua vigência atual. O anexo único não foi fornecido. Preservada a redação original dos arts. 7º e 8º."
+        }
+      ],
+      "questoes": [
+        {
+          "enunciado": "Considerando o Decreto Legislativo nº 27, de 18 de dezembro de 2014, e de acordo com a redação do ato normativo indicado no enunciado, a Coordenação de Seguridade Parlamentar foi criada na estrutura administrativa da Assembleia Legislativa do Estado do Pará, subordinada:",
+          "alternativas": {
+            "A": "À Presidência da Assembleia Legislativa do Estado do Pará.",
+            "B": "À Diretoria Administrativa da Assembleia Legislativa do Estado do Pará.",
+            "C": "À Mesa Diretora da Assembleia Legislativa do Estado do Pará.",
+            "D": "À Diretoria Financeira da Assembleia Legislativa do Estado do Pará.",
+            "E": "À Secretaria Legislativa da Assembleia Legislativa do Estado do Pará."
+          },
+          "gabarito": "C",
+          "comentario": "A) INCORRETA. O art. 1º estabelece subordinação à Mesa Diretora, e não à Presidência.\nB) INCORRETA. O órgão de subordinação expressamente indicado no art. 1º é a Mesa Diretora, e não a Diretoria Administrativa.\nC) CORRETA. O art. 1º estabelece expressamente a subordinação à Mesa Diretora da Assembleia Legislativa do Estado do Pará.\nD) INCORRETA. A Diretoria Financeira não é o órgão de subordinação indicado no art. 1º, que estabelece a vinculação à Mesa Diretora.\nE) INCORRETA. O art. 1º estabelece subordinação à Mesa Diretora, e não à Secretaria Legislativa.",
+          "base_legal": {
+            "dispositivo": "Decreto Legislativo nº 27, de 18 de dezembro de 2014, art. 1º",
+            "texto": "Art. 1º Fica criada, na estrutura administrativa da Assembleia Legislativa do Estado do Pará, a Coordenação de Seguridade Parlamentar subordinada a Mesa Diretora da Assembleia Legislativa do Estado do Pará."
+          }
+        },
+        {
+          "enunciado": "Nos termos do Decreto Legislativo nº 27, de 18 de dezembro de 2014, e de acordo com a redação do ato normativo indicado no enunciado, assinale a alternativa que apresenta corretamente o objeto das competências da Coordenação de Seguridade Parlamentar.",
+          "alternativas": {
+            "A": "Executar as atribuições do Plano de Seguridade Social dos Parlamentares, limitando sua atuação aos benefícios desse Plano.",
+            "B": "Conceder e manter os benefícios oriundos do extinto Instituto de Previdência, sem executar as atribuições do Plano de Seguridade Social dos Parlamentares.",
+            "C": "Executar as atribuições do Plano de Seguridade Social dos Parlamentares e atuar somente na manutenção dos benefícios oriundos do extinto Instituto.",
+            "D": "Executar as atribuições do Plano de Seguridade Social dos Parlamentares e atuar somente na concessão dos benefícios oriundos do extinto Instituto.",
+            "E": "Executar as atribuições do Plano de Seguridade Social dos Parlamentares e conceder e manter os benefícios oriundos do extinto Instituto."
+          },
+          "gabarito": "E",
+          "comentario": "A) INCORRETA. O art. 2º também contempla a concessão e manutenção dos benefícios oriundos do extinto Instituto de Previdência.\nB) INCORRETA. O art. 2º inclui expressamente a execução das atribuições referentes ao Plano de Seguridade Social dos Parlamentares.\nC) INCORRETA. O art. 2º contempla também a concessão dos benefícios oriundos do extinto Instituto, não restringindo a atuação à manutenção.\nD) INCORRETA. O art. 2º contempla também a manutenção dos benefícios oriundos do extinto Instituto, não restringindo a atuação à concessão.\nE) CORRETA. O art. 2º contempla tanto a execução das atribuições do Plano quanto a concessão e manutenção dos benefícios oriundos do Instituto de Previdência, extinto pela Lei Complementar nº 092, de 14 de janeiro de 2014.",
+          "base_legal": {
+            "dispositivo": "Decreto Legislativo nº 27, de 18 de dezembro de 2014, art. 2º",
+            "texto": "Art. 2º A Coordenação de Seguridade Parlamentar compete executar as atribuições referentes ao Plano de Seguridade Social dos Parlamentares, bem como a concessão e manutenção dos benefícios oriundos do Instituto de Previdência da Assembleia Legislativa do Estado do Pará, extinto pela Lei Complementar nº 092, de 14 de janeiro de 2014."
+          }
+        },
+        {
+          "enunciado": "O Decreto Legislativo nº 27, de 18 de dezembro de 2014, estabelece a estrutura da Coordenação de Seguridade Parlamentar. De acordo com a redação do ato normativo indicado no enunciado, assinale a alternativa que reproduz corretamente as denominações das unidades previstas no art. 3º.",
+          "alternativas": {
+            "A": "Coordenadoria de Seguridade Parlamentar; Divisão de Instrução, Análise e Cálculos de Aposentadorias e Pensões Parlamentares; Divisão de Pagamentos de Aposentadorias e Pensões.",
+            "B": "Coordenadoria de Seguridade Parlamentar; Divisão de Instrução, Análise e Cálculos de Aposentadorias e Pensões Parlamentares; Seção de Pagamentos de Aposentadorias e Pensões.",
+            "C": "Coordenadoria de Seguridade Parlamentar; Seção de Instrução, Análise e Cálculos de Aposentadorias e Pensões Parlamentares; Seção de Pagamentos de Aposentadorias e Pensões.",
+            "D": "Diretoria de Seguridade Parlamentar; Divisão de Instrução, Análise e Cálculos de Aposentadorias e Pensões Parlamentares; Seção de Pagamentos de Aposentadorias e Pensões.",
+            "E": "Coordenadoria de Seguridade Parlamentar; Divisão de Instrução Processual, Análise e Cálculos de Aposentadorias e Pensões Parlamentares; Seção de Pagamentos de Aposentadorias e Pensões."
+          },
+          "gabarito": "B",
+          "comentario": "A) INCORRETA. O art. 3º, inciso III, prevê uma Seção de Pagamentos, e não uma Divisão de Pagamentos.\nB) CORRETA. A alternativa reproduz as três unidades previstas nos incisos I, II e III do art. 3º, respeitando suas denominações.\nC) INCORRETA. O art. 3º, inciso II, estabelece uma Divisão de Instrução, Análise e Cálculos, e não uma Seção.\nD) INCORRETA. O art. 3º, inciso I, prevê uma Coordenadoria de Seguridade Parlamentar, e não uma Diretoria.\nE) INCORRETA. A denominação da Divisão prevista no art. 3º, inciso II, não contém a palavra Processual.",
+          "base_legal": {
+            "dispositivo": "Decreto Legislativo nº 27, de 18 de dezembro de 2014, art. 3º, caput e incisos I a III",
+            "texto": "Art. 3º A Coordenação de Seguridade Parlamentar terá a seguinte estrutura:\nI – Coordenadoria de Seguridade Parlamentar;\nII – Divisão de Instrução, Análise e Cálculos de Aposentadorias e Pensões Parlamentares;\nIII – Seção de Pagamentos de Aposentadorias e Pensões."
+          }
+        },
+        {
+          "enunciado": "Acerca das competências da Coordenadoria previstas no Decreto Legislativo nº 27, de 18 de dezembro de 2014, assinale a alternativa INCORRETA, de acordo com a redação do ato normativo indicado no enunciado.",
+          "alternativas": {
+            "A": "Realizar reunião trimestral com a equipe para acompanhamento das tarefas.",
+            "B": "Coordenar a equipe e as atividades relacionadas ao Plano de Seguridade dos Parlamentares.",
+            "C": "Acompanhar os recebimentos e pagamentos, garantindo a realização das atividades e operações.",
+            "D": "Ajudar na elaboração do orçamento anual, fornecendo as informações necessárias.",
+            "E": "Informar sobre os acontecimentos da Coordenação mediante relatórios destinados à Mesa Diretora."
+          },
+          "gabarito": "A",
+          "comentario": "A) INCORRETA (gabarito). O art. 4º estabelece a realização de reunião mensal com a equipe para acompanhamento das tarefas, e não trimestral.\nB) CORRETA (opção verdadeira). A coordenação da equipe e das atividades integra as competências previstas no art. 4º.\nC) CORRETA (opção verdadeira). O art. 4º estabelece o acompanhamento dos recebimentos e pagamentos e a garantia da realização das atividades e operações.\nD) CORRETA (opção verdadeira). O auxílio à elaboração do orçamento anual, mediante fornecimento de informações, está previsto no art. 4º.\nE) CORRETA (opção verdadeira). O art. 4º prevê a prestação de informações à Mesa Diretora, mediante relatórios sobre os acontecimentos da Coordenação.",
+          "base_legal": {
+            "dispositivo": "Decreto Legislativo nº 27, de 18 de dezembro de 2014, art. 4º",
+            "texto": "Art. 4º Compete à Coordenadoria: coordenar a equipe e as atividades, o controle, a análise e o planejamento do fluxo de atividade e os processos do Plano de Seguridade dos Parlamentares, garantir a realização de todas as atividades e operações, acompanhando os recebimentos e pagamentos, realizar reunião mensal com a equipe para acompanhamento das tarefas; ajudar na elaboração do orçamento anual, fornecendo as informações necessárias e, finalmente, informar sobre os acontecimentos da Coordenação do Plano de Seguridade dos Parlamentares, através de relatórios para a Mesa Diretora da Assembleia Legislativa do Estado do Pará."
+          }
+        },
+        {
+          "enunciado": "O Decreto Legislativo nº 27, de 18 de dezembro de 2014, dispõe sobre as atribuições da Chefia de Divisão de Instrução Processual, Análise e Cálculos, de Aposentadorias e Pensões Parlamentares. De acordo com a redação do ato normativo indicado no enunciado, assinale a alternativa INCORRETA.",
+          "alternativas": {
+            "A": "Instruir processos de contagem de tempo de atividade parlamentar.",
+            "B": "Manter atualizados os cadastros de parlamentares.",
+            "C": "Analisar os processos de concessão de aposentadorias e pensões.",
+            "D": "Opinar sobre a celebração de convênios para seguridade parlamentar exclusivamente com entidades federais e estaduais.",
+            "E": "Promover estudos, análises e cálculos, sugerindo medidas destinadas à preservação do equilíbrio financeiro do Plano."
+          },
+          "gabarito": "D",
+          "comentario": "A) CORRETA (opção verdadeira). A instrução de processos de contagem de tempo de atividade parlamentar está prevista no art. 5º, inciso I.\nB) CORRETA (opção verdadeira). A manutenção de cadastros atualizados de parlamentares integra as atribuições estabelecidas no art. 5º, inciso I.\nC) CORRETA (opção verdadeira). A análise dos processos de concessão de aposentadorias e pensões está expressamente prevista no art. 5º, inciso I.\nD) INCORRETA (gabarito). O art. 5º, inciso I, inclui entidades federais, estaduais e municipais. A alternativa restringe indevidamente o alcance da atribuição.\nE) CORRETA (opção verdadeira). O art. 5º, inciso I, prevê a promoção de estudos, análises e cálculos, sugerindo a aplicação de medidas que preservem o equilíbrio financeiro do Plano de Seguridade Social dos Parlamentares.",
+          "base_legal": {
+            "dispositivo": "Decreto Legislativo nº 27, de 18 de dezembro de 2014, art. 5º, caput e inciso I",
+            "texto": "Art. 5º Compete às Chefias da Seguridade Parlamentar:\nI – à Chefia de Divisão de Instrução Processual, Análise e Cálculos, de Aposentadorias e Pensões Parlamentares: instruir processos de contagem de tempo de atividade parlamentar, manter cadastros atualizados de parlamentares, analisar os processos de concessão de aposentadorias e pensões, instruir processos de justificação administrativa, promover estudos, análises e cálculos, sugerindo a aplicação de medidas que preservem o equilíbrio financeiro do Plano de Seguridade Social dos Parlamentares; opinar sobre a celebração de convênios com entidades federais, estaduais e municipais, para seguridade parlamentar, elaborar atos de concessão e manutenção de aposentadorias e pensões parlamentares, incluir e manter no sistema de pagamento as referidas concessões, instruir processos revisionais, manter registros atualizados dos aposentados e dos pensionistas dependentes de ex-deputado, instruir processos revisionais necessários e habilitações tardias, elaborar certidões e declarações pertinentes, opinar sobre outros processos de sua competência."
+          }
+        },
+        {
+          "enunciado": "Considerando as atribuições da Chefia de Divisão de Instrução Processual, Análise e Cálculos, de Aposentadorias e Pensões Parlamentares, estabelecidas pelo Decreto Legislativo nº 27, de 18 de dezembro de 2014, assinale a alternativa INCORRETA, de acordo com a redação do ato normativo indicado no enunciado.",
+          "alternativas": {
+            "A": "Incluir e manter no sistema de pagamento as concessões de aposentadorias e pensões parlamentares.",
+            "B": "Elaborar os atos de concessão de aposentadorias e pensões parlamentares, excluída de suas atribuições a elaboração dos atos de manutenção.",
+            "C": "Manter registros atualizados dos aposentados e dos pensionistas dependentes de ex-deputado.",
+            "D": "Instruir processos revisionais referentes às matérias de sua competência.",
+            "E": "Elaborar certidões e declarações pertinentes às suas atribuições."
+          },
+          "gabarito": "B",
+          "comentario": "A) CORRETA (opção verdadeira). A inclusão e manutenção das concessões no sistema de pagamento estão expressamente previstas no art. 5º, inciso I.\nB) INCORRETA (gabarito). O art. 5º, inciso I, atribui à Chefia de Divisão a elaboração tanto dos atos de concessão quanto dos atos de manutenção de aposentadorias e pensões parlamentares.\nC) CORRETA (opção verdadeira). A manutenção desses registros integra as atribuições previstas no art. 5º, inciso I.\nD) CORRETA (opção verdadeira). A instrução de processos revisionais está expressamente prevista no art. 5º, inciso I.\nE) CORRETA (opção verdadeira). O art. 5º, inciso I, estabelece a elaboração de certidões e declarações pertinentes.",
+          "base_legal": {
+            "dispositivo": "Decreto Legislativo nº 27, de 18 de dezembro de 2014, art. 5º, caput e inciso I",
+            "texto": "Art. 5º Compete às Chefias da Seguridade Parlamentar:\nI – à Chefia de Divisão de Instrução Processual, Análise e Cálculos, de Aposentadorias e Pensões Parlamentares: instruir processos de contagem de tempo de atividade parlamentar, manter cadastros atualizados de parlamentares, analisar os processos de concessão de aposentadorias e pensões, instruir processos de justificação administrativa, promover estudos, análises e cálculos, sugerindo a aplicação de medidas que preservem o equilíbrio financeiro do Plano de Seguridade Social dos Parlamentares; opinar sobre a celebração de convênios com entidades federais, estaduais e municipais, para seguridade parlamentar, elaborar atos de concessão e manutenção de aposentadorias e pensões parlamentares, incluir e manter no sistema de pagamento as referidas concessões, instruir processos revisionais, manter registros atualizados dos aposentados e dos pensionistas dependentes de ex-deputado, instruir processos revisionais necessários e habilitações tardias, elaborar certidões e declarações pertinentes, opinar sobre outros processos de sua competência."
+          }
+        },
+        {
+          "enunciado": "Acerca das atribuições da Seção de Pagamentos de Aposentadorias e Pensões estabelecidas pelo Decreto Legislativo nº 27, de 18 de dezembro de 2014, assinale a alternativa INCORRETA, de acordo com a redação do ato normativo indicado no enunciado.",
+          "alternativas": {
+            "A": "Organizar e manter atualizado o controle dos registros relativos aos pagamentos dos parlamentares aposentados vinculados ao Plano de Seguridade Parlamentar.",
+            "B": "Proceder à averbação dos descontos em consignações.",
+            "C": "Preparar certidões e declarações de rendimentos.",
+            "D": "Acompanhar e atualizar os pagamentos dos aposentados e pensionistas na forma da legislação.",
+            "E": "Preparar, promover e controlar os pagamentos dos benefícios, em substituição às atribuições anteriormente conferidas à Seção."
+          },
+          "gabarito": "E",
+          "comentario": "A) CORRETA (opção verdadeira). A organização e atualização do controle dos registros relativos aos pagamentos estão previstas no art. 5º, inciso II.\nB) CORRETA (opção verdadeira). A averbação dos descontos em consignações constitui atribuição expressamente prevista no art. 5º, inciso II.\nC) CORRETA (opção verdadeira). A preparação de certidões e declarações de rendimentos está expressamente prevista no art. 5º, inciso II.\nD) CORRETA (opção verdadeira). O acompanhamento e a atualização dos pagamentos dos aposentados e pensionistas estão previstos no art. 5º, inciso II.\nE) INCORRETA (gabarito). O art. 5º, inciso II, estabelece as competências da Seção sem prejuízo de atribuições anteriores, e não em substituição a elas.",
+          "base_legal": {
+            "dispositivo": "Decreto Legislativo nº 27, de 18 de dezembro de 2014, art. 5º, especialmente o inciso II",
+            "texto": "Art. 5º Compete às Chefias da Seguridade Parlamentar:\nI – à Chefia de Divisão de Instrução Processual, Análise e Cálculos, de Aposentadorias e Pensões Parlamentares: instruir processos de contagem de tempo de atividade parlamentar, manter cadastros atualizados de parlamentares, analisar os processos de concessão de aposentadorias e pensões, instruir processos de justificação administrativa, promover estudos, análises e cálculos, sugerindo a aplicação de medidas que preservem o equilíbrio financeiro do Plano de Seguridade Social dos Parlamentares; opinar sobre a celebração de convênios com entidades federais, estaduais e municipais, para seguridade parlamentar, elaborar atos de concessão e manutenção de aposentadorias e pensões parlamentares, incluir e manter no sistema de pagamento as referidas concessões, instruir processos revisionais, manter registros atualizados dos aposentados e dos pensionistas dependentes de ex-deputado, instruir processos revisionais necessários e habilitações tardias, elaborar certidões e declarações pertinentes, opinar sobre outros processos de sua competência.\nII – à Seção de Pagamentos de Aposentadorias e Pensões, sem prejuízo de atribuições anteriores compete: preparar, promover e controlar os pagamentos dos benefícios oriundos do Instituto de Previdência da Assembleia Legislativa do Estado do Pará, nos termos da Lei Complementar nº 092, de 14 de janeiro de 2014, bem como os relativos ao Plano de Seguridade Social dos Parlamentares; organizar e manter atualizado o controle dos registros relativos aos pagamentos dos parlamentares aposentados e dos pensionistas dependentes de ex-deputados falecidos, vinculados ao Plano de Seguridade Parlamentar; promover os respectivos pagamentos; proceder à averbação dos descontos em consignações; preparar certidões e declarações de rendimentos; acompanhar e atualizar os pagamentos dos aposentados e pensionistas na forma da legislação; executar outros serviços pertinentes aos assuntos de sua competência."
+          }
+        },
+        {
+          "enunciado": "Em relação às funções criadas e às dotações orçamentárias mencionadas nos arts. 6º e 7º do Decreto Legislativo nº 27, de 18 de dezembro de 2014, assinale a alternativa correta, de acordo com a redação do ato normativo indicado no enunciado.",
+          "alternativas": {
+            "A": "Foram criados cargos de provimento efetivo constantes do anexo único, sendo mencionadas dotações próprias do orçamento da Assembleia Legislativa.",
+            "B": "Foram criadas funções comissionadas constantes do anexo único, sendo mencionadas dotações próprias do orçamento do Poder Executivo estadual.",
+            "C": "Foram criadas funções comissionadas constantes do anexo único, sendo mencionadas dotações próprias do orçamento da Assembleia Legislativa.",
+            "D": "Foram criadas funções comissionadas constantes do anexo único, sendo mencionadas dotações próprias do orçamento do Instituto de Previdência da Assembleia Legislativa.",
+            "E": "Foram criados cargos em comissão constantes do anexo único, sendo mencionadas dotações próprias do orçamento da Assembleia Legislativa."
+          },
+          "gabarito": "C",
+          "comentario": "A) INCORRETA. O art. 6º prevê a criação de funções comissionadas, e não de cargos de provimento efetivo.\nB) INCORRETA. O art. 7º menciona dotações próprias do orçamento da Assembleia Legislativa do Estado do Pará, e não do Poder Executivo estadual.\nC) CORRETA. A alternativa identifica corretamente as funções comissionadas constantes do anexo único, mencionadas no art. 6º, e as dotações orçamentárias indicadas no art. 7º.\nD) INCORRETA. O orçamento mencionado no art. 7º é o da Assembleia Legislativa do Estado do Pará, e não o do Instituto de Previdência.\nE) INCORRETA. O art. 6º determina expressamente a criação de funções comissionadas, não empregando a denominação cargos em comissão.",
+          "base_legal": {
+            "dispositivo": "Decreto Legislativo nº 27, de 18 de dezembro de 2014, arts. 6º e 7º",
+            "texto": "Art. 6º Ficam criadas, na estrutura administrativa da Assembleia Legislativa do Estado do Pará, as funções comissionadas constantes do anexo único deste Decreto Legislativo.\nArt. 7º As despesas decorrentes da aplicação deste Decreto Legislativo do Estado do Pará à conta das dotações próprias do orçamento da Assembleia Legislativa do Estado do Pará."
+          }
+        },
+        {
+          "enunciado": "O Decreto Legislativo nº 27, de 18 de dezembro de 2014, estabelece marcos temporais para sua entrada em vigor e para seus efeitos. De acordo com a redação do ato normativo indicado no enunciado, assinale a alternativa que apresenta os marcos expressamente fixados pelo art. 8º.",
+          "alternativas": {
+            "A": "Entrada em vigor na data da publicação, com efeitos a partir de 1º de fevereiro de 2015.",
+            "B": "Entrada em vigor em 1º de janeiro de 2015, com efeitos a partir dessa mesma data.",
+            "C": "Entrada em vigor na data da publicação, com efeitos a partir de 1º de janeiro de 2016.",
+            "D": "Entrada em vigor na data da publicação, com efeitos a partir de 1º de janeiro de 2015.",
+            "E": "Entrada em vigor em 1º de janeiro de 2015, com efeitos a partir da data da publicação."
+          },
+          "gabarito": "D",
+          "comentario": "A) INCORRETA. O art. 8º indica 1º de janeiro de 2015 como início dos efeitos, e não 1º de fevereiro de 2015.\nB) INCORRETA. O marco de entrada em vigor expressamente estabelecido no art. 8º é a data da publicação, e não uma data determinada do calendário.\nC) INCORRETA. O ano indicado no art. 8º para o início dos efeitos é 2015, e não 2016.\nD) CORRETA. O art. 8º estabelece a entrada em vigor na data da publicação e os efeitos a partir de 1º de janeiro de 2015.\nE) INCORRETA. A alternativa inverte os marcos expressamente estabelecidos no art. 8º para a vigência e os efeitos.",
+          "base_legal": {
+            "dispositivo": "Decreto Legislativo nº 27, de 18 de dezembro de 2014, art. 8º",
+            "texto": "Art. 8º Esta Decreto Legislativo entra em vigor na data de sua publicação, e seus efeitos a partir de 1º de janeiro de 2015."
+          }
+        },
+        {
+          "enunciado": "Na organização administrativa disciplinada pelo Decreto Legislativo nº 27, de 18 de dezembro de 2014, foi recebido um requerimento de habilitação tardia relacionado a uma pensão parlamentar. Um servidor deverá identificar a unidade expressamente incumbida da instrução dessa espécie de processo. De acordo com a redação do ato normativo indicado no enunciado, assinale a alternativa correta.",
+          "alternativas": {
+            "A": "A instrução do processo compete à Chefia de Divisão de Instrução Processual, Análise e Cálculos, de Aposentadorias e Pensões Parlamentares.",
+            "B": "A instrução do processo compete à Seção de Pagamentos de Aposentadorias e Pensões.",
+            "C": "A instrução do processo compete diretamente à Mesa Diretora da Assembleia Legislativa do Estado do Pará.",
+            "D": "A instrução do processo constitui atribuição especificamente conferida à Coordenadoria de Seguridade Parlamentar pelo art. 4º.",
+            "E": "A atuação da Chefia de Divisão limita-se à emissão de opinião sobre a habilitação tardia, sem compreender a instrução do processo."
+          },
+          "gabarito": "A",
+          "comentario": "A) CORRETA. O art. 5º, inciso I, atribui expressamente à Chefia de Divisão a instrução de processos revisionais necessários e habilitações tardias.\nB) INCORRETA. A instrução de habilitações tardias está expressamente atribuída à Chefia de Divisão pelo art. 5º, inciso I, e não figura entre as atribuições enumeradas para a Seção no inciso II.\nC) INCORRETA. O art. 5º, inciso I, identifica a Chefia de Divisão como unidade incumbida da instrução dessa espécie de processo, não atribuindo essa tarefa diretamente à Mesa Diretora.\nD) INCORRETA. O art. 4º não prevê especificamente a instrução de habilitações tardias entre as competências da Coordenadoria. Essa atribuição consta do art. 5º, inciso I.\nE) INCORRETA. O art. 5º, inciso I, prevê expressamente a instrução de habilitações tardias, não restringindo a atuação da Chefia de Divisão à emissão de opinião.",
+          "base_legal": {
+            "dispositivo": "Decreto Legislativo nº 27, de 18 de dezembro de 2014, arts. 4º e 5º, especialmente o art. 5º, inciso I",
+            "texto": "Art. 4º Compete à Coordenadoria: coordenar a equipe e as atividades, o controle, a análise e o planejamento do fluxo de atividade e os processos do Plano de Seguridade dos Parlamentares, garantir a realização de todas as atividades e operações, acompanhando os recebimentos e pagamentos, realizar reunião mensal com a equipe para acompanhamento das tarefas; ajudar na elaboração do orçamento anual, fornecendo as informações necessárias e, finalmente, informar sobre os acontecimentos da Coordenação do Plano de Seguridade dos Parlamentares, através de relatórios para a Mesa Diretora da Assembleia Legislativa do Estado do Pará.\nArt. 5º Compete às Chefias da Seguridade Parlamentar:\nI – à Chefia de Divisão de Instrução Processual, Análise e Cálculos, de Aposentadorias e Pensões Parlamentares: instruir processos de contagem de tempo de atividade parlamentar, manter cadastros atualizados de parlamentares, analisar os processos de concessão de aposentadorias e pensões, instruir processos de justificação administrativa, promover estudos, análises e cálculos, sugerindo a aplicação de medidas que preservem o equilíbrio financeiro do Plano de Seguridade Social dos Parlamentares; opinar sobre a celebração de convênios com entidades federais, estaduais e municipais, para seguridade parlamentar, elaborar atos de concessão e manutenção de aposentadorias e pensões parlamentares, incluir e manter no sistema de pagamento as referidas concessões, instruir processos revisionais, manter registros atualizados dos aposentados e dos pensionistas dependentes de ex-deputado, instruir processos revisionais necessários e habilitações tardias, elaborar certidões e declarações pertinentes, opinar sobre outros processos de sua competência.\nII – à Seção de Pagamentos de Aposentadorias e Pensões, sem prejuízo de atribuições anteriores compete: preparar, promover e controlar os pagamentos dos benefícios oriundos do Instituto de Previdência da Assembleia Legislativa do Estado do Pará, nos termos da Lei Complementar nº 092, de 14 de janeiro de 2014, bem como os relativos ao Plano de Seguridade Social dos Parlamentares; organizar e manter atualizado o controle dos registros relativos aos pagamentos dos parlamentares aposentados e dos pensionistas dependentes de ex-deputados falecidos, vinculados ao Plano de Seguridade Parlamentar; promover os respectivos pagamentos; proceder à averbação dos descontos em consignações; preparar certidões e declarações de rendimentos; acompanhar e atualizar os pagamentos dos aposentados e pensionistas na forma da legislação; executar outros serviços pertinentes aos assuntos de sua competência."
+          }
+        }
+      ]
+    }
+  ]
+}

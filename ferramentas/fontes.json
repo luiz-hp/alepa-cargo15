@@ -141,5 +141,17 @@
   "alepa-itinerante-cop30.json": [
     "res-01-2025",
     "res-02-2025"
+  ],
+  "gabinetes-seguridade.json": [
+    "dl-41-1997",
+    "dl-27-2014"
+  ],
+  "res-02-1993.json": [
+    "res-02-1993",
+    "res-02-1993__2"
+  ],
+  "escola-creche-eventos.json": [
+    "res-01-1999",
+    "res-18-1989"
   ]
 }

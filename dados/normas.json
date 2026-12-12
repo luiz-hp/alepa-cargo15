@@ -141,7 +141,8 @@
           "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei41_1997_85369.pdf"
         }
       ],
-      "material": null
+      "material": "dados/normas/gabinetes-seguridade.json",
+      "observacao": "Cargos de liderança transformados pelos arts. 36 a 38 do DL 11/2025; estudar a redação histórica."
     },
     {
       "id": "dl-04-2000",
@@ -338,7 +339,7 @@
           "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei27_2014_47997.pdf"
         }
       ],
-      "material": null
+      "material": "dados/normas/gabinetes-seguridade.json"
     },
     {
       "id": "dl-05-2015",
@@ -636,7 +637,8 @@
           "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei02%20-%202_1993_31378.pdf"
         }
       ],
-      "material": null
+      "material": "dados/normas/res-02-1993.json",
+      "observacao": "Dois atos homônimos de 18/01/1993 (FEART) e 28/09/1993 (carros oficiais); ambos estudados."
     },
     {
       "id": "res-04-1993",
@@ -744,7 +746,8 @@
           "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei01_1999_69952.pdf"
         }
       ],
-      "material": null
+      "material": "dados/normas/escola-creche-eventos.json",
+      "observacao": "Denominação do Núcleo Educacional; vinculação direta à Chefia do Gabinete Civil pelo art. 22 do DL 11/2025."
     },
     {
       "id": "res-03-2007",
@@ -965,7 +968,7 @@
           "url": "https://bancodeleis.alepa.pa.gov.br/arquivos/lei_20260930131756_a4dd61ab_RESOLU_O_N_18_DE_09_DE_JUNHO_DE_1989.pdf"
         }
       ],
-      "material": null,
+      "material": "dados/normas/escola-creche-eventos.json",
       "observacao": "O edital original citava 18/2026; a Retificação nº 002/2026 corrigiu para 18/1989."
     }
   ]

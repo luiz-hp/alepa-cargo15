@@ -1,0 +1,84 @@
+{
+  "id": "res-02-1993",
+  "titulo_pagina": "Resoluções nº 02/1993 — FEART e identificação dos carros oficiais",
+  "fontes": [
+    "res-02-1993",
+    "res-02-1993__2"
+  ],
+  "registro": {
+    "res-02-1993": {
+      "observacao": "Dois atos homônimos de 18/01/1993 (FEART) e 28/09/1993 (carros oficiais); ambos estudados."
+    }
+  },
+  "notas": [
+    "**Atos homônimos:** existem duas Resoluções nº 02/1993, de 18/01/1993 (Festival de Arte e Poesia, DOAL nº 352) e de 28/09/1993 (carros oficiais, DOE nº 27.589). O edital não os distingue; ambos são tratados separadamente por precaução.",
+    "**Vigência:** não confirmada revogação expressa dos atos nas fontes consultadas. O prazo de execução de 30 dias do segundo ato refere-se à disciplina original; não se afirma que ele reinicie atualmente.",
+    "**Carros oficiais:** a cobrança é restrita ao texto de 1993, sem inferir as regras atuais de emplacamento ou o conteúdo integral do art. 20 das disposições transitórias da Constituição Estadual."
+  ],
+  "partes": [
+    {
+      "titulo": "Festival de Arte e Poesia — FEART (Res. 02/1993 de 18/01, arts. 1º a 3º)",
+      "artigos": "Arts. 1º a 3º",
+      "questoes": 8,
+      "norma": "Resolução nº 02/1993, de 18 de janeiro de 1993",
+      "citacao": "a redação da Resolução nº 02/1993, de 18 de janeiro de 1993",
+      "fontes": [
+        {
+          "fonte": "res-02-1993",
+          "corte": "MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO PARÁ,"
+        }
+      ],
+      "caso_pratico": true,
+      "palavras_resumo": 180,
+      "observacoes": "Use somente a literalidade dos textos fornecidos. Não trate regras históricas como necessariamente atuais. Identifique a norma e, quando houver homônimos, a data em todos os enunciados e no campo dispositivo. Base legal: trecho literal contínuo, preservando grafia, números e pontuação; não una trechos descontínuos. Não cite nomes de signatários ou pessoas privadas, nem fatos externos. Evite alternativas sobrepostas, vazamento de respostas e repetição de pegadinhas. Não confundir com a resolução homônima de setembro. Não cobrar a realização atual do festival.",
+      "distribuicao": [
+        "Art. 1º, caput e § 1º (instituição e periodicidade): 1",
+        "Art. 1º, §§ 2º e 3º (modalidades e premiação): 2",
+        "Art. 1º, § 5º e § 6º (acervo): 1",
+        "Art. 1º, § 7º (comissão e regulamento): 1",
+        "Art. 2º (encargos): 1",
+        "Art. 3º (vigência): 1",
+        "Caso prático sobre participantes do art. 1º, § 4º: 1"
+      ],
+      "pontos": [
+        "FEART ANUAL pela Mesa Diretora em conjunto com ASALP.",
+        "Música, Artes Plásticas e Poesia; premiação financeira do PRIMEIRO ao TERCEIRO de cada concurso.",
+        "Mesa Diretora fixa anualmente valores e outros prêmios.",
+        "Somente deputados, funcionários e estagiários da ALEPA.",
+        "Toda produção em acervo da ALEPA; inclui material do I FEART (9 a 12/12/1992, Res. 38/92).",
+        "Comissão Organizadora anual constituída pela Mesa Diretora; regulamento suplementar com aprovação do Secretário Legislativo.",
+        "Disponibilidades orçamentárias próprias; vigência na publicação."
+      ]
+    },
+    {
+      "titulo": "Identificação de carros oficiais (Res. 02/1993 de 28/09, arts. 1º a 3º)",
+      "artigos": "Arts. 1º a 3º",
+      "questoes": 5,
+      "norma": "Resolução nº 02/1993, de 28 de setembro de 1993",
+      "citacao": "a redação da Resolução nº 02/1993, de 28 de setembro de 1993",
+      "fontes": [
+        {
+          "fonte": "res-02-1993__2",
+          "corte": "PALÁCIO CABANAGEM"
+        }
+      ],
+      "caso_pratico": false,
+      "palavras_resumo": 120,
+      "observacoes": "Use somente a literalidade dos textos fornecidos. Não trate regras históricas como necessariamente atuais. Identifique a norma e, quando houver homônimos, a data em todos os enunciados e no campo dispositivo. Base legal: trecho literal contínuo, preservando grafia, números e pontuação; não una trechos descontínuos. Não cite nomes de signatários ou pessoas privadas, nem fatos externos. Evite alternativas sobrepostas, vazamento de respostas e repetição de pegadinhas. A redação de 1993 contém ADOT e grafias peculiares; preserve o literal na base legal. Não cobrar atual legislação de trânsito, exceções externas nem dizer que toda placa atual deve ser branca.",
+      "distribuicao": [
+        "Art. 1º, caput (identificação dos veículos): 1",
+        "Art. 1º, §§ 1º e 2º (prazo e chapa): 1",
+        "Art. 2º (destinatários do ofício): 1",
+        "Art. 2º (finalidade e princípios): 1",
+        "Art. 3º (vigência): 1"
+      ],
+      "pontos": [
+        "Portas DIANTEIRAS, cores diferentes do veículo, tamanho proporcional, nome do Poder Legislativo Estadual.",
+        "30 dias; mesmo período e ocasião, chapa branca e oficial.",
+        "Na publicação, Mesa Diretora oficia Executivo, Judiciário, Tribunais de Contas do Estado e dos Municípios e Ministério Público.",
+        "Legalidade e moralidade; cumprimento urgente do art. 20 referido.",
+        "Vigência na publicação; disposições em contrário revogadas."
+      ]
+    }
+  ]
+}
